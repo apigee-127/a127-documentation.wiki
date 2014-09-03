@@ -124,7 +124,7 @@ Here's a brief description of the elements in the Apigee 127 Swagger file:
 
 In the Apigee 127 Swagger file, the paths section also includes these custom extensions:
 
-* **x-swagger-router-controller:** - This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee 127 project. This extension is provided through the `swagger-tools` middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
+* **x-swagger-router-controller:** - This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee 127 project. This extension is provided through the [`swagger-tools`](https://github.com/apigee-127/swagger-tools) middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
 
 * **x-volos-authorizations:** - This extension applies volos authorization to the API operation. You can use this extension to add OAuth 2.0 security, for example. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
 
