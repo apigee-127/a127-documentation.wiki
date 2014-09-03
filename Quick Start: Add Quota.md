@@ -2,7 +2,7 @@
 
 Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your Swagger document!
 
-1. First, update your `package.json` file in your project to include the `volos-quota-memory": ` module under 
+* First, update your `package.json` file in your project to include the `volos-quota-memory": ` module under 
 ```json
         "dependencies": {
              "express": "",
@@ -11,11 +11,11 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
         }
 ```
 **Note:**  You can also use a quota implementation that uses Redis or Apigee as its provider. More information [here](https://github.com/apigee-127/volos).
-2. Run, `npm install`. 
+* Run, `npm install`. 
 
-3. Execute `a127 project edit` to open up the Swagger editor.
+* Execute `a127 project edit` to open up the Swagger editor.
 
-3. In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory quota provider named 'quota' that you refer to later:
+* In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory quota provider named 'quota' that you refer to later:
 ```yaml
         quota:     
             provider: volos-quota-memory
@@ -24,7 +24,7 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
                 interval: 1
                 allow: 2 
 ```
-4. Finally, use `x-volos-apply` to apply this policy to the paths you want to enforce quotas on, referencing the resource you defined in the previous step:
+* Finally, use `x-volos-apply` to apply this policy to the paths you want to enforce quotas on, referencing the resource you defined in the previous step:
 ```yaml
         paths:     
             /hello:
