@@ -1,1 +1,1 @@
-Having Trouble?  Get help here: (https://github.com/apigee-127/a127-documentation/wiki/Reporting-issues-and-getting-help)
+Having Trouble?  Get help here: (https://github.com/apigee-127/a127-documentation/wiki/Help)
