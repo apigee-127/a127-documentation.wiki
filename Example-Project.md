@@ -1,6 +1,6 @@
 # Apigee 127 Example Project
 
-This example gets you up and running quickly with a sample Apigee 127 project. 
+This example gets you up and running quickly with a sample Apigee 127 project that proxies the Twitter search API.  
 
 * Installation
 * Setup steps
