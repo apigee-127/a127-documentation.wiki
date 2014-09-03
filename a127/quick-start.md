@@ -1,6 +1,6 @@
 ## Quick start
 
-1. Do the `apigee-127` installation described in [Installation](https://github.com/WWitman/docs/wiki/Installation). 
+1. Do the `apigee-127` installation described in [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation). 
 3. Create a root folder for your Apigee 127 projects and cd to that folder.
 4. Execute: `a127 project create hello-world`
 5. `cd hello-world`
