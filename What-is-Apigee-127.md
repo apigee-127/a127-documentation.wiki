@@ -9,10 +9,15 @@ Apigee 127 provides the tools you need to design and build Enterprise-class APIs
 
 Here's what we include:
 * A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee 
+
 * [Swagger Tools] [swagger-tools-github] middleware for Node.js including Message Validation, Authorization and Routing
+
 * [Volos.js] [volos-github] middleware for value-added functions such as Caching, Quota and OAuth 2.0
+
 * A Node.js version of [apigeetool] [apigeetool-github] for deploying your application to Apigee Edge
+
 * [Apigee 127 Command-Line Interface] [a127-cli] for managing project lifecycle
+
 * An easy-to-manage local [Usergrid] [usergrid] runtime and portal
 
 ## <a name="programming_model"></a>The Model-First Apigee 127 Programming Model
