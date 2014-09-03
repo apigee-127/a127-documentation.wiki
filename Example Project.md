@@ -12,7 +12,7 @@ This example gets you up and running quickly with a sample Apigee 127 project th
 
 1. Clone the example project from GitHub:
 
-    `https://github.com/apigee-127/example-project.git`
+    `git clone https://github.com/apigee-127/example-project.git`
 
 2. In the `example-project` folder, execute: `npm install`.
 
@@ -26,7 +26,7 @@ This example gets you up and running quickly with a sample Apigee 127 project th
 
 To run the example project, you need to set up these things first:
 
-1. Create a [Twitter app](https://dev.twitter.com/apps). Any dummy app will do. You'll need to grab the secret keys and tokens from the app later. If you use keys from an existing app, be sure they are not expired. 
+1. Create a [Twitter app](https://dev.twitter.com/apps). Any dummy app will do. You'll need to grab the Access Token and Access Token Secret keys from the app later. If you use keys from an existing app, be sure they are not expired. 
 2. If you don't have one, create an [Apigee Edge account](https://enterprise.apigee.com).
 3. Deploy the `apigee-remote-proxy` to Apigee Edge. Let's walk through the steps:
         
