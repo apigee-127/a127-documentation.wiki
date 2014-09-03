@@ -144,7 +144,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
 
          * PROXYURI is `https://ORG-ENV.apigee.net/apigee-remote-proxy`, where `ORG` is your organization name on Apigee Edge, and `ENV` is the environment where the proxy is deployed. For example:
 
-                `https://jdoe-test.apigee.net/apigee-remote-proxy`
+                 https://jdoe-test.apigee.net/apigee-remote-proxy
 
     **Note:** These credentials allow the app to call the `volos-remote-proxy` to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
 
