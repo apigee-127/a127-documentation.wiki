@@ -77,7 +77,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
         };
     
 
-3. In the same file, edit the Apigee Edge object with your Edge account information. For now, leave the `uri`, `key`, and `secret` attributes blank.
+3. In the same file, edit the Apigee Edge object with your Edge account information. Leave the `uri`, `key`, and `secret` attributes blank.
 
         exports.apigee = {
           organization: 'jdoe',
@@ -87,7 +87,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
           user: 'jdoe@apigee.com',
           password: 'mypassword'
         };
-4. (Optional) Edit the file `config/index.js` and change the default values for the devRequest and appRequest objects:  
+4. (Optional) Edit the file `config/index.js` and change the default values for the `devRequest` and `appRequest` objects:  
 
         exports.devRequest = {
           firstName: 'Some',
@@ -123,26 +123,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
 
     **Note:** You can go to the Edge management UI to verify that the user, product, and developer app were all created. Look under the Publish menu.
 
-6. Open `config/secrets` one more time. Edit the `uri`, `key`, and `secret` attributes as follows:
-
-    1. For the `key` and `secret` values, add the `key` and `secret` values returned by the previous `bin/create-app.js` command. 
-    
-        **Note:** Be sure to copy the entire key and secret values. Sometimes if a key/secret contains a hyphen, double-clicking won't select the entire string.
-
-    2. For the `uri`, enter `https://ORG.apigee.net/apigee-remote-proxy`. Substitute `ORG` with the name of your organization. For example:
-
-        exports.apigee = {
-          organization: 'jdoe',
-          uri: 'https://jdoe-test.apigee.net/volos-proxy',
-          key: '123abc',
-          secret: '456def',
-          user: 'jdoe@apigee.com',
-          password: 'mypassword'
-        };  
-
-    **Note:** These credentials allow the app to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
-    
-7. Execute these a127 account commands to add deployment values for the volos-proxy:
+6. Execute these a127 account commands to add deployment values for the volos-proxy:
     1. `a127 account setValue apigeeProxyKey CONSUMERKEY`
     2. `a127 account setValue apiProxyUri PROXYURI`
     
@@ -156,12 +137,15 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
 
          * PROXYURI is https://ORG.apigee.net/apigee-remote-proxy, where ORG is your organization name on Apigee Edge. 
 
+    **Note:** These credentials allow the app to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
+    
+
 7. Execute: `a127 project start`.
 8. Try the example curl commands that are printed to the console (from another console window):
 
     **Twitter Search:** This command calls the Twitter search API through the Apigee 127 proxy, running locally on your machine. The OAuth Bearer token was generated through Volos and added to this curl command by the app:
 
-        ``curl -H "Authorization: Bearer aaaaaaaaaaaaaaaaaaaaa" "http://localhost:10010/twitter?search=apigee"``
+        ``curl -H "Authorization: Bearer 123ababababababa" "http://localhost:10010/twitter?search=apigee"``
 
 
     **Get a Password Token:** This command returns a new access token on behalf of the user. You can try substituting this access token in the Twitter search API call. 
