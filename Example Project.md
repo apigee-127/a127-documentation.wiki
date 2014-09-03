@@ -89,16 +89,16 @@ To run the example project, you need to set up these things first:
         };
 4. (Optional) Edit the file `config/index.js` and change the default values for the devRequest and appRequest objects:  
 
-    exports.devRequest = {
-      firstName: 'Some',
-      lastName: 'Person',
-      email: 'someperson@example.com',
-      userName: 'someperson@example.com'
-    };
-
-    exports.appRequest = {
-      name: 'Test App'
-    }; 
+        exports.devRequest = {
+          firstName: 'Some',
+          lastName: 'Person',
+          email: 'someperson@example.com',
+          userName: 'someperson@example.com'
+        };
+        
+        exports.appRequest = {
+          name: 'Test App'
+        }; 
 
 5. Execute: `node bin/create-app.js`. This uses the `volos-management-apigee` module to provision a user, a developer app, and a product for you on Apigee Edge. Later, you'll call the Twitter search API with an access token created on behalf of this developer. 
 
