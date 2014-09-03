@@ -4,25 +4,25 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 ## Table of Contents
 
-* [What is Apigee 127?](https://github.com/WWitman/docs/wiki/What-is-Apigee-127)
+* [What is Apigee 127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
-* [Understanding Swagger](https://github.com/WWitman/docs/wiki/Understanding-Swagger)
+* [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
-* [Understanding Volos.js](https://github.com/WWitman/docs/wiki/Understanding-Volos.js)
+* [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
 
-* [Installation](https://github.com/WWitman/docs/wiki/Installation)
+* [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
 
-* [Quick Start](https://github.com/WWitman/docs/wiki/Quick-start)
+* [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
-* [Quick Start Deep Dive](https://github.com/WWitman/docs/wiki/Quick-start-deep-dive)
+* [Quick Start Deep Dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
-* [Twitter Search Example with Apigee 127](https://github.com/WWitman/docs/wiki/Example-Project)
+* [Twitter Search Example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
 
-* [Apigee 127 modules](https://github.com/WWitman/docs/wiki/Apigee-127-modules)
+* [Apigee 127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
 
-* [Apigee 127 command-line reference](https://github.com/WWitman/docs/wiki/Apigee-127-command-line-reference)
+* [Apigee 127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
 
-* [Troubleshooting common problems](https://github.com/WWitman/docs/wiki/Troubleshooting-common-problems)
+* [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
-* [Reporting issues and getting help](https://github.com/WWitman/docs/wiki/Reporting-issues-and-getting-help)
+* [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Reporting-issues-and-getting-help)
 

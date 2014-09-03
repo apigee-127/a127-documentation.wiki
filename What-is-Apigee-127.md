@@ -88,8 +88,8 @@ x-volos-resources:
 
 Want to get started?
 
-* [Quick start](https://github.com/WWitman/docs/wiki/Quick-start)
-* [Quick start deep-dive](https://github.com/WWitman/docs/wiki/Quick-start-deep-dive)
+* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
+* [Quick start deep-dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
 [volos-github]: https://github.com/apigee-127/volos
 [a127-cli]: https://github.com/apigee-127/a127

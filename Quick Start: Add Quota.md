@@ -33,7 +33,7 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
                 x-volos-apply:
                     quota: {}
 ```
-Now, try running the app as in the [quickstart](https://github.com/WWitman/docs/wiki/Quick-start) and try using the example curl command:
+Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the example curl command:
   
         a127 project start
         curl http://localhost:10010/hello\?name\=Me 

@@ -1,6 +1,6 @@
 ## About the "quick start" example
 
-Apigee 127 projects all follow a pattern similar to the "hello world" implementation described in [Quick start](https://github.com/WWitman/docs/wiki/Quick-start). The quick start example lays down a project structure that includes a Swagger API specification (in YAML format), an implemented controller JavaScript file, and a base Node.js app. Let's look at these pieces one by one:
+Apigee 127 projects all follow a pattern similar to the "hello world" implementation described in [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). The quick start example lays down a project structure that includes a Swagger API specification (in YAML format), an implemented controller JavaScript file, and a base Node.js app. Let's look at these pieces one by one:
 
 ### Quick start project structure
 
