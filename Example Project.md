@@ -60,7 +60,7 @@ To run the example project, you need to set up these things first:
               - "http://wwitman-test.apigee.net/apigee-remote-proxy"
               - "https://wwitman-test.apigee.net/apigee-remote-proxy"
 
-        **What is the apigee-remote-proxy?**
+###What is the apigee-remote-proxy?
 
         This Apigee Edge proxy allows your local [Volos.js components](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) to talk to Apigee Edge through the Edge management API. To be used by Volos.js, the proxy must be deployed to Edge. The proxy is installed with Apigee 127, and lives in the `apigee-127/node_modules/Volos/proxy` directory. 
 
