@@ -53,21 +53,21 @@ To run the example project, you need to set up these things first:
             Deployment
             name: apigee-remote-proxy
             environment: test
-            revision: 3
+            revision: 1
             state: deployed
-            basePath: /apigee-remote-proxy
+            basePath: /
             uris:
               - "http://wwitman-test.apigee.net/apigee-remote-proxy"
               - "https://wwitman-test.apigee.net/apigee-remote-proxy"
 
         **What is the apigee-remote-proxy?**
 
-        This Apigee Edge proxy allows your local [`volos` components](https://github.com/apigee-127/volos) to talk to Apigee Edge through its management API. To be used by `volos`, the proxy must be deployed to Edge. The proxy is installed with Apigee 127, and lives in the `apigee-127/node_modules/Volos/proxy` directory. 
+        This Apigee Edge proxy allows your local [Volos.js components](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) to talk to Apigee Edge through the Edge management API. To be used by Volos.js, the proxy must be deployed to Edge. The proxy is installed with Apigee 127, and lives in the `apigee-127/node_modules/Volos/proxy` directory. 
 
 ## Configure and run the app
 
 1. In the `example-project`, copy `config/secrets.sample.js` to `config/secrets.js`.
-2. Edit `config/secrets.js` with your Twitter keys and tokens. You can find them on the management console for your Twitter app, under the API Keys tab.
+2. Edit `config/secrets.js` with your Twitter API keys and Access Tokens. You can find them on the management console for your Twitter app, under the API Keys tab.
     
         exports.twitter = {
           consumer_key:        'xxxxxxxxxxxxxxxx',
@@ -90,10 +90,10 @@ To run the example project, you need to set up these things first:
 4. (Optional) Edit the file `config/index.js` and change the default values for the devRequest and appRequest objects:  
 
     exports.devRequest = {
-      firstName: 'Scott',
-      lastName: 'Ganyo',
-      email: 'sganyo@apigee.com',
-      userName: 'sganyo@apigee.com'
+      firstName: 'Some',
+      lastName: 'Person',
+      email: 'someperson@example.com',
+      userName: 'someperson@example.com'
     };
 
     exports.appRequest = {
@@ -110,13 +110,13 @@ To run the example project, you need to set up these things first:
           { id: 'xxxx-yyyy-aaaa-bbbb-cccc',
           name: '<Name of App in index.js>',
           status: 'approved',
-          developerId: 'xxxxxxxxxxx',
+          developerId: 'xxxxxxx',
           callbackUrl: undefined,
           scopes: [ '' ],
           attributes: {},
           credentials: 
-           [ { key: 'xxxxxxxxxxxxxxxxxxxxxx',
-               secret: 'yyyyyyyyyyyyy',
+           [ { key: '123abc',
+               secret: '456def',
                status: 'approved' } ] }
 $ 
 
