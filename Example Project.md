@@ -3,7 +3,7 @@
 This example gets you up and running quickly with a sample Apigee 127 project that proxies the Twitter search API.  
 
 * [Installation](#installation)
-* Setup steps
+* [Setup steps](#setupsteps)
 * Configure and run the app
 * About the app
 * Troubleshooting
@@ -22,7 +22,7 @@ This example gets you up and running quickly with a sample Apigee 127 project th
 
     The `-g` option automatically places the `a127` executable commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. You may need to use `sudo` to execute this command.
 
-## Project setup
+## <a ref="setupsteps"></a>Project setup
 
 To run the example project, you need to set up these things first:
 
