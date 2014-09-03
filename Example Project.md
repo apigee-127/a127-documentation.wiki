@@ -8,7 +8,7 @@ This example gets you up and running quickly with a sample Apigee 127 project th
 * About the app
 * Troubleshooting
 
-## <a ref="installation">Installation
+## <a ref="installation">Installation</a>
 
 1. Clone the example project from GitHub:
 
