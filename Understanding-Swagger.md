@@ -30,7 +30,7 @@ Behind the scenes, Apigee 127 Swagger middleware validates and processes the Swa
 2. `cd test-project`
 2. `a127 project edit`
 
-![alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/swagger-editor.png)
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
 
 ## Help me with YAML
 

@@ -25,7 +25,7 @@ Combining the `swagger-tools` and Volos.js middleware Apigee-127 enables you to 
 
 The programming flow for an Apigee 127 project looks like this:
 
-![Alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/programming-model.png)
+![Alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/programming-model.png)
 
 * Define the Swagger Model using the Swagger 2.0 Editor included with Apigee-127.
 * Annotate your resources and operations in the Swagger 2.0 model with the `x-swagger-router-controller` extension to define the name of the Controller that implements the logic behind the operation.  Example:

@@ -19,7 +19,7 @@ The programming flow looks like this:
 
 Running locally, your API make calls to Apigee Edge to handle activities like caching, quota management, and OAuth. Volos provides the glue that binds together your API implementation and Apigee Edge. 
 
-![Alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/with-edge.png)
+![Alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/with-edge.png)
 
 1. The app makes an API call and the endpoint is the Apigee agent (Volos). 
 2. Volos calls Apigee Edge to perform OAuth, Quota, or Caching. Volos only sends metadata to Edge, not the API payload. 
@@ -33,7 +33,7 @@ Running locally, your API make calls to Apigee Edge to handle activities like ca
 
 You can deploy and run the entire API implementation on the Apigee Edge platform. 
 
-![Alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/on-edge.png)
+![Alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/on-edge.png)
 
 1. An app makes an API call to Apigee Edge. 
 2. Volos leverages direct access to Apigee Edge Services.

@@ -36,7 +36,7 @@ From the `hello-world` folder, execute:
 
 This command launches the interactive Swagger editor, which loads the project's `swagger.yaml` file. 
 
-![alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/swagger-editor-2.png)
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor-2.png)
 
 Here is the entire hello-world app Swagger model. It conforms to the Swagger 2.0 specification, which is documented [here](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). You'll notice there are several Apigee 127 specific extensions (`x-swagger-router-controller`, etc.) included in the model. These extensions are explained below. 
 

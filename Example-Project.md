@@ -162,7 +162,7 @@ Volos is an open source Node.js solution for developing and deploying production
 
 This example runs locally and makes calls to Apigee Edge to handle OAuth requests. Volos provides the glue that binds together your API implementation and Apigee Edge. 
 
-![Alt text](https://raw.githubusercontent.com/WWitman/docs/master/a127/images/with-edge.png)
+![Alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/with-edge.png)
 
 1. The app makes an API call and the endpoint is the Apigee agent (Volos). 
 2. Volos calls Apigee Edge to perform OAuth, Quota, or Caching. Volos only sends metadata to Edge, not the API payload. 
