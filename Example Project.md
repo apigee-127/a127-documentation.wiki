@@ -129,7 +129,7 @@ $
     
         **Note:** Be sure to copy the entire key and secret values. Sometimes if a key/secret contains a hyphen, double-clicking won't select the entire string.
 
-    2. For the `uri`, enter `https://ORG.apigee.net/volos-proxy`. Substitute `ORG` with the name of your organization. For example:
+    2. For the `uri`, enter `https://ORG.apigee.net/apigee-remote-proxy`. Substitute `ORG` with the name of your organization. For example:
 
         exports.apigee = {
           organization: 'jdoe',
