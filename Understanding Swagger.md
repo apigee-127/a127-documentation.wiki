@@ -18,11 +18,9 @@ To read more about Swagger, refer to:
 
 The Swagger Editor for Apigee 127 lets you design your API specification and preview its documentation for your Apigee 127 API. This editor is part of Apigee 127, and it is installed with Apigee 127.
 
-Use this editor to configure the `swagger.yaml` configuration file. A basic version of this file is provisioned with every new Apigee 127 project, and lives in `<project_root>/api/swagger/swagger.yaml`. 
+Use this editor to configure the `swagger.yaml` configuration file. A basic version of the file is provisioned with every new Apigee 127 project, and lives in `<project_root>/api/swagger/swagger.yaml`. It conforms to the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md).  
 
 Behind the scenes, Apigee 127 Swagger middleware validates and processes the Swagger configuration file, and routes API operation endpoints to controller files. All **you** need to do is implement your custom API controller logic. 
-
-The `swagger.yaml` file conforms to the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). 
 
 **Try it:**
 
