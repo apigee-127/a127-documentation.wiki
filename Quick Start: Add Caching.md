@@ -35,7 +35,7 @@ Adding caching is very similar to adding a quota.
                     quota: {}
                     cache: {}
 ```
-Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the example curl command:
+Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the curl command:
   
         a127 project start
-        curl http://localhost:10010/hello\?name\=Me
+        curl http://localhost:10010/weather\?city\=
