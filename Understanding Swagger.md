@@ -44,58 +44,59 @@ When you execute `a127 project create myproject`, a default Swagger model is pla
 Here is the entire `swagger.yaml` file that is provisioned for a new Apigee 127 project: 
 
 ```yaml
-    swagger: 2
-    info:
-      version: 0.0.1
-      title: Skeleton App
-    host: localhost
-    basePath: /
-    schemes:
-      - http
-      - https
-    consumes:
-      - application/json
-    produces:
-      - application/json
-    x-volos-resources: {}
-    paths:
-      /hello:
-        x-swagger-router-controller: hello_world
-        x-volos-authorizations: {}
-        x-volos-apply: {}
-        get:
-          description: "Returns 'Hello' to the caller"
-          operationId: hello
-          produces:
-            - application/json
-          parameters:
-            - name: name
-              in: query
-              description: The name of the person to whom to say hello
-              required: false
-              type: string
-          responses:
-            "200":
-              description: Success
-              schema:
-                $ref: "#/definitions/HelloWorldResponse"
-            default:
-              description: Error
-              schema:
-                $ref: "#/definitions/ErrorResponse"
-    definitions:
-      HelloWorldResponse:
-        required:
-          - message
-        properties:
-          message:
-            type: string
-      ErrorResponse:
-        required:
-          - message
-        properties:
-          message:
-            type: string
+swagger: 2.0
+info:
+  version: "0.0.1"
+  title: "Skeleton App"
+host: "localhost"
+basePath: "/"
+schemes:
+  - "http"
+  - "https"
+consumes:
+  - "application/json"
+produces:
+  - "application/json"
+x-volos-resources: {}
+paths:
+  /hello:
+    x-swagger-router-controller: "hello_world"
+    x-volos-authorizations: {}
+    x-volos-apply: {}
+    get:
+      description: "Returns 'Hello' to the caller"
+      operationId: "hello"
+      produces:
+        - "application/json"
+      parameters:
+        -
+          name: "name"
+          in: "query"
+          description: "The name of the person to whom to say hello"
+          required: false
+          type: "string"
+      responses:
+        200:
+          description: "Success"
+          schema:
+            $ref: "#/definitions/HelloWorldResponse"
+        default:
+          description: "Error"
+          schema:
+            $ref: "#/definitions/ErrorResponse"
+definitions:
+  HelloWorldResponse:
+    required:
+      - "message"
+    properties:
+      message:
+        type: "string"
+  ErrorResponse:
+    required:
+      - "message"
+    properties:
+      message:
+        type: "string"
 ```
 The Swagger file includes a number of standard Swagger 2.0 specification elements. You can read about them in the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). 
 
