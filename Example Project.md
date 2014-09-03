@@ -118,7 +118,7 @@ To run the example project, you need to set up these things first:
            [ { key: '123abc',
                secret: '456def',
                status: 'approved' } ] }
-$ 
+         $ 
 
 
     **Note:** You can go to the Edge management UI to verify that the user, product, and developer app were all created. Look under the Publish menu.
