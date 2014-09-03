@@ -142,7 +142,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
                       secret: '456def',
                       status: 'approved' }
 
-         * PROXYURI is `https://ORG-ENV.apigee.net/apigee-remote-proxy`, where `ORG` is your organization name on Apigee Edge, and ENV is the environment where the proxy is deployed. For example:
+         * PROXYURI is `https://ORG-ENV.apigee.net/apigee-remote-proxy`, where `ORG` is your organization name on Apigee Edge, and `ENV` is the environment where the proxy is deployed. For example:
 
                 `https://jdoe-test.apigee.net/apigee-remote-proxy`
 
