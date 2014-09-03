@@ -1,7 +1,8 @@
 # What is Apigee 127?
 
 * [Overview ](#overview)
-* [Programming Model](#programming_model)
+* [Programming model](#programming_model)
+* [Get started](#getstarted)
 
 ## <a name="overview"></a> Overview of Apigee 127
 
@@ -103,7 +104,7 @@ x-volos-resources:
 * Once you are ready to deploy your API it can run anywhere Node.js can run: custom servers, Apigee Edge, as well as other PaaS providers like Heroku or Amazon Elastic Beanstalk.  
 ** However, to take advantage of the full suite of Apigee's value-added services the API should be deployed there. 
 
-# Ready to get started?
+# <a name="getstarted"></a>Ready to get started?
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 * [Quick start deep-dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
