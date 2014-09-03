@@ -134,7 +134,7 @@ $
         exports.apigee = {
           organization: 'jdoe',
           uri: 'https://jdoe-test.apigee.net/volos-proxy',
-          key: '456def',
+          key: '123abc',
           secret: '456def',
           user: 'jdoe@apigee.com',
           password: 'mypassword'
@@ -142,6 +142,19 @@ $
 
     **Note:** These credentials allow the app to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
     
+7. Execute these a127 account commands to add deployment values for the volos-proxy:
+    1. `a127 account setValue apigeeProxyKey CONSUMERKEY`
+    2. `a127 account setValue apiProxyUri PROXYURI`
+    
+         where:
+             * CONSUMERKEY is the Consumer Key for the developer app that was created on Apigee Edge when you ran create-app.js. The value is the "key" that was returned as follows:
+                 
+                { key: '123abc',
+                   secret: '456def',
+                   status: 'approved' }
+
+              * PROXYURI is https://ORG.apigee.net/apigee-remote-proxy, where ORG is your organization name on Apigee Edge. 
+
 7. Execute: `a127 project start`.
 8. Try the example curl commands that are printed to the console (from another console window):
 
