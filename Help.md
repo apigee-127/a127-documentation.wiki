@@ -1,7 +1,7 @@
 ## Need Help?
 
 * Something's not working: Email volos@googlegroups.com
-* StackOverflow
+* StackOverflow: www.stackoverflow.com
 
 ## Want to report a bug or other issue?
 
