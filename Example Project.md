@@ -138,13 +138,15 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
 
          * CONSUMERKEY is the Consumer Key for the developer app that was created on Apigee Edge when you ran create-app.js. The value is the "key" that was returned as follows:
                  
-                   { key: '123abc',
+                   { **key: '123abc'**,
                       secret: '456def',
                       status: 'approved' }
 
          * PROXYURI is `https://ORG.apigee.net/apigee-remote-proxy`, where `ORG` is your organization name on Apigee Edge. 
 
     **Note:** These credentials allow the app to call the `volos-remote-proxy` to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
+
+    **Problem?** Make sure that the currently active account is the one you added the Consumer Key and Proxy URI to. You can check by doing: `a127 account list` to see the list of accounts (the one with a "+" is the currently active one). Then, you can double-check the values in the active account by doing: `a127 account show <account_name>`. 
     
 
 7. Execute: `a127 project start`.
