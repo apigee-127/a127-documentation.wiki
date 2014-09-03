@@ -10,6 +10,8 @@
 
 * [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
+    * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
+
 * [Quick Start Deep Dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
 * [Twitter Search Example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
