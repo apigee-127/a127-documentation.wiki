@@ -9,6 +9,3 @@
 * For Volos.js: https://github.com/apigee-127/volos/issues
 * For swagger-tools: https://github.com/apigee-127/swagger-tools/issues
 * For volos-connectors: https://github.com/apigee-127/volos-connectors/issues
-
-TODO: Add links to this page from other READMEs, the wiki, and the Apigee doc. 
-
