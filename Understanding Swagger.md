@@ -122,8 +122,6 @@ Here's a brief description of the elements in the Apigee 127 Swagger file:
 
 * **definitions:** - These represent the structure of complex objects such as request and response bodies. For example, you might have a collection of `/users` that returns an array of `user` objects. You would describe these with two definitions: 1) to describe the `User` object, and 2) the definition of the `Users` array. Swagger uses [JSON-schema](http://json-schema.org/).
 
-* **parameters:** - ??NEW?UPDATE? Added recently, refer to parameter definitions as a $ref.
-
 In the Apigee 127 Swagger file, the paths section also includes these custom extensions:
 
 * **x-swagger-router-controller:** - This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee 127 project. This extension is provided through the `swagger-tools` middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
