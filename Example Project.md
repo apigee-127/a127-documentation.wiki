@@ -70,10 +70,10 @@ To run the example project, you need to set up these things first:
 2. Edit `config/secrets.js` with your Twitter API keys and Access Tokens. You can find them on the management console for your Twitter app, under the API Keys tab.
     
         exports.twitter = {
-          consumer_key:        'xxxxxxxxxxxxxxxx',
-          consumer_secret:     'yyyyyyyyyyyyyyyy',
-          access_token:        'aaaaaaaaaaaaaaaa',
-          access_token_secret: 'bbbbbbbbbbbbbbbb'
+          consumer_key:        '123xxxxxxxxxxxxxxxx',
+          consumer_secret:     '456yyyyyyyyyyyyyyyy',
+          access_token:        '789aaaaaaaaaaaaaaaa',
+          access_token_secret: '123bbbbbbbbbbbbbbbb'
         };
     
 
@@ -134,8 +134,8 @@ $
         exports.apigee = {
           organization: 'jdoe',
           uri: 'https://jdoe-test.apigee.net/volos-proxy',
-          key: 'xxxxxxxxxxxxxxxxxxxxxxxxx',
-          secret: 'yyyyyyyyyyy',
+          key: '456def',
+          secret: '456def',
           user: 'jdoe@apigee.com',
           password: 'mypassword'
         };  
