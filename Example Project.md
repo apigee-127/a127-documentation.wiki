@@ -147,13 +147,14 @@ $
     2. `a127 account setValue apiProxyUri PROXYURI`
     
          where:
+
              * CONSUMERKEY is the Consumer Key for the developer app that was created on Apigee Edge when you ran create-app.js. The value is the "key" that was returned as follows:
                  
-                { key: '123abc',
-                   secret: '456def',
-                   status: 'approved' }
+                   { key: '123abc',
+                      secret: '456def',
+                      status: 'approved' }
 
-              * PROXYURI is https://ORG.apigee.net/apigee-remote-proxy, where ORG is your organization name on Apigee Edge. 
+             * PROXYURI is https://ORG.apigee.net/apigee-remote-proxy, where ORG is your organization name on Apigee Edge. 
 
 7. Execute: `a127 project start`.
 8. Try the example curl commands that are printed to the console (from another console window):
