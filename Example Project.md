@@ -138,7 +138,7 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
 
          * CONSUMERKEY is the Consumer Key for the developer app that was created on Apigee Edge when you ran create-app.js. The value is the "key" that was returned as follows:
                  
-                   { **key: '123abc'**,
+                   { key: '123abc',
                       secret: '456def',
                       status: 'approved' }
 
