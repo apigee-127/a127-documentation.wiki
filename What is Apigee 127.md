@@ -8,7 +8,8 @@
 
 Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime.
 
-Here's what we include:
+Here's what Apigee 127 includes:
+
 * A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee 
 
 * [Swagger Tools] [swagger-tools-github] middleware for Node.js including Message Validation, Authorization and Routing
