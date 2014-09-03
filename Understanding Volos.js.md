@@ -39,7 +39,7 @@ Volos.js includes Node.js modules for adding these features to an API:
 
 Developers can choose to configure Volos.js to run in several different modes:
 
-* **[Deployed on Apigee Edge](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js#api-deployed-on-apigee-edge):** When Volos applications are deployed to the Apigee platform, they will take advantage of local optimizations so that they run with the best possible availability and performance. They can also add optimizations such as detailed API analytics.
+* **[Deployed on Apigee Edge](api-deployed-on-apigee-edge):** When Volos applications are deployed to the Apigee platform, they will take advantage of local optimizations so that they run with the best possible availability and performance. They can also add optimizations such as detailed API analytics.
 
 * **[Deployed anywhere](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js#api-running-in-conjunction-with-apigee-edge):** Volos.js can run in any environment that supports Node.js and communicate with Apigee Edge using APIs, so that the full power of Apigee can be used to manage and configure developers, apps, and APIs.
 
