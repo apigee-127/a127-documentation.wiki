@@ -30,7 +30,7 @@ To run the example project, you need to set up these things first:
 2. If you don't have one, create an [Apigee Edge account](https://enterprise.apigee.com).
 3. Deploy the `apigee-remote-proxy` to Apigee Edge. Let's walk through the steps:
         
-    3. Create an Apigee 127 account to hold your Apigee account information. Enter this command and follow the prompts:
+    3. Create an Apigee 127 account to hold your Apigee account information. Enter this command and follow the prompts, entering information about your Apigee account:
     
         `a127 account create <anAccountName>`
         
@@ -38,12 +38,18 @@ To run the example project, you need to set up these things first:
             
             $ a127 account create myApigeeAccount
             
-            [?] Provider? apigee
-            [?] Do you have an account? Yes
-            [?] Organization? wwitman
-            [?] User Id? wwitman@apigee.com
-            [?] Password? *********
-            [?] Environment? test
+                [?] Provider? apigee
+                [?] Do you have an account? Yes
+                [?] Base URI? https://api.enterprise.apigee.com  //-- Enter to accept the default.
+                [?] Organization? wwitman
+                [?] User Id? wwitman@apigee.com
+                [?] Password? *********
+                [?] Environment? test
+                [?] Virtual Hosts? default,secure  //-- Enter to accept the default
+
+        **Note:** If you already have an existing account, and create a new one, then you can switch to the new account by executing `a127 account select <account-name>`.
+
+        **Note:** TBD -- cross reference to account management section.
 
     4. Deploy the proxy:
     
@@ -120,10 +126,11 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
                status: 'approved' } ] }
          $ 
 
+    **Problem?** Make sure the Apigee credentials you entered in `secrets.js` are correct. 
 
     **Note:** You can go to the Edge management UI to verify that the user, product, and developer app were all created. Look under the Publish menu.
 
-6. Execute these a127 account commands to add deployment values for the volos-proxy:
+6. Execute these a127 account commands to add values to your account for the deployed `apigee-remote-proxy`:
     1. `a127 account setValue apigeeProxyKey CONSUMERKEY`
     2. `a127 account setValue apiProxyUri PROXYURI`
     
@@ -135,9 +142,9 @@ This Apigee Edge proxy allows your local [Volos.js components](https://github.co
                       secret: '456def',
                       status: 'approved' }
 
-         * PROXYURI is https://ORG.apigee.net/apigee-remote-proxy, where ORG is your organization name on Apigee Edge. 
+         * PROXYURI is `https://ORG.apigee.net/apigee-remote-proxy`, where `ORG` is your organization name on Apigee Edge. 
 
-    **Note:** These credentials allow the app to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
+    **Note:** These credentials allow the app to call the `volos-remote-proxy` to obtain an access token on behalf of the user through the Edge management OAuth 2.0 API. 
     
 
 7. Execute: `a127 project start`.
