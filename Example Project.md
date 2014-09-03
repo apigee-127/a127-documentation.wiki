@@ -3,7 +3,7 @@
 This example gets you up and running quickly with a sample Apigee 127 project that proxies the Twitter search API.  
 
 * [Installation](#installation)
-* [Setup steps](#setupsteps)
+* [Project setup](#setupsteps)
 * Configure and run the app
 * About the app
 * Troubleshooting
