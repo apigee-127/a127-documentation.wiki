@@ -11,6 +11,7 @@
 * [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
+    * [Add a Path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
 
 * [Quick Start Deep Dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
