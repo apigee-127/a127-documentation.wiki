@@ -38,4 +38,4 @@ Adding caching is very similar to adding a quota.
 Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the curl command:
   
         a127 project start
-        curl http://localhost:10010/weather\?city\=
+        curl http://localhost:10010/weather\?city\=San%20Jose,CA
