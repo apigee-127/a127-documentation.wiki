@@ -39,19 +39,20 @@
 
 var util = require('util');
 var http = require('http');
+
 module.exports = {
-weather: weather
+	weather: weather
 }
 
 function weather(req, res) {
-var city = req.swagger.params.city.value;
-http.request({
-hostname:  'api.openweathermap.org',
-path: '/data/2.5/weather/?q='+city+'&units=imperial',
-
-}, function(resp) {
-res.json(resp.main.temp);
-});     
+	var city = req.swagger.params.city.value;
+	
+	http.request({
+		hostname:  'api.openweathermap.org',
+		path: '/data/2.5/weather/?q='+city+'&units=imperial',
+	}, function(resp) {
+		res.json(resp.main.temp);
+	});     
 }
 ```
 5. The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
