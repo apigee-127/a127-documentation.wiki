@@ -1,27 +1,6 @@
 # What is Volos.js?
 
-Volos.js is a set of software modules that make it possible for developers to add common API design patterns  like security and traffic management to their code. Using Volos.js, you can develop and test your API locally, and then deploy to the cloud for greater scalability and performance.
-
-#Example
-
-For example, here's how you caching to your API using Volos.js. 
-
-First, instantiate a Volos.js `cache` object. It takes a configuration object and sets a "time to live" value of 1 second for the cache. Use this pattern to add caching to your API:
-
-    // create Volos cache
-    var cache = volos.cache.create('cache', _.extend({
-      ttl: 1000
-    }, volos.config));
-
-Next, create a middleware object that can be used with a Connect, Express, or Argo proxy server. In this case, a Connect server is the middleware target:
-
-    var cacheMiddleware = cache.connectMiddleware().cache();
-
-Finally, you need a server:
-
-    proxy.createProxy(cacheMiddleware);
-
-In this case, the createProxy() method creates a [Connect](https://www.npmjs.org/package/connect) HTTP server. For the complete implementation of this example, see the [training sample](https://github.com/apigee-127/volos/blob/master/samples/training/README.md). 
+Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-compatible services that make it possible for developers to easily add common API design patterns like security and traffic management to their code.  
 
 # Volos.js features
 
@@ -77,5 +56,5 @@ You can also run your API locally, with caching and quota information either sto
 # Further Reading
 
 * Volos.js on [GitHub](https://github.com/apigee-127/volos)
-
+* Examples link
 * Getting started [training sample](https://github.com/apigee-127/volos/blob/master/samples/training/README.md)
