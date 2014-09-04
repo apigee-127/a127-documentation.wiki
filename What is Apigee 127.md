@@ -94,7 +94,7 @@ x-volos-resources:
 
 * Behind the scenes, Apigee 127 wires up your app, routing HTTP requests to specific Node.js controller files. 
 
-* At runtime the `swagger-router` will validate & authorize the request before sending it to the `hello` operation of the `hello_world controller which is found in `{project_home}/api/controllers/hello_world.js`.  By default the swagger-router looks for controllers in `[project_home]/api/controllers` but this can be overridden in the project.
+* At runtime the `swagger-router` will validate & authorize the request before sending it to the `hello` operation of the `hello_world` controller which is found in `{project_home}/api/controllers/hello_world.js`.  By default the swagger-router looks for controllers in `[project_home]/api/controllers` but this can be overridden in the project.
 
 * If configured, Volos.js Middleware will handle Caching, Quota and/or OAuth authorization
 
