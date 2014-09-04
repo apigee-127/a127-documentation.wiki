@@ -13,7 +13,7 @@ The purpose of this Quick Start is to show you how easy and quickly you can get 
 
 That's it - You have now created and started your first project with Apigee-127!  
 
-To understand what happens behind the scenes see: [Quick Start Deep Dive] (https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive) 
+> To understand what happens behind the scenes see: [Quick Start Deep Dive] (https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive) 
 
 ## Next steps
 * [Add a Quota] [quickstart-add-qouta]
