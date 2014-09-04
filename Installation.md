@@ -20,8 +20,4 @@ Apigee-127 places most of its files that it depends on at a global level in `~/.
 
 ## Dependencies
 
-Here are the primary dependencies of relevant modules:
-* `swagger-tools`: [package.json](https://github.com/apigee-127/swagger-tools/blob/master/package.json)
-* `a127-magic`: [package.json](https://github.com/apigee-127/magic/blob/master/package.json)
-* `a127` CLI: [package.json](https://github.com/apigee-127/a127/blob/master/package.json)
-* `volos`: [package.json](https://github.com/apigee-127/volos/blob/master/package.json)
+For a list of dependencies and Node.js modules that are relevant to an Apigee 127 project, see [Modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
