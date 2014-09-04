@@ -102,7 +102,11 @@ x-volos-resources:
 
 * You can develop and test your API locally using the command `a127 project start`
 
-* Once you are ready to deploy your API it can run anywhere Node.js can run: custom servers, Apigee Edge, as well as other PaaS providers like Heroku or Amazon Elastic Beanstalk.  
+* Once you are ready to deploy your API it can run anywhere Node.js can run anywhere: 
+    * Apigee Edge
+    * custom servers in your datacenter
+    * Other PaaS providers that support Node.js such as [Heroku][heroku] or [Amazon Elastic Beanstalk][aws-eb].  
+
 ** However, to take advantage of the full suite of Apigee's value-added services the API should be deployed there. 
 
 # <a name="getstarted"></a>Ready to get started?
@@ -110,6 +114,8 @@ x-volos-resources:
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 * [Quick start deep-dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
+[aws-eb]: http://aws.amazon.com/elasticbeanstalk/
+[heroku]: https://www.heroku.com/
 [volos-github]: https://github.com/apigee-127/volos
 [a127-cli]: https://github.com/apigee-127/a127
 [swagger-editor]: https://github.com/wordnik/swagger-editor
