@@ -113,6 +113,7 @@ x-volos-resources:
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 * [Quick start deep-dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+* [Twitter search example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
 
 [aws-eb]: http://aws.amazon.com/elasticbeanstalk/
 [heroku]: https://www.heroku.com/
