@@ -35,24 +35,24 @@
 4. The `weather.js` file should contain a function that will take in request and response objects, query the Open Weather Map API using the city query parameter and return the current weather conditions. Open Weather returns a JSON object. Finally, we also need to export this function so that it is available to the outside world.
 
 ```javascript
-	'use strict';
+'use strict';
 
-	var util = require('util');
-	var http = require('http');
-	module.exports = {
-	  weather: weather
-	}
+var util = require('util');
+var http = require('http');
+module.exports = {
+weather: weather
+}
 
-	function weather(req, res) {
-	  var city = req.swagger.params.city.value;
-	  http.request({
-	    hostname:  'api.openweathermap.org',
-	    path: '/data/2.5/weather/?q='+city+'&units=imperial',
+function weather(req, res) {
+var city = req.swagger.params.city.value;
+http.request({
+hostname:  'api.openweathermap.org',
+path: '/data/2.5/weather/?q='+city+'&units=imperial',
 
-	  }, function(resp) {
-	    res.json(resp.main.temp);
-	  });     
-	}
+}, function(resp) {
+res.json(resp.main.temp);
+});     
+}
 ```
 5. The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
 ```yaml        
