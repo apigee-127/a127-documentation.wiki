@@ -28,8 +28,9 @@ Behind the scenes, Apigee 127 Swagger middleware validates and processes the Swa
 2. `cd test-project`
 2. `a127 project edit`
 
+#### The Swagger editor for Apigee 127:
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
-The Swagger editor for Apigee 127
+
 
 ## <a name="helpwith"></a>Help me with YAML
 
