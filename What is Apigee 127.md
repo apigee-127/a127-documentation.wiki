@@ -1,7 +1,7 @@
 # What is Apigee 127?
 
 * [Quick overview](#overview)
-* [The Model-first Apigee 127 programming model](#programming_model)
+* [The Model-first Apigee 127 programming approach](#programming_model)
 * [Get started](#getstarted)
 
 ## <a name="overview"></a>Quick overview of Apigee 127
@@ -22,7 +22,7 @@ Apigee 127 includes:
 
 * An easy-to-manage local [Usergrid] [usergrid] runtime and portal
 
-## <a name="programming_model"></a>The Model-first Apigee 127 programming model
+## <a name="programming_model"></a>The Model-first Apigee 127 programming approach
 
 The focus of Apigee 127 is using a standard model for building APIs.  From this standard model, Apigee 127 middleware can infer a lot from your API, such as:
 
