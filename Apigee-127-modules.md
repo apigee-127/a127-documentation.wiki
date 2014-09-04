@@ -1,61 +1,44 @@
 
 
-#Apigee 127 modules and dependencies
+#Relevant Apigee 127 modules and dependencies
 
-This topic describes the Node.js modules on which an Apigee 127 project depends. In general, each of the modules includes a README file on npmjs.org or GitHub, and we'll provide links below for each one. 
+This topic briefly describes the relevant Node.js modules on which an Apigee 127 project depends. 
 
 * [apigee-127](#apigee-127)
+* [a127](#a127)
 * [apigee-access](#apigee-access)
 * [skeleton](#skeleton)
 * [swagger-editor-for-apigee-127](#swagger-editor-for-apigee-127)
 * [swagger-tools](#swagger-tools)
 * [usergrid-installer](#usergrid-installer)
 * [volos](#volos)
+* [a127-magic](#a127magic)
+* [volos-swagger](#volosswagger)
 
 ##<a ref='apigee-127'></a>apigee-127
 
-The `apigee-127` module provides everything you need to create new Apigee 127 projects, including the Swagger editor, Swagger Tools middleware, sample project skeleton, Volos.js, Usergrid, and the `a127` command-line tools. 
+The `apigee-127` npm module provides everything you need to create new Apigee 127 projects, including the Swagger editor, Swagger Tools middleware, sample project skeleton, Volos.js, Usergrid, and the `a127` command-line tools. 
 
 ####Installation
 For installation instructions, see "[Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)". 
 
 ####Documentation
 
-The main source of documentation for Apigee 127 is the [Apigee 127 documentation wiki(https://github.com/apigee-127/a127-documentation/wiki) on GitHub. 
+The main source of documentation for Apigee 127 and related components is the [Apigee 127 documentation wiki(https://github.com/apigee-127/a127-documentation/wiki) on GitHub. 
 
-Here are direct links to the command-line tool and example project docs:
+You can find additional documentation for related components, such as Volos.js in README files on GitHub. We provide links below. 
 
-* [Apigee 127 command-line tool reference](https://github.com/apigee-127/a127/blob/master/README.md)
+## <a ref='a127'></a>a127
 
-* [Twitter search example on Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md)
+The `a127` module includes a set of command-line tools for creating and managing Apigee 127 projects. 
 
-#### Dependencies
+####Installation
 
-This is a snapshot of the `apigee-127` dependencies listed in the module's `package.json` file. This is a sample only and dependencies and versions are subject to change. 
+The a127 command-line tools are installed with Apigee 127. You can find the [a127 project](https://github.com/apigee-127/a127) on GitHub. 
 
-**Note:** Dependencies that are specific to Apigee 127, such as swagger-tools and volos are described below. 
+#### Documentation
 
-      "dependencies": {
-          "apigee-access": "1.0.x",
-          "apigeetool": "",
-          "async": "0.8.x",
-          "commander": "2.3.x",
-          "debug": "1.0.x",
-          "express": "4.8.x",
-          "fs-reverse": "0.0.x",
-          "inquirer": "0.5.x",
-          "lodash": "2.4.x",
-          "ncp": "0.6.x",
-          "nodemon": "1.2.x",
-          "skeleton": "git://github.com/apigee-127/project-skeleton.git#master",
-          "swagger-editor-for-apigee-127": "2.x.x",
-          "swagger-tools": "^0.5.2",
-          "tail": "0.3.x",
-          "usergrid-installer": "0.0.x",
-          "volos": "git://github.com/apigee-127/volos.git#master",
-          "yamljs": "0.1.x"
-     }
-
+[a127 command-line tool reference](https://github.com/apigee-127/a127/blob/master/README.md)
 
 ## <a ref='apigee-access'></a>apigee-access
 
@@ -81,7 +64,7 @@ A basic, "hello world" Apigee 127 project. This project automatically cloned whe
 
 #### Installation
 
-This project is cloned from GitHub when you create a new Apigee 127 project. 
+This project is [cloned from GitHub](https://github.com/apigee-127/project-skeleton) when you create a new Apigee 127 project. 
 
 #### Documentation
 
@@ -95,7 +78,7 @@ The Swagger Editor for Apigee 127 lets you design your API specification and int
 
 Standard npm install. Installed with Apigee 127.
 
-####Documenation
+####Documentation
 
 See "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)" on the Apigee 127 doc wiki for details about the editor. 
 
@@ -107,7 +90,7 @@ Middleware for Node.js including Message Validation, Authorization and Routing.
 
 Standard npm install. Installed with Apigee 127. 
 
-####Documenation
+####Documentation
 
 See the `swagger-tools` [README](https://github.com/apigee-127/swagger-tools) on GitHub. 
 
@@ -135,80 +118,65 @@ See the `usergrid-installer` [README](https://www.npmjs.org/package/usergrid-ins
 
 ##<a ref='volos'></a>volos
 
-TBD
+Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-compatible services written in Node.js that make it possible for developers to easily add common API design patterns like security and traffic management to their code.
 
-###Installation
+####Installation
 
-Standard npm install. Installed with Apigee 127
+Standard npm install. Installed with Apigee 127. 
 
-###Documentation
+####Documentation
 
-TBD
+See "[Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)" on the Apigee 127 doc wiki. 
 
-### Modules included with Volos.js
+See also the [README](https://github.com/apigee-127/volos) file for `apigee-127/volos` on GitHub.
 
-      * quota/memory/volos-quota-memory
-      * quota/redis/volos-quota-redis
-      * quota/apigee/volos-quota-apigee
-     
-         * pointer to apigee-remote-proxy on github
-      * cache/memory/volos-cache-memory
-      * cache/redis/volos-cache-redis
-      * cache/apigee/volos-cache-apigee
+#### Modules included with Volos.js
 
-#Other related modules
+Volos includes a collection of modules for adding these features to an API:
 
-## a127-magic
+* Caching: Response caching that can be configured by URI or custom function.
 
-TBD
+* Analytics: Analytics that can published to Apigee Edge Analytics.
+
+* OAuth 2.0: Full OAuth 2.0 Server or OAuth 2.0 proxy to Apigee Edge.
+
+* Quota: Quota on a per-API, per-resource, per-header or per-parameter basis, or with a customized function.
+
+* Management: Manage developers and applications on Apigee Edge and Redis. 
+
+####Volos.js module documentation
+
+Here are links to the primary documentation for the main Volos.js modules:
+
+* [Caching doc](https://github.com/apigee-127/volos/tree/master/cache/common)
+* [OAuth 2.0 doc](https://github.com/apigee-127/volos/tree/master/oauth/common)
+* [Quota doc](https://github.com/apigee-127/volos/tree/master/quota/common)
+* [Management doc](https://github.com/apigee-127/volos/tree/master/management/common)
+
+## <a ref='a127magic'></a>a127-magic
+
+This is a utility module that installs all of the dependencies required for an Apigee 127 project. If you "require" this module, all relevant Apigee 127 modules will be available in your code. 
 
 ### Installation
 
-Standard npm install. Installed when you create a new Apigee 127 project. 
+Standard npm install. Included when you create a new Apigee 127 project. 
 
 ###Documentation
 
 See the [README](https://www.npmjs.org/package/a127-magic) file on npmjs.org. 
 
 
-## volos-swagger
+## <a ref='volosswagger'></a>volos-swagger
 
-Drives volos through configuration
+Provides Swagger vendor extenstions that let you configure Volos.js features (like caching and OAuth) in your project's `swagger.yaml` API specification file.  
 
 ##Installation
 
-Standard npm install. Installed when you create a new Apigee 127 project.
+Standard npm install. This module is included when you create a new Apigee 127 project (it is a dependency of a127-magic). 
 
 ##Documentation
 
 See the [README](https://www.npmjs.org/package/volos-swagger) on npmjs.org. 
 
 
-  
-
-   * apigee-127/volos
-
-      * quota/memory/volos-quota-memory
-      * quota/redis/volos-quota-redis
-      * quota/apigee/volos-quota-apigee
-     
-         * pointer to apigee-remote-proxy on github
-      * cache/memory/volos-cache-memory
-      * cache/redis/volos-cache-redis
-      * cache/apigee/volos-cache-apigee
-      * 
-    
-
-
-
-
-
-
-
-
-
-* [apigee-127/volos](https://github.com/apigee-127/volos)
-* [apigee-127/swagger-tools](https://github.com/apigee-127/swagger-tools)
-* [apigee-127/volos-swagger](https://github.com/apigee-127/volos/tree/master/swagger)
-* [apigee-127/example-project](https://github.com/apigee-127/example-project)
-* [apigee-127/project-skeleton](https://github.com/apigee-127/project-skeleton)
+ 
