@@ -1,6 +1,6 @@
 # What is Volos.js?
 
-Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-compatible services that make it possible for developers to easily add common API design patterns like security and traffic management to their code.  
+Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-compatible services written in Node.js that make it possible for developers to easily add common API design patterns like security and traffic management to their code.  
 
 # Volos.js features
 
