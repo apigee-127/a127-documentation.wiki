@@ -25,7 +25,7 @@
                   description: Success	
           
 
- `x-swagger-router-controller` is a custom Apigee 127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `controller/weather.js`.
+ `x-swagger-router-controller` is a custom Apigee 127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
 
   `x-volos-authorizations` can be used to apply schemes such as OAuth2 and `x-volos-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
@@ -34,6 +34,7 @@
 3. Now we can go ahead and implement the actual controller by creating a file called `weather.js` in the `api/controllers` folder. 
 4. The `weather.js` file should contain a function that will take in request and response objects, query the Open Weather Map API using the city query parameter and return the current weather conditions. Open Weather returns a JSON object. Finally, we also need to export this function so that it is available to the outside world.
 
+```javascript
         'use strict';
 
         var util = require('util');
@@ -52,8 +53,9 @@
             res.json(resp.main.temp);
           });     
         }
+```
 5. The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
-        
+```yaml        
         responses:
           "200":
             description: Success
@@ -63,9 +65,9 @@
             description: Error
             schema:
               $ref: "#/definitions/ErrorResponse"
-
+```
  In the schema we use the `$ref` type to refer to another YAML object defined under definitions:
-        
+```yaml        
         definitions:
           HelloWorldResponse:
             required:
@@ -85,3 +87,4 @@
             properties:
               temp:
                 type: float
+```
