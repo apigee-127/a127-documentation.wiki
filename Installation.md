@@ -1,37 +1,27 @@
-## Installation
+# Installation
 
-The `apigee-127` module and its dependencies are designed for Node.js and is available through npm:
+Installation of `apigee-127` is done either through npm or by cloning and linking the code from GitHub.  This document covers the installation details for installing from npm.
 
-`npm install -g apigee-127`
+## Installation from NPM
 
-The `-g` option automatically places the `a127` command-line commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. 
+The `apigee-127` module and its dependencies are designed for Node.js and is available through npm using the following command:
 
-Typically, the `-g` option places modules in: `/usr/local/lib/node_modules/apigee-127`. 
-
-Here are the dependencies of `a127-magic` and the `a127` CLI:
-```json
-{
-	"dependencies": {
-    "apigee-access": "1.0.x",
-    "apigeetool": "",
-    "async": "0.8.x",
-    "commander": "2.3.x",
-    "debug": "1.0.x",
-    "express": "4.8.x",
-    "fs-reverse": "0.0.x",
-    "inquirer": "0.5.x",
-    "lodash": "2.4.x",
-    "ncp": "0.6.x",
-    "nodemon": "1.2.x",
-    "skeleton": "git://github.com/apigee-127/project-skeleton.git#master",
-    "swagger-editor-for-apigee-127": "2.x.x",
-		"swagger-tools": "",
-    "tail": "0.3.x",
-    "underscore": "",
-    "usergrid-installer": "0.0.x",
-    "volos-swagger": "",
-    "volos": "git://github.com/apigee-127/volos.git#master",
-    "yamljs": "0.1.x",
-	}
-}
+```bash
+npm install -g apigee-127
 ```
+
+> NOTE: The `-g` option automatically places the `a127` command-line commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. 
+> 
+> Typically, the `-g` option places modules in: `/usr/local/lib/node_modules/apigee-127` on *nix-based machines.
+
+## Location of Files
+
+Apigee-127 places most of its files that it depends on at a global level in `~/.a127`.  This includes an `accounts` file that has details about the configured accounts and an optional `usergrid` directory if you choose to download and use Usergrid through the `a127` command line.
+
+## Dependencies
+
+Here are the primary dependencies of relevant modules:
+* `swagger-tools`: [package.json](https://github.com/apigee-127/swagger-tools/blob/master/package.json)
+* `a127-magic`: [package.json](https://github.com/apigee-127/a127/blob/master/package.json)
+* `a127` CLI: [package.json](https://github.com/apigee-127/magic/blob/master/package.json)
+* `volos`: [package.json](https://github.com/apigee-127/volos/blob/master/package.json)
