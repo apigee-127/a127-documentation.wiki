@@ -7,7 +7,6 @@ The purpose of this Quick Start is to show you how easy and quickly you can get 
 3. Create a root folder for your Apigee 127 projects and cd to that folder.
 4. Execute: `a127 project create hello-world`
 5. `$ cd hello-world`
-6. `$ npm install`
 7. `$ a127 project start`
 9. In another terminal, run: `$ curl http://localhost:10010/hello?name=Me`.  You should see the response `Hello, Me`.
 
