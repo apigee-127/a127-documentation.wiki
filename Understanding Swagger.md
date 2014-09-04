@@ -32,7 +32,7 @@ Behind the scenes, Apigee 127 Swagger middleware validates and processes the Swa
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
 
 
-## <a name="helpwith"></a>Help me with YAML
+## <a name="helpwith"></a><a name="yaml"></a>Help me with YAML
 
 YAML is a data serialization/representation standard. If you're new to YAML, check out [www.yaml.org](http://www.yaml.org). Another excellent introduction is the [Wikipedia YAML entry](http://en.wikipedia.org/wiki/YAML).
 
