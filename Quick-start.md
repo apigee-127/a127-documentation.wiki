@@ -26,7 +26,7 @@ To understand what happens behind the scenes see: [Quick Start Deep Dive] (https
 * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
 
-Note: The [Skeleton Project] [skeleton] may change over time and the documentation here may not keep up.  If you have ideas to improve the skeleton - you know the drill: [Fork] [fork] & [Pull] [pull]
+> Note: The [Skeleton Project] [skeleton] may change over time and the documentation here may not keep up.  If you have ideas to improve the skeleton - you know the drill: [Fork] [fork] & [Pull] [pull]
 
 
 [skeleton]: https://github.com/apigee-127/project-skeleton
