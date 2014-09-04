@@ -8,7 +8,7 @@
 
 * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
 
-* [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
+* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
     * [Add a Path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
