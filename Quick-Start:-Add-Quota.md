@@ -11,9 +11,9 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
         }
 ```
 **Note:**  You can also use a quota implementation that uses Redis or Apigee as its provider. More information [here](https://github.com/apigee-127/volos).
-* Run, `npm install`. 
+* Run, `$ npm install`. 
 
-* Execute `a127 project edit` to open up the Swagger editor.
+* Execute `$ a127 project edit` to open up the Swagger editor.
 
 * In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory quota provider named 'quota' that you refer to later:
 ```yaml
@@ -33,9 +33,12 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
                 x-volos-apply:
                     quota: {}
 ```
-Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the example curl command:
-  
-        a127 project start
-        curl http://localhost:10010/hello\?name\=Me 
-
+Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the example curl command thrice:
+```bash
+        $ a127 project start
+        $ curl http://localhost:10010/hello\?name\=Me 
+        $ curl http://localhost:10010/hello\?name\=Me 
+        $ curl http://localhost:10010/hello\?name\=Me 
+          Error: exceeded quota<br> &nbsp; &nbsp;at...
+```
 The quota policy will only allow the first two requests per minute. From the third request onwards, you will get an error saying that the quota was exceeded.
