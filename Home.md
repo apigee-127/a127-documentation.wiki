@@ -14,6 +14,12 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
+
+    * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
+    * [Add a Path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
+    * [Add OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+
+
 * [Quick Start Deep Dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
 * [Twitter Search Example with Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md)
