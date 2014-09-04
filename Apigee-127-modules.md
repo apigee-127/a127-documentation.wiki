@@ -16,10 +16,10 @@ This topic describes the Node.js modules on which an Apigee 127 project depends.
 
 The `apigee-127` module provides everything you need to create new Apigee 127 projects, including the Swagger editor, Swagger Tools middleware, sample project skeleton, Volos.js, Usergrid, and the `a127` command-line tools. 
 
-###Installation
+####Installation
 For installation instructions, see "[Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)". 
 
-###Documentation
+####Documentation
 
 The main source of documentation for Apigee 127 is the [Apigee 127 documentation wiki(https://github.com/apigee-127/a127-documentation/wiki) on GitHub. 
 
@@ -29,7 +29,7 @@ Here are direct links to the command-line tool and example project docs:
 
 * [Twitter search example on Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md)
 
-### Dependencies
+#### Dependencies
 
 This is a snapshot of the `apigee-127` dependencies listed in the module's `package.json` file. This is a sample only and dependencies and versions are subject to change. 
 
@@ -67,11 +67,11 @@ The `apigee-access` module allows Node.js applications running on the Apigee Edg
 * Use the built-in distributed quota service.
 * Use the OAuth service.
 
-###Installation
+####Installation
 
 Standard npm install. Installed with `apigee-127`.
 
-###Documentation
+####Documentation
 
 See the `apigee-access` [README](https://github.com/apigee/apigee-access/blob/master/README.md) on GitHub. 
 
@@ -79,11 +79,11 @@ See the `apigee-access` [README](https://github.com/apigee/apigee-access/blob/ma
 
 A basic, "hello world" Apigee 127 project. This project automatically cloned when you create a new Apigee 127 project by executing `a127 project create`. 
 
-### Installation
+#### Installation
 
 This project is cloned from GitHub when you create a new Apigee 127 project. 
 
-### Documentation
+#### Documentation
 
 See the Apigee 127 "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)" to see how easy it is to get a new Apigee 127 API project up and running. 
 
@@ -91,11 +91,11 @@ See the Apigee 127 "[Quick start](https://github.com/apigee-127/a127-documentati
 
 The Swagger Editor for Apigee 127 lets you design your API specification and interactively preview its documentation for your Apigee 127 API project. 
 
-###Installation
+####Installation
 
 Standard npm install. Installed with Apigee 127.
 
-###Documenation
+####Documenation
 
 See "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)" on the Apigee 127 doc wiki for details about the editor. 
 
@@ -103,17 +103,17 @@ See "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wi
 
 Middleware for Node.js including Message Validation, Authorization and Routing. 
 
-###Installation
+####Installation
 
 Standard npm install. Installed with Apigee 127. 
 
-###Documenation
+####Documenation
 
 See the `swagger-tools` [README](https://github.com/apigee-127/swagger-tools) on GitHub. 
 
 See also the [Twitter search example on Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md) to see how the `x-swagger-router-controller` Swagger extension, based on `swagger-tools`, is used for API endpoint routing in an Apigee 127 project. 
 
-### Swagger Tools middleware components
+#### Swagger Tools middleware components
 
 Swagger tools provides these middleware comnponents. They provide services for message validation, authorization, and routing. 
 
@@ -125,11 +125,11 @@ Swagger tools provides these middleware comnponents. They provide services for m
 
 This module is designed to download a the version of Usergrid assigned in the package.json usergrid section. It was designed to allow the "embedding" of Usergrid within Apigee-127, but could potentially be used by other apps.
 
-### Installation 
+#### Installation 
 
 Standard npm install. Installed with Apigee 127. 
 
-###Documentation
+####Documentation
 
 See the `usergrid-installer` [README](https://www.npmjs.org/package/usergrid-installer) on npmjs.org. 
 
@@ -137,7 +137,7 @@ See the `usergrid-installer` [README](https://www.npmjs.org/package/usergrid-ins
 
 TBD
 
-##Installation
+###Installation
 
 Standard npm install. Installed with Apigee 127
 
