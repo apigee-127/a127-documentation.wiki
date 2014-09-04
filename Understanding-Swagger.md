@@ -107,26 +107,26 @@ Here's a brief description of the elements in the Apigee 127 Swagger file:
 
 *  **info:** - (Required) Provides metadata about the API.
 
-*  **host:** - The host serving the API. By default, a new project connects to a server running locally on port 10010. 
+*  **host:** - (Optional) The host serving the API. By default, a new project connects to a server running locally on port 10010. 
 
-*  **basePath:** - The base path on which the API is served, which is relative to the host. 
+*  **basePath:** - (Optional) The base path on which the API is served, which is relative to the host. 
 
-*  **schemes:** - A list of transfer protocol(s) of the API.
+*  **schemes:** - (Optional) A list of transfer protocol(s) of the API.
 
-*  **consumes:** - A list of MIME types the APIs can consume.
+*  **consumes:** - (Optional) A list of MIME types the APIs can consume.
 
-*  **produces:** - A list of MIME types the APIs can produce.
+*  **produces:** - (Optional) A list of MIME types the APIs can produce.
 
-*  **x-volos-resources:** - A custom Swagger extension for the [volos-swagger](https://github.com/apigee-127/volos/tree/master/swagger) module. The volos-swagger module lets you add  Volos.js features like quotas, caching, and OAuth 2.0 to your API by configuring them in the Swagger file. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
+*  **x-volos-resources:** - (Optional) A custom Swagger extension for the [volos-swagger](https://github.com/apigee-127/volos/tree/master/swagger) module. The volos-swagger module lets you add  Volos.js features like quotas, caching, and OAuth 2.0 to your API by configuring them in the Swagger file. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
 
 *  **paths:** - (Required) Defines the available operations on the API. You'll spend most of your time configuring the paths part of the file. You can read about the path element in the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). In general, the paths section specifies an operation's verb (like `get`), the endpoint for an API operation (like `/hello`), query parameters, and responses. 
 
-* **definitions:** - These represent the structure of complex objects such as request and response bodies. For example, you might have a collection of `/users` that returns an array of `user` objects. You would describe these with two definitions: 1) to describe the `User` object, and 2) the definition of the `Users` array. Swagger uses [JSON-schema](http://json-schema.org/).
+* **definitions:** - (Optional) These represent the structure of complex objects such as request and response bodies. For example, you might have a collection of `/users` that returns an array of `user` objects. You would describe these with two definitions: 1) to describe the `User` object, and 2) the definition of the `Users` array. Swagger uses [JSON-schema](http://json-schema.org/).
 
 In the Apigee 127 Swagger file, the paths section also includes these custom extensions:
 
-* **x-swagger-router-controller:** - This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee 127 project. This extension is provided through the [`swagger-tools`](https://github.com/apigee-127/swagger-tools) middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
+* **x-swagger-router-controller:** - (Optional) This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee 127 project. This extension is provided through the [`swagger-tools`](https://github.com/apigee-127/swagger-tools) middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
 
-* **x-volos-authorizations:** - This extension applies volos authorization to the API operation. You can use this extension to add OAuth 2.0 security, for example. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
+* **x-volos-authorizations:** - (Optional) This extension applies Volos.js authorization to the API operation. You can use this extension to add OAuth 2.0 security, for example. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
 
-* **x-volos-apply:** - This extension applies specified volos modules, and they use the configurations specified in the x-volos-resources extension, described previously. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
+* **x-volos-apply:** - (Optional) This extension applies specified volos modules, and they use the configurations specified in the x-volos-resources extension, described previously. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
