@@ -1,14 +1,14 @@
 # What is Apigee 127?
 
-* [Overview ](#overview)
-* [Programming model](#programming_model)
+* [Quick overview](#overview)
+* [The Model-first Apigee 127 programming model](#programming_model)
 * [Get started](#getstarted)
 
-## <a name="overview"></a> Overview of Apigee 127
+## <a name="overview"></a>Quick overview of Apigee 127
 
-Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime.
+Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
 
-Here's what Apigee 127 includes:
+Apigee 127 includes:
 
 * A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee 
 
@@ -22,14 +22,14 @@ Here's what Apigee 127 includes:
 
 * An easy-to-manage local [Usergrid] [usergrid] runtime and portal
 
-## <a name="programming_model"></a>The Model-First Apigee 127 Programming Model
+## <a name="programming_model"></a>The Model-first Apigee 127 programming model
 
-The focal point of the Apigee 127 experience is using a standard model for building APIs.  From this standard model a great deal can be inferred from your API, such as:
+The focus of Apigee 127 is using a standard model for building APIs.  From this standard model, Apigee 127 middleware can infer a lot from your API, such as:
 
 * What type of resources are needed to make it run
 * What authorization scopes should be applied to which paths?
 
-Combining the `swagger-tools` and Volos.js middleware, Apigee 127 enables you to quickly build robust, high quality APIs by offloading a lot of the work needed to do so.  From the Swagger 2.0 model Apigee 127 creates the server-side flows and middleware specified in the Swagger specification, leaving the core logic of the API up to API developers.
+Combining the Node.js `swagger-tools` and Volos.js middleware modules, Apigee 127 enables you to quickly build robust, high quality APIs by offloading a lot of the work needed to do so.  From the Swagger 2.0 model, Apigee 127 creates the server-side flows and middleware specified in the Swagger specification, leaving the core logic of the API up to API developers.
 
 The programming flow for an Apigee 127 project looks like this:
 
