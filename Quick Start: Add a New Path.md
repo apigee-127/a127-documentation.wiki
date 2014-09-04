@@ -1,9 +1,9 @@
 # Quick Start: Add a New Path
 
 1. First, open up the swagger editor by running:
-    `a127 project edit`
+    `$ a127 project edit`
 2. Under the `paths` object, add the new path as follows:
-
+```yaml
         paths:
           /weather:
             x-swagger-router-controller: weather
@@ -17,13 +17,13 @@
               parameters:
                 - name: city
                   in: query
-                  description: The city you want weather for in the form city,country
+                  description: "The city you want weather for in the form city,country"
                   required: true
                   type: string
               responses:
                 "200":
                   description: Success	
-          
+```          
 
  `x-swagger-router-controller` is a custom Apigee 127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
 
