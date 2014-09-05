@@ -18,7 +18,7 @@ That's it - You have now created and started your first project with Apigee-127!
 * [Add a Quota] [quickstart-add-qouta]
 * [Add a Path] [quickstart-add-path]
 * [Operating in Mock Mode] [quickstart-mock-mode]
-* [Implement a Controller] [quickstart-add-path]
+* [Implement a Controller] [quickstart-implement-controller]
 * [Add Caching] [quickstart-add-caching]
 * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
 * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
@@ -33,6 +33,7 @@ That's it - You have now created and started your first project with Apigee-127!
 [pull]: https://help.github.com/articles/using-pull-requests
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
 [quickstart-add-path]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path
+[quickstart-implement-controller]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Implement-a-Controller
 [quickstart-mock-mode]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Operating-in-Mock-Mode
 [quickstart-add-caching]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching
 [quickstart-deploy-edge]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge
