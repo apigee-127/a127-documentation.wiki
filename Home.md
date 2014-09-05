@@ -4,6 +4,8 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 ## Contents
 
+###Contents
+
 * [What is Apigee 127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
 * [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
@@ -12,17 +14,16 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
 
-* [Quick Start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
+* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
+
+    * [Adding a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
+    * [Adding OAuth 2.0 security](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+    * [Adding an API path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
 
 
-    * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
-    * [Add a Path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
-    * [Add OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+* [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
-
-* [Quick Start Deep Dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
-
-* [Twitter Search Example with Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md)
+* [Twitter search example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
 
 * [Apigee 127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
 
@@ -31,4 +32,5 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
+
 
