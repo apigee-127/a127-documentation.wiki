@@ -8,25 +8,20 @@ To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
 
-## Basic path
+## Basic deploy command
 
 From the root directory of your Apigee 127 project, run:
 
     `a127 project deploy`
 
-Apigee 127 bundles up your project and deploys it to Edge. 
+Apigee 127 bundles up your project and deploys it to Edge. It uses the Apigee account information stored in the currently active Apigee 127 account. 
 
-## Test your API on Edge
-
-TBD
 
 ## Detailed description
 
 The `a127 project deploy` command uses `apigeetool` behind the scenes to deploy your Apigee 127 project to Apigee Edge. 
 
-The command reads your Apigee 127 project account information. 
-
-The `a127 project deploy` with these options:
+The `a127 project deploy` command includes these options:
 
 * -h or --help
     >Prints usage information to standard output
@@ -49,9 +44,19 @@ The `a127 project deploy` with these options:
 * -d or --docs [path]
     >Overrides the base path from where your API's documentation is accessed. The default is `/docs`.
 
+## Test your API on Edge
+
+`curl http://ORG-ENV.apigee.net/PROJECT-NAME'`
+
+Substitute the name of your organization on Apigee Edge, the name of the environment to deploy to (e.g., test), and the name of the deployed project. By default, the name is `a127-<project-name>`, where `<project-name` is the name of your Apigee 127 project. You can specify a different name if you deploy with the -n option. 
+
 ##Examples
 
-TBD
+`a127 project deploy -n myproxy`
+    >Deploys the project to Apigee Edge as an API proxy named `myproxy`.
+
+`a127 project deploy -m myfile.js`
+    >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
 
 
 
