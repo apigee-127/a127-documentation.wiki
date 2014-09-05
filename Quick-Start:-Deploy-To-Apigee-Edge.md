@@ -75,6 +75,3 @@ Substitute the name of your organization on Apigee Edge, the name of the environ
 `a127 project deploy -m myfile.js`
     >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
 
-
-
-
