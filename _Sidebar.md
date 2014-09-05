@@ -10,9 +10,10 @@
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
-    * [Add a Quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
-    * [Add a Path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
-    * [Add OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+    * [Adding a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
+    * [Add OAuth 2.0 security](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+    * [Adding an API path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
+
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
