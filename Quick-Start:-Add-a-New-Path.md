@@ -90,11 +90,11 @@
           "200":
             description: Success
             schema:
-              $ref: "#/definitions/WeatherResponse"
+              $ref: WeatherResponse
           default:
             description: Error
             schema:
-              $ref: "#/definitions/ErrorResponse"
+              $ref: ErrorResponse
 ```
 
 Then in the `#/definitions` section of the Swagger document we would define the `WeatherResponse` model:
