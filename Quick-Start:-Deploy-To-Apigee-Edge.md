@@ -11,7 +11,7 @@
 
 TBD
 
-## <a ref="prerequisites">Prerequisites
+## <a ref="prerequisites"></a>Prerequisites
 
 To deploy your Apigee 127 project to Apigee Edge you'll need:
 
