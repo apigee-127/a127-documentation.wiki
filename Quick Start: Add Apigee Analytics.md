@@ -32,5 +32,6 @@
   ```
 * Run the application as before, by executing `a127 project start`. Test the program using curl:
  ```bash
-  curl http://127.0.0.1:10010/?city
+  curl http://127.0.0.1:10010/weather\?city\=San%20Jose,CA
  ```
+  Run the command at least ten times. Then you can verify that the analytics shows up on the Apigee UI by looking at API Proxy performance under the Analytics menu.
