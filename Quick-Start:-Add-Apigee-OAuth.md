@@ -71,15 +71,3 @@ OAuth volos follows a similar pattern as the quota and caching modules.
         x-volos-authorizations:
           oauth2: {}
 ```
-
-* Before running the app, you have to ensure `apigeeProxyKey` and `apigeeProxyUri` are properly set. To set these:
-```bash
-    a127 account setValue apigeeProxyKey CONSUMERKEY
-    a127 account setValue apigeeProxyUri PROXYURI
-```
-where:
-
- - CONSUMERKEY is the Consumer Key for the developer app that was created on Apigee Edge through the UI or using the `volos-management` module.
-
- - PROXYURI is `https://ORG-ENV.apigee.net/apigee-remote-proxy`, where ORG is your organization name on Apigee Edge, and ENV is the environment where the proxy is deployed. For example:
-    ` https://jdoe-test.apigee.net/apigee-remote-proxy`
