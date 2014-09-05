@@ -1,9 +1,12 @@
 # Deploying your Apigee 127 project to Apigee Edge
 
+* [Why deploy to Apigee Edge?](#why)
 * [Basic deploy command](#basic)
 * [Detailed description](#description)
 * [Test your app on Edge](#test)
 * [Examples](#examples)
+
+## <a ref="why"></a>Why deploy to Apigee Edge?
 
 To deploy your Apigee 127 project to Apigee Edge you'll need:
 
