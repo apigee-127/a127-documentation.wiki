@@ -1,4 +1,4 @@
-# Adding a Quota using Apigee-127
+# Adding a Quota using Apigee 127
 
 An API quota specifies the number of request messages that an app is allowed to submit to an API over the course of a time unit of hours, minutes, or days. 
 
