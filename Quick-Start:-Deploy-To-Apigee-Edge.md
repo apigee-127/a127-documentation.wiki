@@ -1,4 +1,4 @@
-# Quick Start: Deploy Apigee-127 Project to Apigee Edge
+# Deploy your Apigee 127 project to Apigee Edge
 
 * [Basic deploy command](#basic)
 * [Detailed description](#description)
