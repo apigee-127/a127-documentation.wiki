@@ -1,6 +1,7 @@
 * [What is Swagger?](#whatisswagger)
 * [How does Apigee 127 use Swagger?](#howdoes)
 * [Help me with YAML](#helpwith)
+* [Next step](#nextstep)
 
 
 ## <a name="whatisswagger"></a>What is Swagger?
@@ -37,6 +38,6 @@ YAML is a data serialization/representation standard. If you're new to YAML, che
 
 YAML is intended to be easy for humans to read. Every Apigee 127 project includes a Swagger 2.0 compliant configuration file that is written in YAML. 
 
-## Next step
+## <a name="nextstep"></a>Next step
 
 Now that you know a little about Swagger, go to the next topic "[The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)" for details on the elements and extensions you need to know about to build an Apigee 127 model.
