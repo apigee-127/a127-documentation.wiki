@@ -10,9 +10,14 @@
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
-    * [Adding a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
-    * [Adding OAuth 2.0 security](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
-    * [Adding an API path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
+    * [Add a Quota] [quickstart-add-qouta]
+    * [Add a Path] [quickstart-add-path]
+    * [Operating in Mock Mode] [quickstart-mock-mode]
+    * [Implement a Controller] [quickstart-implement-controller]
+    * [Add Caching] [quickstart-add-caching]
+    * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
+    * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
+    * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
