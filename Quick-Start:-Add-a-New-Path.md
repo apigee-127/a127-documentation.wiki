@@ -30,21 +30,8 @@
 
   The other keys conform to the Swagger 2.0 [specifications](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). The parameters is a YAML array that defines all the parameters required for the call. The responses object defines the response specifications for response codes.
 
-* The Swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
-  
-  ```yaml        
-      responses:
-        "200":
-          description: Success
-          schema:
-            $ref: "#/definitions/WeatherResponse"
-        default:
-          description: Error
-          schema:
-            $ref: "#/definitions/ErrorResponse"
-  ```
-  
-The Open Weather API returns an object that looks like the following:
+* The Swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above.   
+ The Open Weather API returns an object that looks like the following:
 ```json
 {
     "coord": {
@@ -94,7 +81,23 @@ The Open Weather API returns an object that looks like the following:
     "cod": 200
 }
 ```
-  In the schema we use the `$ref` type to refer to another YAML object defined under definitions:
+ The cleanest way to define a model (schema) is to add it in the `#/definitions` section of the document and use `$ref` to refer to it from our path/operation.  Below, we are specifying the model for a 200 response, referring to the `WeatherResponse` model and then the default model for all other responses referring to the `ErrorResponse` model:
+```yaml    
+    paths:
+      /weather:
+        ...      
+        responses:
+          "200":
+            description: Success
+            schema:
+              $ref: "#/definitions/WeatherResponse"
+          default:
+            description: Error
+            schema:
+              $ref: "#/definitions/ErrorResponse"
+```
+
+Then in the `#/definitions` section of the Swagger document we would define the `WeatherResponse` model:
   ```yaml        
 definitions:
   WeatherResponse:
@@ -126,4 +129,4 @@ definitions:
     id: int32
     name: string
     cod: int32
-```
+  ```
