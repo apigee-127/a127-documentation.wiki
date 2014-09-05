@@ -11,7 +11,7 @@
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Adding a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
-    * [Add OAuth 2.0 security](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
+    * [Adding OAuth 2.0 security](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
     * [Adding an API path](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path)
 
 
