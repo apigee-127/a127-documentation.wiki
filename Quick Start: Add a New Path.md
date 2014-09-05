@@ -1,4 +1,4 @@
-# Quick Start: Add a New Path
+# Adding a new path to your API
 
 * First, open up the swagger editor by running:
     `$ a127 project edit`
