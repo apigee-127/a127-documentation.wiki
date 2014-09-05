@@ -39,8 +39,8 @@
     },
   ```
   The `weather` function should look as follows:
-  ```javascript
-  'use strict';
+```javascript
+'use strict';
 
 var util = require('util');
 var request = require('request');
@@ -55,7 +55,8 @@ function weather(req, res) {
   console.log('Executing request: '+url);
   request.get(url).pipe(res);
   };
-  ```
+```
+
 * The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
   
   ```yaml        
