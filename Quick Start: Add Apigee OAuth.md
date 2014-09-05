@@ -71,3 +71,5 @@ OAuth volos follows a similar pattern as the quota and caching modules.
         x-volos-authorizations:
           oauth2: {}
 ```
+
+You can also add [caching](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching), [quotas](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota), [analytics](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics), and [deploy to Apigee](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge).
