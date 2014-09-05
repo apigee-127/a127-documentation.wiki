@@ -1,4 +1,4 @@
-#Implementing an API controller
+##Implementing an API controller
 
 * Now we can go ahead and implement the actual controller by creating a file called `weather.js` in the `api/controllers` folder.
 
@@ -31,3 +31,6 @@
   ```bash
     curl http://localhost:10010/weather\?city\=San%20Jose,CA
   ```
+
+## <a name="nextstep"></a>Next steps
+After implementing the controller, you can [add caching](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching) to the path, [use a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota), or [apply OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth). You can also go ahead an [deploy it to Apigee Edge](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge) or [start using analytics](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics).
