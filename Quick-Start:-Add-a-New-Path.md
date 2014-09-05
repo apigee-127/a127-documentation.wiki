@@ -42,20 +42,19 @@
   ```javascript
   'use strict';
 
-  var util = require('util');
-  var request = require('request');
+var util = require('util');
+var request = require('request');
 
-  module.exports = {
-    weather: weather
-  }
+module.exports = {
+  weather: weather
+}
 
-  function weather(req, res) {
-    var city = req.swagger.params.city.value;
-    var url = "http://api.openweathermap.org/data/2.5/weather?q="+city+"&units=imperial";
-    request(url, function(err, resp, body) {
-      res.json(JSON.parse(body).main.temp);
-    });
-  }
+function weather(req, res) {
+  var city = req.swagger.params.city.value;
+  var url = "http://api.openweathermap.org/data/2.5/weather?q="+city+"&units=imperial";
+  console.log('Executing request: '+url);
+  request.get(url).pipe(res);
+  };
   ```
 * The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
   
