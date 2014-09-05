@@ -175,6 +175,6 @@ definitions:
           type: "number"
 ```
 
-## <a name="nextstep"></a>Next step
+## <a name="nextstep"></a>Next steps
 
 Now that you know have added a path, its time to [implement the actual controller](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Implement-a-Controller) 
