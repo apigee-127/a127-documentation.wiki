@@ -1,5 +1,3 @@
-# Quick start
-
 The purpose of this Quick Start is to show you how easy and quickly you can get a simple API up and running using Apigee-127.
 
 ## First steps
