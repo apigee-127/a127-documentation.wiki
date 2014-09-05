@@ -98,35 +98,79 @@
 ```
 
 Then in the `#/definitions` section of the Swagger document we would define the `WeatherResponse` model:
-  ```yaml        
+```yaml
 definitions:
   WeatherResponse:
-    coord:
-      lon: float
-      lat: float
-    sys:
-      type: int32
-      id: int32
-      message: float
-      country: string
-      sunrise: int32
-      sunset: int32
-    weather:
-      array: int32
-    base: string
-    main:
-      temp: float
-      pressure: int32
-      humidity: int32
-      temp_min: float
-      temp_max: float
-    wind:
-      speed: float
-      deg: int32
-    clouds:
-      all: int32
-    dt: int32
-    id: int32
-    name: string
-    cod: int32
-  ```
+  type: "object"
+  properties: 
+    base: 
+      type: "string"
+    clouds: 
+      type: "object"
+      properties: 
+        all: 
+          type: "number"
+    cod: 
+      type: "number"
+    coord: 
+      type: "object"
+      properties: 
+        lat: 
+          type: "number"
+        lon: 
+          type: "number"
+    dt: 
+      type: "number"
+    id: 
+      type: "number"
+    main: 
+      type: "object"
+      properties: 
+        humidity: 
+          type: "number"
+        pressure: 
+          type: "number"
+        temp_max: 
+          type: "number"
+        temp_min: 
+          type: "number"
+        temp: 
+          type: "number"
+    name: 
+      type: "string"
+    sys: 
+      type: "object"
+      properties: 
+        country: 
+          type: "string"
+        id: 
+          type: "number"
+        message: 
+          type: "number"
+        sunrise: 
+          type: "number"
+        sunset: 
+          type: "number"
+        type: 
+          type: "number"
+    weather: 
+      type: "array"
+      items: 
+        type: "object"
+        properties: 
+          description: 
+            type: "string"
+          icon: 
+            type: "string"
+          id: 
+            type: "number"
+          main: 
+            type: "string"
+    wind: 
+      type: "object"
+      properties: 
+        deg: 
+          type: "number"
+        speed: 
+          type: "number"
+```
