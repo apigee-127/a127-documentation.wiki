@@ -47,3 +47,5 @@ Now, try running the app as in the [quickstart](https://github.com/apigee-127/a1
           Error: exceeded quota<br> &nbsp; &nbsp;at...
 ```
 The quota policy will only allow the first two requests per minute. From the third request onwards, you will get an error saying that the quota was exceeded.
+
+You can also add [caching](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching), [OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth), [analytics](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics), and [deploy to Apigee](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge).
