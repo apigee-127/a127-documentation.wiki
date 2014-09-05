@@ -30,4 +30,7 @@
     x-volos-apply:
       analytics: {}
   ```
-* Run the application as before, by executing `a127 project start`. 
+* Run the application as before, by executing `a127 project start`. Test the program using curl:
+ ```bash
+  curl http://127.0.0.1:
+ ```
