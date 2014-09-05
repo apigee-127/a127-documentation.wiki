@@ -1,7 +1,7 @@
 # Quick Start: Add Apigee Analytics
 
 * Add `volos-analytics-apigee` to your dependencies:
-* Execute: `npm install `
+* Execute: `$ npm install `
 * Open up the swagger editor by running `a127 project edit`  and add analytics to `x-volos-resources`:
   
   ```yaml
