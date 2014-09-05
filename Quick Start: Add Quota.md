@@ -1,5 +1,7 @@
 # Adding a Quota using Apigee-127
 
+An API quota specifies the number of request messages that an app is allowed to submit to an API over the course of a time unit of hours, minutes, or days. 
+
 Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your Swagger document!
 
 * First, update your `package.json` file in your project to include the `volos-quota-memory": ` module under 
