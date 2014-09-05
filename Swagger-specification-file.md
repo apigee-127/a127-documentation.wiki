@@ -1,8 +1,16 @@
 # <a name="understandingthespec"></a>Understanding the Swagger specification file
 
+* [Intro](#intro)
+* [The default Swagger specification file for Apigee 127 projects](#default)
+* [Apigee 127 Swagger specification reference](#reference)
+
+## <a name="intro"></a>Intro
+
 When you execute `a127 project create myproject`, a default Swagger model is placed in `myproject/api/swagger/swagger.yaml`. This model conforms to the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). 
 
 >Note: For a quick intro to swagger, see "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)". 
+
+## <a name="default"></a>The default Swagger specification file for Apigee 127 projects
 
 Here is the entire `swagger.yaml` file that is provisioned for a new Apigee 127 project: 
 
@@ -61,6 +69,9 @@ definitions:
       message:
         type: "string"
 ```
+
+ ## <a name="reference"></a>Apigee 127 Swagger specification reference
+
 The Swagger file includes a number of standard Swagger 2.0 specification elements. You can read about them in the [Swagger 2.0 specification](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). 
 
 Here's a brief description of the elements in the Apigee 127 Swagger file:
