@@ -30,7 +30,7 @@
 
   The other keys conform to the Swagger 2.0 [specifications](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). The parameters is a YAML array that defines all the parameters required for the call. The responses object defines the response specifications for response codes.
 
-* The swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
+* The Swagger specification allows us to define both the request and the response model. We defined the request parameters for the weather path above. To specify the response model, we need to add the schema field to our responses.
   
   ```yaml        
       responses:
@@ -44,25 +44,86 @@
             $ref: "#/definitions/ErrorResponse"
   ```
   
+The Open Weather API returns an object that looks like the following:
+```json
+{
+    "coord": {
+        "lon": -77.58,
+        "lat": 35.27
+    },
+    "sys": {
+        "type": 1,
+        "id": 1786,
+        "message": 0.1057,
+        "country": "United States of America",
+        "sunrise": 1409913972,
+        "sunset": 1409959883
+    },
+    "weather": [
+        {
+            "id": 500,
+            "main": "Rain",
+            "description": "light rain",
+            "icon": "10n"
+        },
+        {
+            "id": 211,
+            "main": "Thunderstorm",
+            "description": "thunderstorm",
+            "icon": "11n"
+        }
+    ],
+    "base": "cmc stations",
+    "main": {
+        "temp": 78.58,
+        "pressure": 1021,
+        "humidity": 88,
+        "temp_min": 73.4,
+        "temp_max": 82.4
+    },
+    "wind": {
+        "speed": 5.62,
+        "deg": 40
+    },
+    "clouds": {
+        "all": 90
+    },
+    "dt": 1409876198,
+    "id": 4474436,
+    "name": "Kinston",
+    "cod": 200
+}
+```
   In the schema we use the `$ref` type to refer to another YAML object defined under definitions:
   ```yaml        
-  definitions:
-    HelloWorldResponse:
-      required:
-        - message
-      properties:
-        message:
-          type: string
-    ErrorResponse:
-      required:
-        - message
-      properties:
-        message:
-          type: string
-    WeatherResponse:
-      required:
-        - temp
-      properties:
-        temp:
-          type: float
-  ```
+definitions:
+  WeatherResponse:
+    coord:
+      lon: float
+      lat: float
+    sys:
+      type: int32
+      id: int32
+      message: float
+      country: string
+      sunrise: int32
+      sunset: int32
+    weather:
+      array: int32
+    base: string
+    main:
+      temp: float
+      pressure: int32
+      humidity: int32
+      temp_min: float
+      temp_max: float
+    wind:
+      speed: float
+      deg: int32
+    clouds:
+      all: int32
+    dt: int32
+    id: int32
+    name: string
+    cod: int32
+```
