@@ -2,7 +2,7 @@
 
 * [Why deploy to Apigee Edge?](#why)
 * [Prerequesites](#prerequisites)
-* [Basic deploy command](#basic)
+* [Basic steps](#basic)
 * [Detailed description](#description)
 * [Test your app on Edge](#test)
 * [Examples](#examples)
@@ -21,7 +21,7 @@ To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
 
-## <a ref="basic"></a>Basic deploy command
+## <a ref="basic"></a>Basic steps
 
 If you do not have one, you must create an Apigee 127 account with your Apigee Edge account information. Enter this command and follow the prompts:
 
