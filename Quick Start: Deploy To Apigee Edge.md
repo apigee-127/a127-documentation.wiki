@@ -16,7 +16,7 @@ When Apigee 127 applications are deployed to the Apigee Edge platform, they will
 To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 * An account on [Apigee.com](https://accounts.apigee.com/accounts/sign_up)
-* An Apigee 127 account configured with your Apigee.com account information
+* An Apigee 127 account configured with your Apigee.com account information.
    For example: `a127 account create <my_account>`
 
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
