@@ -24,3 +24,7 @@
       request.get(url).pipe(res);
     };
     ```
+* Try running the program by executing `a127 project start` and use the following curl command:
+  ```bash
+    curl http://localhost:10010/weather\?city\=San%20Jose,CA
+  ```

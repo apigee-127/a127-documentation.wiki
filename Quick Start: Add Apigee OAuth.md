@@ -1,7 +1,7 @@
 # Adding OAuth 2.0 security using Apigee 127
 
 OAuth volos follows a similar pattern as the quota and caching modules.
-* First, add the `volos-oauth-apigee`, module you dependencies in `package.json`:
+* First, add the `volos-oauth-apigee` module to your dependencies in `package.json`:
 ```json
     "dependencies": {
          "express": "",
