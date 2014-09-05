@@ -9,7 +9,7 @@
 
 ## <a ref="why"></a>Why deploy to Apigee Edge?
 
-TBD
+When Apigee 127 applications are deployed to the Apigee Edge platform, they will take advantage of local optimizations so that they run with the best possible availability, scalability, and performance. 
 
 ## <a ref="prerequisites"></a>Prerequisites
 
@@ -70,7 +70,6 @@ Substitute the name of your organization on Apigee Edge, the name of the environ
 
 `a127 project deploy -m myfile.js`
     >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
-
 
 
 
