@@ -1,7 +1,7 @@
 # <a name="understandingthespec"></a>Understanding the Swagger specification file
 
 * [Intro](#intro)
-* [The default Swagger specification file for Apigee 127 projects](#default)
+* [The default Swagger specification file listing for Apigee 127 projects](#default)
 * [Apigee 127 Swagger specification reference](#reference)
 
 ## <a name="intro"></a>Intro
@@ -10,7 +10,7 @@ When you execute `a127 project create myproject`, a default Swagger model is pla
 
 >Note: For a quick intro to swagger, see "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)". 
 
-## <a name="default"></a>The default Swagger specification file for Apigee 127 projects
+## <a name="default"></a>The default Swagger specification file listing for Apigee 127 projects
 
 Here is the entire `swagger.yaml` file that is provisioned for a new Apigee 127 project: 
 
