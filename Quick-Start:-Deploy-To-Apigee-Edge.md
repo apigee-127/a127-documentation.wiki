@@ -1,5 +1,10 @@
 # Quick Start: Deploy Apigee-127 Project to Apigee Edge
 
+* [Basic deploy command](#basic)
+* [Detailed description](#description)
+* [Test your app on Edge](#test)
+* [Examples](#examples)
+
 To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 * An account on [Apigee.com](https://accounts.apigee.com/accounts/sign_up)
@@ -8,7 +13,7 @@ To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
 
-## Basic deploy command
+## <a ref="basic"></a>Basic deploy command
 
 From the root directory of your Apigee 127 project, run:
 
@@ -17,7 +22,7 @@ From the root directory of your Apigee 127 project, run:
 Apigee 127 bundles up your project and deploys it to Edge. It uses the Apigee account information stored in the currently active Apigee 127 account. 
 
 
-## Detailed description
+## <a ref="description"></a>Detailed description
 
 The `a127 project deploy` command uses `apigeetool` behind the scenes to deploy your Apigee 127 project to Apigee Edge. 
 
@@ -44,13 +49,13 @@ The `a127 project deploy` command includes these options:
 * -d or --docs [path]
     >Overrides the base path from where your API's documentation is accessed. The default is `/docs`.
 
-## Test your API on Edge
+## <a ref="test"></a>Test your API on Edge
 
 `curl http://ORG-ENV.apigee.net/PROJECT-NAME'`
 
 Substitute the name of your organization on Apigee Edge, the name of the environment to deploy to (e.g., test), and the name of the deployed project. By default, the name is `a127-<project-name>`, where `<project-name` is the name of your Apigee 127 project. You can specify a different name if you deploy with the -n option. 
 
-##Examples
+##<a ref="examples"></a>Examples
 
 `a127 project deploy -n myproxy`
     >Deploys the project to Apigee Edge as an API proxy named `myproxy`.
