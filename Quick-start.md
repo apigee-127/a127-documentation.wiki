@@ -23,7 +23,6 @@ That's it - You have now created and started your first project with Apigee-127!
 * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
 
-> Note: The [Skeleton Project] [skeleton] may change over time and the documentation here may not keep up.  If you have ideas to improve the skeleton - you know the drill: [Fork] [fork] & [Pull] [pull]
 
 
 [skeleton]: https://github.com/apigee-127/project-skeleton
