@@ -23,6 +23,10 @@ To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 ## <a ref="basic"></a>Basic deploy command
 
+If you do not have one, you must create an Apigee 127 account with your Apigee Edge account information. Enter this command and follow the prompts:
+
+    `a127 account create <my-account>`
+
 From the root directory of your Apigee 127 project, run:
 
     `a127 project deploy`
