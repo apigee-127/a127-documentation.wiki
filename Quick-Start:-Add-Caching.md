@@ -1,4 +1,4 @@
-# Quick Start: Add Caching
+# Adding caching to your API
 
 Adding caching is very similar to adding a quota.
 
