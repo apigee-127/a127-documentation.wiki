@@ -1,4 +1,4 @@
-# Quick Start: Add Apigee Analytics
+# Adding Apigee Edge Analytics to your API
 
 * Add `volos-analytics-apigee` to your dependencies:
 * Execute: `$ npm install `
