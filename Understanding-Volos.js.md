@@ -26,7 +26,7 @@ Developers can choose to configure Volos.js to run in several different modes:
 
 **Note:** If you run Volos.js on Apigee Edge or in conjunction with Apigee Edge, you must have an Apigee account and deploy a special proxy to Edge. The deployment steps are simple, and are covered here. (TBD -- add link)
 
-### <a herf='api-deployed-on-apigee-edge'></a>API deployed on Apigee Edge
+### <a name='api-deployed-on-apigee-edge'></a>API deployed on Apigee Edge
 
 You can deploy and run the entire API implementation on the Apigee Edge platform. 
 
@@ -36,7 +36,7 @@ You can deploy and run the entire API implementation on the Apigee Edge platform
 2. Volos leverages direct access to Apigee Edge Services.
 3. The API call is processed using the normal Apigee Edge flow. 
 
-## <a href='api-running-in-conjunction-with-apigee-edge'></a>Deployed anywhere and running in conjunction with Apigee Edge
+## <a name='api-running-in-conjunction-with-apigee-edge'></a>Deployed anywhere and running in conjunction with Apigee Edge
 
 Running locally or deployed to any Node.js environment of your choice, your API make calls to Apigee Edge to handle activities like caching, quota management, and OAuth. Volos provides the glue that binds together your API implementation and Apigee Edge. 
 
@@ -49,7 +49,7 @@ Running locally or deployed to any Node.js environment of your choice, your API 
 5. The API response is returned from the API implementation.
 6. (Optional) Metadata is sent to Edge for centralized analytics and monitoring. 
 
-## <a href='running-the-api-independently-of-apigee-edge'></a>Standalone: Running the API independently of Apigee Edge
+## <a name='running-the-api-independently-of-apigee-edge'></a>Standalone: Running the API independently of Apigee Edge
 
 You can also run your API locally, with caching and quota information either stored in-memory or in a Redis key/value store. A simple configuration lets you chose between the two. 
 
