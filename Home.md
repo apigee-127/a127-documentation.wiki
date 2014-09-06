@@ -27,7 +27,7 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
-* [Twitter search example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
+* [Apigee 127 Sample Projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
 
 * [Apigee 127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
 
