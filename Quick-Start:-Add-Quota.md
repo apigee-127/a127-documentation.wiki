@@ -64,6 +64,7 @@ paths:
               helper: volos
               function: quotaHelper
         get:
+          ...
 ```
 
 Using this annotation instructs Volos.js to call the helper module `volos` which it will look for in `api/helpers` by default.  Here is an example implementation that uses the `client_id` query parameter to evaluate and enforce the Quota:
