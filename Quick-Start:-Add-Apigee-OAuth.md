@@ -28,40 +28,40 @@ OAuth volos follows a similar pattern as the quota and caching modules.
 * In the Swagger configuration file, add OAuth under `x-volos-resources` as well as the necessarry Apigee configurations under `x-a127-config`:
  
 ```yaml
-        x-a127-config:
-          apigeeProxyKey: &apigeeProxyKey CONFIGURED
-          apigeeProxyUri: &apigeeProxyUri CONFIGURED
-        x-volos-resources:
-          oauth2:
-            provider: volos-oauth-apigee
-            options:
-              key: *apigeeProxyKey
-              uri: *apigeeProxyUri
-              validGrantTypes:
-                - client_credentials
-                - authorization_code
-                - implicit_grant
-                - password
-              passwordCheck:
-                helper: volos
-                function: passwordCheck
-            paths:
-              note: these will be placed in the paths section
-              authorize: /authorize
-              token: /accessToken
-              invalidate: /invalidate
-              refresh: /refresh
+x-a127-config:
+  apigeeProxyKey: &apigeeProxyKey CONFIGURED
+  apigeeProxyUri: &apigeeProxyUri CONFIGURED
+x-volos-resources:
+  oauth2:
+    provider: volos-oauth-apigee
+    options:
+      key: *apigeeProxyKey
+      uri: *apigeeProxyUri
+      validGrantTypes:
+        - client_credentials
+        - authorization_code
+        - implicit_grant
+        - password
+      passwordCheck:
+        helper: volos
+        function: passwordCheck
+    paths:
+      note: these will be placed in the paths section
+      authorize: /authorize
+      token: /accessToken
+      invalidate: /invalidate
+      refresh: /refresh
 ```
 
 * Next, we will have to implement the `passwordCheck` function in `api/helpers/volos.js`:
 ```javascript
-    module.exports.passwordCheck = passwordCheck;
+module.exports.passwordCheck = passwordCheck;
 
-    function passwordCheck(username, password, cb) {
-      // Implement as necessary
-      var passwordOk = (username === 'scott' && password === 'apigee');
-      cb(null, passwordOk);
-    }
+function passwordCheck(username, password, cb) {
+  // Implement as necessary
+  var passwordOk = (username === 'scott' && password === 'apigee');
+  cb(null, passwordOk);
+}
 ```
 
 * Finally, apply the authorizations in the needed paths in the swagger configuration:
