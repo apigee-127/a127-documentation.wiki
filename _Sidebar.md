@@ -14,7 +14,6 @@
 
     * [Add a Quota] [quickstart-add-qouta]
     * [Add a Path] [quickstart-add-path]
-    * [Operating in Mock Mode] [quickstart-mock-mode]
     * [Implement a Controller] [quickstart-implement-controller]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
