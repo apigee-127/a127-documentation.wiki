@@ -63,7 +63,7 @@ The `$ a127 project deploy` command includes these options:
 
 ## <a ref="test"></a>Test your API on Edge
 
-`$ curl http://ORG-ENV.apigee.net/PROJECT-NAME'`
+`$ curl http://ORG-ENV.apigee.net/PROJECT-NAME`
 
 Substitute the name of your organization on Apigee Edge, the name of the environment to deploy to (e.g., test), and the name of the deployed project. By default, the name is `a127-<project-name>`, where `<project-name` is the name of your Apigee 127 project. You can specify a different name if you deploy with the -n option. 
 
