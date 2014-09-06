@@ -70,8 +70,10 @@ Substitute the name of your organization on Apigee Edge, the name of the environ
 ##<a ref="examples"></a>Examples
 
 `$ a127 project deploy -n myproxy`
+
     >Deploys the project to Apigee Edge as an API proxy named `myproxy`.
 
 `$ a127 project deploy -m myfile.js`
+
     >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
 
