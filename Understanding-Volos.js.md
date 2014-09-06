@@ -4,7 +4,7 @@ Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-com
 
 # Volos.js features
 
-Volos.js includes Node.js modules for adding these features to an API:
+Volos.js includes Node.js modules for adding these services to an API:
 
 * **Caching:** Response caching that can be configured by URI or custom function.
 
