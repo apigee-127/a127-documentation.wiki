@@ -48,7 +48,7 @@ Now, try running the app as in the [quickstart](https://github.com/apigee-127/a1
 ```
 The quota policy will only allow the first two requests per minute. From the third request onwards, you will get an error saying that the quota was exceeded.
 
-# Using a Helper Function to Customize Quotas
+# Using a Helper Function for Customized Quotas
 
 The example above shows how you can enforce a global quota for your API - but what if you want per-Developer, per-App or per-Token Quotas?  We've got you covered!  You can also use a Helper function to customize how a Quota is caluculated.  
 
@@ -67,7 +67,7 @@ paths:
           ...
 ```
 
-Using this annotation instructs Volos.js to call the helper module `volos` which it will look for in `api/helpers` by default.  Here is an example implementation that uses the `client_id` query parameter to evaluate and enforce the Quota:
+Using this annotation instructs Volos.js to call the `quotaHelper` function of the helper module `volos` which it will look for in `api/helpers` by default.  Here is an example implementation that uses the `client_id` query parameter to evaluate and enforce the Quota:
 
 ```javascript
 module.exports = {
