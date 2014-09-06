@@ -17,7 +17,7 @@ To deploy your Apigee 127 project to Apigee Edge you'll need:
 
 * An account on [Apigee.com](https://accounts.apigee.com/accounts/sign_up)
 * An Apigee 127 account configured with your Apigee.com account information.
-   For example: `a127 account create <my_account>`
+   For example: `$ a127 account create <my_account>`
 
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
 
@@ -36,9 +36,9 @@ Apigee 127 bundles up your project and deploys it to Edge. It uses the Apigee ac
 
 ## <a ref="description"></a>Detailed description
 
-The `a127 project deploy` command uses `apigeetool` behind the scenes to deploy your Apigee 127 project to Apigee Edge. 
+The `$ a127 project deploy` command uses `apigeetool` behind the scenes to deploy your Apigee 127 project to Apigee Edge. 
 
-The `a127 project deploy` command includes these options:
+The `$ a127 project deploy` command includes these options:
 
 * -h or --help
     >Prints usage information to standard output
@@ -63,15 +63,15 @@ The `a127 project deploy` command includes these options:
 
 ## <a ref="test"></a>Test your API on Edge
 
-`curl http://ORG-ENV.apigee.net/PROJECT-NAME'`
+`$ curl http://ORG-ENV.apigee.net/PROJECT-NAME'`
 
 Substitute the name of your organization on Apigee Edge, the name of the environment to deploy to (e.g., test), and the name of the deployed project. By default, the name is `a127-<project-name>`, where `<project-name` is the name of your Apigee 127 project. You can specify a different name if you deploy with the -n option. 
 
 ##<a ref="examples"></a>Examples
 
-`a127 project deploy -n myproxy`
+`$ a127 project deploy -n myproxy`
     >Deploys the project to Apigee Edge as an API proxy named `myproxy`.
 
-`a127 project deploy -m myfile.js`
+`$ a127 project deploy -m myfile.js`
     >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
 
