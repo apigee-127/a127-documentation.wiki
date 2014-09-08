@@ -10,6 +10,8 @@ Apigee 127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
+* [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
+
 * [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
 
 * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
