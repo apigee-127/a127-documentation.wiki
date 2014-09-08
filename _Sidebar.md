@@ -23,7 +23,7 @@
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
-* [Apigee 127 Sample Projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
+* [Apigee 127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
 
 * [Apigee 127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
 
