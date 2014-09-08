@@ -2,7 +2,7 @@
 
 * Twitter search example: 
 
-    `[https://github.com/apigee-127/a127-documentation/wiki/Example-Project](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)`
+    `https://github.com/apigee-127/a127-documentation/wiki/Example-Project`
 
 * Apigee 127 samples GitHub Project: 
 
