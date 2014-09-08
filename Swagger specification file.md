@@ -105,7 +105,7 @@ In the Apigee 127 Swagger file, the paths section also includes these custom ext
 
 Other custom Apigee extensions to the Swagger model:
 
-* **x-a127-config:** Use this extension to configure authentication values required to run your API in conjunction with Apigee Edge. Lets you configure the apigeeProxyKey and `apigeeProxyUri`. The `apigeProxyKey` is used for authentication on Edge, and the `apigeeProxyUri` is the Uri location of the `apigee-remote-proxy` endpoint. These values are set when you create an Apigee account for your Apigee 127 project (`a127 project create myaccount`). For example:
+* **x-a127-config:** Use this extension to configure authentication values required to run your API in conjunction with Apigee Edge. Lets you configure the `apigeeProxyKey` and `apigeeProxyUri`. The `apigeProxyKey` is used for authentication on Edge, and the `apigeeProxyUri` is the Uri location of the `apigee-remote-proxy` endpoint. These values are set when you create an Apigee account for your Apigee 127 project (`a127 project create myaccount`). For example:
 
     ```yaml
     x-a127-config:
