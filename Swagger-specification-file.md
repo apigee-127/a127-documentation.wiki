@@ -102,3 +102,14 @@ In the Apigee 127 Swagger file, the paths section also includes these custom ext
 * **x-volos-authorizations:** - (Optional) This extension applies Volos.js authorization to the API operation. You can use this extension to add OAuth 2.0 security, for example. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
 
 * **x-volos-apply:** - (Optional) This extension applies specified volos modules, and they use the configurations specified in the x-volos-resources extension, described previously. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
+
+Other custom Apigee extensions to the Swagger model:
+
+* **x-a127-config:** Use this extension to configure authentication values required to run your API in conjunction with Apigee Edge. Lets you configure the apigeeProxyKey and `apigeeProxyUri`. The `apigeProxyKey` is used for authentication on Edge, and the `apigeeProxyUri` is the Uri location of the `apigee-remote-proxy` endpoint. These values are set when you create an Apigee account for your Apigee 127 project (`a127 project create myaccount`). For example:
+
+    ```yaml
+    x-a127-config:
+        apigeeProxyKey: &apigeeProxyKey CONFIGURED
+        apigeeProxyUri: &apigeeProxyUri CONFIGURED
+    ```
+
