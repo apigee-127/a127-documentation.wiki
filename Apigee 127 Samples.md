@@ -2,7 +2,7 @@
 
 For full-on, working A-127 sample projects, check out:
 
-* Twitter search example: 
+* Twitter search example -- An A-127 API project that calls the Twitter search API:
 
     [https://github.com/apigee-127/a127-documentation/wiki/Example-Project](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
 
