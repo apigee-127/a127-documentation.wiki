@@ -8,7 +8,7 @@ The purpose of this Quick Start is to show you how easily and quickly you can ge
 7. `$ a127 project start`
 9. In another terminal, run: `$ curl http://localhost:10010/hello?name=Me`.  You should see the response `Hello, Me`.
 
-That's it - You have now created and started your first project with Apigee-127!  
+That's it - You have now created, started and tested your first API project with Apigee-127!  
 
 > To understand what happens behind the scenes see: [Quick Start Deep Dive] (https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive) 
 
