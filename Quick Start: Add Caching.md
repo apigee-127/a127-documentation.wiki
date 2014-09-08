@@ -1,8 +1,8 @@
 # Adding caching to your API
 
-Adding caching is very similar to adding a quota.
+To add caching to a path in your API:
 
-* First, update your `package.json` file in your project to include the `volos-cache-memory": ` module under 
+* Update your `package.json` file in your project to include the `volos-cache-memory": ` module under 
 ```json
         "dependencies": {
              "express": "",
@@ -26,7 +26,7 @@ Adding caching is very similar to adding a quota.
                 ttl: 60000
 ```
 
-* Finally, use `x-volos-apply` to apply this policy to the paths you want to enforce quotas on, referencing the resource you defined in the previous step:
+* Finally, use `x-volos-apply` to apply this policy to the paths you want to add caching on, referencing the resource you defined in the previous step:
 ```yaml
         paths:     
             /weather:
@@ -36,7 +36,7 @@ Adding caching is very similar to adding a quota.
                     quota: {}
                     cache: {}
 ```
-Now, try running the app as in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the curl command:
+Now, try running the app as described in the [quickstart](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) and try using the curl command:
   
 ```bash
         $ a127 project start
