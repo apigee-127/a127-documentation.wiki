@@ -1,5 +1,7 @@
 #Sample Apigee 127 projects
 
+For full-on, working A-127 sample projects, check out:
+
 * Twitter search example: 
 
     [https://github.com/apigee-127/a127-documentation/wiki/Example-Project](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
