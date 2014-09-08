@@ -1,0 +1,13 @@
+#Sample Apigee 127 projects
+
+* Twitter search example: 
+
+    `[https://github.com/apigee-127/a127-documentation/wiki/Example-Project](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)`
+
+* Apigee 127 samples GitHub Project: 
+
+    `[https://github.com/apigee-127/a127-samples](https://github.com/apigee-127/a127-samples)`
+
+Additional Samples will be added to the [Apigee 127 samples repo](https://github.com/apigee-127/a127-samples), stay tuned!
+
+Have a great sample you want to share?  Send us a Pull Request!
