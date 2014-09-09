@@ -4,7 +4,7 @@ If you choose to install Apigee-127 using npm you will need npm version 1.3 or h
 
 # Installation
 
-Installation of `apigee-127` is done either through npm or by cloning and linking the code from GitHub.  This document covers the installation details for installing from npm.
+You can install `apigee-127` either through npm or by cloning and linking the code from GitHub.  This document covers the installation details for installing from npm.
 
 ## Installation from npm
 
