@@ -3,7 +3,7 @@ The purpose of this Quick Start is to show you how easily and quickly you can ge
 ## First steps
 1. `$ npm install -g apigee-127` (as described in [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)). 
 3. Create a root folder for your Apigee 127 projects and cd to that folder.
-4. Execute: `a127 project create hello-world`.  This will create a directory from the working directory named `hello-world`
+4. Execute: `a127 project create hello-world`.  This will clone a project skeleton from GitHub into a directory from the working directory named `hello-world`.  It will then run `npm install` to download dependencies for the project.  [Windows Users please see the note below regarding npm](#windows-note)
 5. Change to the `hello-world` directory by typing `$ cd hello-world`
 7. Type `$ a127 project start` to start your API.  You now have an API running with Apigee-127!
 9. In another terminal, run: `$ curl http://localhost:10010/hello?name=Me`.  You should see the response `Hello, Me`.
@@ -11,6 +11,7 @@ The purpose of this Quick Start is to show you how easily and quickly you can ge
 That's it - You have now created, started and tested your first API project with Apigee-127!  
 
 > To understand what happens behind the scenes see: [Quick Start Deep Dive] (https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive) 
+
 
 ## Next steps
 * [Add a Quota] [quickstart-add-qouta]
@@ -22,7 +23,15 @@ That's it - You have now created, started and tested your first API project with
 * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
 * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
+### <a name='windows-note'></a>Windows Users
+For some versions of npm on Windows will have problems on the `npm install` step of `a127 project create`.  They are related to a `debug` module on npm not being managed properly.  The following steps should resolve this issue:
 
+1. In the project directory, execute the following commands:
+  1. `npm install yamljs`
+  2. `npm install debug`
+  3. `npm install swagger-tools`
+
+Now, when you run `a127 project start` your project should start successfully.
 
 
 [skeleton]: https://github.com/apigee-127/project-skeleton
