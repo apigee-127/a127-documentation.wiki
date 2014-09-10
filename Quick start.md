@@ -2,7 +2,7 @@ The purpose of this Quick Start is to show you how easily and quickly you can ge
 
 ## First steps
 1. `$ npm install -g apigee-127` (as described in [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)). 
-3. Create a root folder for your Apigee 127 projects and cd to that folder.
+3. Create a root folder for your Apigee-127 projects and cd to that folder.
 4. Execute: `a127 project create hello-world`.  This will clone a project skeleton from GitHub into a directory from the working directory named `hello-world`.  It will then run `npm install` to download dependencies for the project.  [Windows Users please see the note below regarding npm](#windows-note)
 5. Change to the `hello-world` directory by typing `$ cd hello-world`
 7. Type `$ a127 project start` to start your API.  You now have an API running with Apigee-127!
