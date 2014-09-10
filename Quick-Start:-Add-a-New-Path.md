@@ -24,7 +24,7 @@
             "200":
               description: Success  
   ``` 
-  `x-swagger-router-controller` is a custom Apigee 127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
+  `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
 
   `x-volos-authorizations` can be used to apply schemes such as OAuth2 and `x-volos-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
