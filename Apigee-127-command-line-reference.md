@@ -2,7 +2,7 @@
 
 This is the command reference for `a127`, the command-line interface for Apigee 127. Note that the `/bin/a127` command must be in your PATH. See the "Installation" section for details. 
 
-###project
+### <a name="a127-project"></a>project
 
 Create and manage Apigee 127 projects on your local machine. 
 
@@ -52,7 +52,7 @@ To print a list of valid options for a command:
        -n, --name [name]        override deployment name
 ```
 
-### account
+### <a name="a127-account"></a>account
 
 Create and manage deployment provider accounts. Deployment providers are cloud-based platforms where you can deploy your Apigee 127 project. 
 
@@ -98,7 +98,7 @@ To print a list of valid options for a command:
     `$ a127 acount deployApigeeProxy myaccount`
 
 
-### usergrid
+### <a name="a127-usergrid"></a>usergrid
 
 Manage an [Apache Usergrid](http://usergrid.incubator.apache.org/) service on your local machine. Usergrid is an open-source BaaS solution based on RESTful APIs. 
 
