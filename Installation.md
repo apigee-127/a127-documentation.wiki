@@ -10,8 +10,15 @@ You can install `apigee-127` either through npm or by cloning and linking the co
 
 The `apigee-127` module and its dependencies are designed for Node.js and is available through npm using the following command:
 
+### Linux / Mac from a Terminal Window:
 ```bash
 $ sudo npm install -g apigee-127
+```
+
+### Windows, from a Command Prompt
+
+```
+npm install -g apigee-127
 ```
 
 > NOTE: `sudo` may be required with the `-g` option which places the `a127` command-line commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. 
