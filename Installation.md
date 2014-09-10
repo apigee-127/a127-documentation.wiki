@@ -32,4 +32,4 @@ Apigee-127 places most of its files that it depends on at a global level in `~/.
 
 ## Dependencies
 
-For a list of dependencies and Node.js modules that are relevant to an Apigee 127 project, see [Apigee 127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+For a list of dependencies and Node.js modules that are relevant to an Apigee-127 project, see [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
