@@ -1,7 +1,6 @@
+#Relevant Apigee-127 modules and dependencies
 
-#Relevant Apigee 127 modules and dependencies
-
-This topic briefly describes the relevant Node.js modules on which an Apigee 127 project depends. 
+This topic briefly describes the relevant Node.js modules on which an Apigee-127 project depends. 
 
 * [apigee-127](#apigee-127)
 * [a127](#a127)
@@ -16,24 +15,24 @@ This topic briefly describes the relevant Node.js modules on which an Apigee 127
 
 ##<a ref='apigee-127'></a>apigee-127
 
-The `apigee-127` npm module provides everything you need to create new Apigee 127 projects, including the Swagger editor, Swagger Tools middleware, sample project skeleton, Volos.js, Usergrid, and the `a127` command-line tools. 
+The `apigee-127` npm module provides everything you need to create new Apigee-127 projects, including the Swagger editor, Swagger Tools middleware, sample project skeleton, Volos.js, Usergrid, and the `a127` command-line tools. 
 
 ####Installation
 For installation instructions, see "[Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)". 
 
 ####Documentation
 
-The main source of documentation for Apigee 127 and related components is the [Apigee 127 documentation wiki(https://github.com/apigee-127/a127-documentation/wiki) on GitHub. 
+The main source of documentation for Apigee-127 and related components is the [Apigee-127 documentation wiki(https://github.com/apigee-127/a127-documentation/wiki) on GitHub. 
 
 You can find additional documentation for related components, such as Volos.js in README files on GitHub. We provide links below. 
 
 ## <a ref='a127'></a>a127
 
-The `a127` module includes a set of command-line tools for creating and managing Apigee 127 projects. 
+The `a127` module includes a set of command-line tools for creating and managing Apigee-127 projects. 
 
 ####Installation
 
-The a127 command-line tools are installed with Apigee 127. You can find the [a127 project](https://github.com/apigee-127/a127) on GitHub. 
+The a127 command-line tools are installed with Apigee-127. You can find the [a127 project](https://github.com/apigee-127/a127) on GitHub. 
 
 #### Documentation
 
@@ -59,27 +58,27 @@ See the `apigee-access` [README](https://github.com/apigee/apigee-access/blob/ma
 
 ## <a ref='skeleton'></a>skeleton
 
-A basic, "hello world" Apigee 127 project. This project automatically cloned when you create a new Apigee 127 project by executing `a127 project create`. 
+A basic, "hello world" Apigee-127 project. This project automatically cloned when you create a new Apigee-127 project by executing `a127 project create`. 
 
 #### Installation
 
-This project is [cloned from GitHub](https://github.com/apigee-127/project-skeleton) when you create a new Apigee 127 project. 
+This project is [cloned from GitHub](https://github.com/apigee-127/project-skeleton) when you create a new Apigee-127 project. 
 
 #### Documentation
 
-See the Apigee 127 "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)" to see how easy it is to get a new Apigee 127 API project up and running. 
+See the Apigee-127 "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)" to see how easy it is to get a new Apigee-127 API project up and running. 
 
 ## <a ref='swagger-editor-for-apigee-127'></a>swagger-editor-for-apigee-127
 
-The Swagger Editor for Apigee 127 lets you design your API specification and interactively preview its documentation for your Apigee 127 API project. 
+The Swagger Editor for Apigee-127 lets you design your API specification and interactively preview its documentation for your Apigee-127 API project. 
 
 ####Installation
 
-Standard npm install. Installed with Apigee 127.
+Standard npm install. Installed with Apigee-127.
 
 ####Documentation
 
-See "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)" on the Apigee 127 doc wiki for details about the editor. 
+See "[Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)" on the Apigee-127 doc wiki for details about the editor. 
 
 ## <a ref='swagger-tools'></a>swagger-tools
 
@@ -87,13 +86,13 @@ Middleware for Node.js including Message Validation, Authorization and Routing.
 
 ####Installation
 
-Standard npm install. Installed with Apigee 127. 
+Standard npm install. Installed with Apigee-127. 
 
 ####Documentation
 
 See the `swagger-tools` [README](https://github.com/apigee-127/swagger-tools) on GitHub. 
 
-See also the [Twitter search example on Apigee 127](https://github.com/apigee-127/example-project/blob/master/README.md) to see how the `x-swagger-router-controller` Swagger extension, based on `swagger-tools`, is used for API endpoint routing in an Apigee 127 project. 
+See also the [Twitter search example on Apigee-127](https://github.com/apigee-127/example-project/blob/master/README.md) to see how the `x-swagger-router-controller` Swagger extension, based on `swagger-tools`, is used for API endpoint routing in an Apigee-127 project. 
 
 #### Swagger Tools middleware components
 
@@ -109,7 +108,7 @@ This module is designed to download a the version of Usergrid assigned in the pa
 
 #### Installation 
 
-Standard npm install. Installed with Apigee 127. 
+Standard npm install. Installed with Apigee-127. 
 
 ####Documentation
 
@@ -121,11 +120,11 @@ Volos.js is a set of [Connect](https://github.com/senchalabs/connect#readme)-com
 
 ####Installation
 
-Standard npm install. Installed with Apigee 127. 
+Standard npm install. Installed with Apigee-127. 
 
 ####Documentation
 
-See "[Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)" on the Apigee 127 doc wiki. 
+See "[Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)" on the Apigee-127 doc wiki. 
 
 See also the [README](https://github.com/apigee-127/volos) file for `apigee-127/volos` on GitHub.
 
@@ -154,11 +153,11 @@ Here are links to the primary documentation for the main Volos.js modules:
 
 ## <a ref='a127magic'></a>a127-magic
 
-This is a utility module that installs all of the dependencies required for an Apigee 127 project. If you "require" this module in your Apigee 127 app, all relevant Apigee 127 modules will be available in your project code.
+This is a utility module that installs all of the dependencies required for an Apigee-127 project. If you "require" this module in your Apigee-127 app, all relevant Apigee-127 modules will be available in your project code.
 
 ### Installation
 
-Standard npm install. Included when you create a new Apigee 127 project. 
+Standard npm install. Included when you create a new Apigee-127 project. 
 
 ###Documentation
 
@@ -171,7 +170,7 @@ Provides Swagger vendor extenstions that let you configure Volos.js features (li
 
 ##Installation
 
-Standard npm install. This module is included when you create a new Apigee 127 project (it is a dependency of a127-magic). 
+Standard npm install. This module is included when you create a new Apigee-127 project (it is a dependency of a127-magic). 
 
 ##Documentation
 
