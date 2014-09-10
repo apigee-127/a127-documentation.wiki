@@ -1,10 +1,10 @@
 ## About the "quick start" example
 
-Apigee 127 projects all follow a pattern similar to the "hello world" implementation described in [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). The quick start example lays down a project structure that includes a Swagger API specification (in YAML format), an implemented controller JavaScript file, and a base Node.js app. Let's look at these pieces one by one:
+Apigee-127 projects all follow a pattern similar to the "hello world" implementation described in [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). The quick start example lays down a project structure that includes a Swagger API specification (in YAML format), an implemented controller JavaScript file, and a base Node.js app. Let's look at these pieces one by one:
 
 ### Quick start project structure
 
-The project files are cloned directly from the `https://github.com/apigee-127/project-skeleton` repository on GitHub. This skeleton project contains all the files and internal wirings needed for a basic Apigee 127 project. 
+The project files are cloned directly from the `https://github.com/apigee-127/project-skeleton` repository on GitHub. This skeleton project contains all the files and internal wirings needed for a basic Apigee-127 project. 
 
 
     hello-world-api
@@ -36,7 +36,7 @@ This command launches the interactive Swagger editor, which loads the project's 
 
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
 
-Here is the entire hello-world app Swagger model. It conforms to the Swagger 2.0 specification, which is documented [here](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). You'll notice there are several Apigee 127 specific extensions (`x-swagger-router-controller`, etc.) included in the model. These extensions are explained below. 
+Here is the entire hello-world app Swagger model. It conforms to the Swagger 2.0 specification, which is documented [here](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). You'll notice there are several Apigee-127 specific extensions (`x-swagger-router-controller`, etc.) included in the model. These extensions are explained below. 
 
 ```yaml
     swagger: 2
@@ -110,11 +110,11 @@ The `x-swagger-router-controller` extension maps a path to a controller file, wh
           operationId: hello
 ```    
 
-**Note:** The extension `x-swagger-router-controller` is a custom Apigee 127 extension to the Swagger model. 
+**Note:** The extension `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model. 
 
 ### Controller files
 
-When a request is received, Apigee 127 looks at the endpoint (`/hello`) and routes the request to a controller file. In this example, the `controller/hello_world.js` implementation retrieves a query parameter sends back a "hello world" response to the caller:
+When a request is received, Apigee-127 looks at the endpoint (`/hello`) and routes the request to a controller file. In this example, the `controller/hello_world.js` implementation retrieves a query parameter sends back a "hello world" response to the caller:
 
 ```javascript    
     function hello(req, res) {
@@ -124,7 +124,7 @@ When a request is received, Apigee 127 looks at the endpoint (`/hello`) and rout
     }
 ```  
 
-### The main Node.js app and Apigee 127 middleware
+### The main Node.js app and Apigee-127 middleware
 
 The main `app.js` is a simple Express app consisting of these six lines:
 ```javascript
@@ -135,7 +135,7 @@ The main `app.js` is a simple Express app consisting of these six lines:
     app.use(a127.middleware());
     app.listen(process.env.PORT || 10010);
 ```
-The `a127-magic` module loads several Apigee 127 middleware modules. These modules perform tasks like Swagger specification validation, endpoint routing, and volos configuration:
+The `a127-magic` module loads several Apigee-127 middleware modules. These modules perform tasks like Swagger specification validation, endpoint routing, and volos configuration:
 
    * a127-magic
       * swagger-tools
