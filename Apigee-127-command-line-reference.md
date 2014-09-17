@@ -31,6 +31,7 @@ To print a list of valid options for a command:
         -d, --debug  start in debug mode
         -m, --mock   start in mock mode
         -o, --open   open in browser
+        -a, --account <account> use the specified account for configuration
 ```
 * **edit** - Opens the Swagger API editor.
 * **deploy** - Deploys the project to the currently configured cloud platform account.
