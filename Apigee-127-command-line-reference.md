@@ -116,7 +116,7 @@ Example:
 ```
 * **deployApigeeProxy** - Deploys the `volos-proxy` API proxy to Apigee Edge, to the organization specified in the Apigee account created with `a127 account create`. You need to deploy this proxy if you want to run your API in conjunction with Apigee Edge to perform functions like caching, quota management, and AOuth. Using volos with Apigee edge is optional. 
 
-    `$ a127 acount deployApigeeProxy myaccount`
+    `$ a127 account deployApigeeProxy myaccount`
 
 
 ### <a name="a127-usergrid"></a>usergrid
