@@ -100,7 +100,7 @@ Example:
 ```
 * **update** - Updates the specified account. Follow the command line prompts.
 * **show** - Shows information about the specified account. If you do not specify an account name, you will see information for the current account. 
-* **list** - Lists the deployment accounts. The current account is identified with "+". 
+* **list|ls** - Lists the deployment accounts. The current account is identified with "+". 
 * **select** - Makes the specified account the current account. 
 
         `$ a127 account select myaccount`
@@ -114,9 +114,10 @@ Example:
     -h, --help  output usage information
     -l, --long  long format (includes URIs)
 ```
-* **deployApigeeProxy** - Deploys the `volos-proxy` API proxy to Apigee Edge, to the organization specified in the Apigee account created with `a127 account create`. You need to deploy this proxy if you want to run your API in conjunction with Apigee Edge to perform functions like caching, quota management, and AOuth. Using volos with Apigee edge is optional. 
 
-    `$ a127 account deployApigeeProxy myaccount`
+* **setValue** -- Sets a value on the account. 
+
+* **deleteValue** -- Deletes a value from the account.  
 
 
 ### <a name="a127-usergrid"></a>usergrid
