@@ -72,6 +72,19 @@ To print a list of valid options for a command:
 **Commands:**
 
 * **create** - Creates a deployment account on a specified provider. Follow the command line prompts. The deploy command deploys your project to this provider account. Account information for each account that you configure is stored by default in `~/.a127/accounts`. The default provider is `apigee`. 
+
+```bash
+    -h, --help                         output usage information
+    -p, --provider [provider]          name of provider
+    -b, --baseuri [baseuri]            base uri
+    -o, --organization [organization]  organization
+    -u, --username [username]          username
+    -w, --password [password]          password
+    -e, --environment [environment]    environment
+    -v, --virtualhosts [virtualhosts]  virtual hosts
+```
+Example:
+
 ```bash
         $ a127 account create myaccount
         [?] Provider? apigee
