@@ -43,3 +43,4 @@ Examples of Problems with the [a127 Command Line](https://github.com/apigee-127/
 Examples of Problems with [Documentation](https://github.com/apigee-127/a127-documentation):
 * Documentation is missing a step that is required in order for something to work correctly.
 * Documentation says 'do X' when in fact you should do 'Y'
+* Unable to find needed information
