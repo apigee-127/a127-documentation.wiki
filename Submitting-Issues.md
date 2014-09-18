@@ -19,6 +19,7 @@ Apigee-127 is an Open Source project and we use GitHub issues for tracking probl
 Examples of Problems with [Documentation](https://github.com/apigee-127/a127-documentation):
 * Documentation is missing a step that is required in order for something to work correctly.
 * Documentation says 'do X' when in fact you should do 'Y'
+* I cannot find needed information
 
 ### Swagger Tools
 **Issue Tracker:** https://github.com/apigee-127/swagger-tools/issues
