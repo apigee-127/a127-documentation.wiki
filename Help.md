@@ -15,12 +15,10 @@ If you are not an Apigee Edge customer you can request help as described on the 
 
 Apigee-127 is an Open Source project and we use GitHub issues for tracking problems with the code:
 
-### Documentation
-**Issue Tracker:** https://github.com/apigee-127/a127-documentation/issues
+### Swagger Editor
+**Issue Tracker:** https://github.com/wordnik/swagger-editor/issues
 
-Examples of Problems with [Documentation](https://github.com/apigee-127/a127-documentation):
-* Documentation is missing a step that is required in order for something to work correctly.
-* Documentation says 'do X' when in fact you should do 'Y'
+Examples of Problems with the [Swagger Editor](https://github.com/wordnik/swagger-editor): 
 
 ### Swagger Tools
 **Issue Tracker:** https://github.com/apigee-127/swagger-tools/issues
@@ -38,7 +36,10 @@ Examples of Problems with [Volos.js](https://github.com/apigee-127/volos):
 
 Examples of Problems with the [a127 Command Line](https://github.com/apigee-127/a127): 
 
-### Swagger Editor
-**Issue Tracker:** https://github.com/wordnik/swagger-editor/issues
 
-Examples of Problems with the [Swagger Editor](https://github.com/wordnik/swagger-editor): 
+### Documentation
+**Issue Tracker:** https://github.com/apigee-127/a127-documentation/issues
+
+Examples of Problems with [Documentation](https://github.com/apigee-127/a127-documentation):
+* Documentation is missing a step that is required in order for something to work correctly.
+* Documentation says 'do X' when in fact you should do 'Y'
