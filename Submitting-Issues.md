@@ -16,7 +16,7 @@ Apigee-127 is an Open Source project and we use GitHub issues for tracking probl
 ### Documentation
 **Issue Tracker:** https://github.com/apigee-127/a127-documentation/issues
 
-Examples of Problems with Documentation:
+Examples of Problems with [Documentation](https://github.com/apigee-127/a127-documentation):
 * Documentation is missing a step that is required in order for something to work correctly.
 * Documentation says 'do X' when in fact you should do 'Y'
 
@@ -24,9 +24,14 @@ Examples of Problems with Documentation:
 **Issue Tracker:** https://github.com/apigee-127/swagger-tools/issues
 
 Examples of Problems with [Swagger Tools](https://github.com/apigee-127/swagger-tools):
+* 
 
 ### Volos.js: 
 **Issue Tracker:** https://github.com/apigee-127/volos/issues
 
+Examples of Problems with [Volos.js](https://github.com/apigee-127/volos): 
+
 ### a127 Command Line
 **Issue Tracker:** https://github.com/apigee-127/a127/issues
+
+Examples of Problems with the [a127 Command Line](https://github.com/apigee-127/a127): 
