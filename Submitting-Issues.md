@@ -3,7 +3,7 @@ Apigee-127 is a toolkit that enables API developers to quickly build an API in N
 * A Node.js app which represents a single API
 * A Swagger 2.0 spec describing the API
 
-The support model for Apigee-127 tools is a Community-based support model.  Apigee does not offer paid support for the Apigee-127 toolkit at this time.  We do, however, encourage you to open an issue in GitHub that we intend to address - but there are no guaranteed SLAs.  Scroll down to the [Apigee-127 Toolkit Help](#apigee-127-help) section for more details.
+The support model for Apigee-127 tools is a Community-based support model.  Apigee does not offer paid support for the Apigee-127 toolkit at this time.  We do, however, encourage you to open an issue in GitHub that we intend to address - but there are no guaranteed SLAs.  Scroll down to the [Help with Apigee-127](#apigee-127-help) section for more details.
 
 However, Apigee does support [Node.js applications deployed onto Apigee Edge](http://apigee.com/docs/api-services/content/overview-nodejs-apigee-edge), which is Apigee's paid cloud offering.  If you are an Apigee Edge customer you can use the [standard support channel](https://community.apigee.com/content/apigee-customer-support) including the support portal.
 
