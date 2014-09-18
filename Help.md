@@ -37,3 +37,8 @@ Examples of Problems with [Volos.js](https://github.com/apigee-127/volos):
 **Issue Tracker:** https://github.com/apigee-127/a127/issues
 
 Examples of Problems with the [a127 Command Line](https://github.com/apigee-127/a127): 
+
+### Swagger Editor
+**Issue Tracker:** https://github.com/wordnik/swagger-editor/issues
+
+Examples of Problems with the [Swagger Editor](https://github.com/wordnik/swagger-editor): 
