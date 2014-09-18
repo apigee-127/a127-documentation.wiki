@@ -39,11 +39,11 @@ To print a list of valid options for a command:
     Options: 
         -h, --help               output usage information
         -a, --account [account]  use specified account
-        -i, --import-only        import project to provider, but don't deploy
+        -i, --import-only        import project to provider, but don't deploy (Apigee only)
         -n, --name [name]        override deployment name
         -m, --main [main]        override deployment main file
         -b, --base [path]        override deployment base path (default is /projectName)
-        -d, --docs [path]        override deployment docs path (default is /docs)
+        -r, --resolve-modules    resolve node modules on server instead of uploading (Apigee only, beta)
 ```
 * **undeploy** - Undeploys the project from the currently configured cloud platform account.
 ```bash
