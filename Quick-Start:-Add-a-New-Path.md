@@ -101,78 +101,78 @@ Then in the `#/definitions` section of the Swagger document we would define the 
 ```yaml
 definitions:
   WeatherResponse:
-  type: "object"
-  properties: 
-    base: 
-      type: "string"
-    clouds: 
-      type: "object"
-      properties: 
-        all: 
-          type: "number"
-    cod: 
-      type: "number"
-    coord: 
-      type: "object"
-      properties: 
-        lat: 
-          type: "number"
-        lon: 
-          type: "number"
-    dt: 
-      type: "number"
-    id: 
-      type: "number"
-    main: 
-      type: "object"
-      properties: 
-        humidity: 
-          type: "number"
-        pressure: 
-          type: "number"
-        temp_max: 
-          type: "number"
-        temp_min: 
-          type: "number"
-        temp: 
-          type: "number"
-    name: 
-      type: "string"
-    sys: 
-      type: "object"
-      properties: 
-        country: 
-          type: "string"
-        id: 
-          type: "number"
-        message: 
-          type: "number"
-        sunrise: 
-          type: "number"
-        sunset: 
-          type: "number"
-        type: 
-          type: "number"
-    weather: 
-      type: "array"
-      items: 
+    type: "object"
+    properties: 
+      base: 
+        type: "string"
+      clouds: 
         type: "object"
         properties: 
-          description: 
-            type: "string"
-          icon: 
+          all: 
+            type: "number"
+      cod: 
+        type: "number"
+      coord: 
+        type: "object"
+        properties: 
+          lat: 
+            type: "number"
+          lon: 
+            type: "number"
+      dt: 
+        type: "number"
+      id: 
+        type: "number"
+      main: 
+        type: "object"
+        properties: 
+          humidity: 
+            type: "number"
+          pressure: 
+            type: "number"
+          temp_max: 
+            type: "number"
+          temp_min: 
+            type: "number"
+          temp: 
+            type: "number"
+      name: 
+        type: "string"
+      sys: 
+        type: "object"
+        properties: 
+          country: 
             type: "string"
           id: 
             type: "number"
-          main: 
-            type: "string"
-    wind: 
-      type: "object"
-      properties: 
-        deg: 
-          type: "number"
-        speed: 
-          type: "number"
+          message: 
+            type: "number"
+          sunrise: 
+            type: "number"
+          sunset: 
+            type: "number"
+          type: 
+            type: "number"
+      weather: 
+        type: "array"
+        items: 
+          type: "object"
+          properties: 
+            description: 
+              type: "string"
+            icon: 
+              type: "string"
+            id: 
+              type: "number"
+            main: 
+              type: "string"
+      wind: 
+        type: "object"
+        properties: 
+          deg: 
+            type: "number"
+          speed: 
+            type: "number"
 ```
 
 ## <a name="nextstep"></a>Next steps
