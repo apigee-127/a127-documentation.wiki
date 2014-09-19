@@ -97,7 +97,7 @@ The mock response is an integer:
 
 ### <a name="buildtest"></a>Building and testing your API model in mock mode
 
-The actual weather API isn't only going to return a string, it's actually going to return a more complex response object consisting of objects, strings, and numbers. As you build your API, you can model and test the intended behavior  entirely in mock mode. 
+An actual weather API isn't only going to return a string; it's going to return a more complex response object consisting of objects, strings, and numbers. As you build your API, you can model and test the intended behavior  entirely in mock mode. 
 
 For example, here's the WeatherResponse object from the [weather-basic](https://github.com/apigee-127/a127-samples/tree/master/weather-basic) sample on GitHub. It's got strings, numbers, arrays, and objects representing various aspects of weather data. 
 
@@ -269,7 +269,7 @@ function getWeatherByCity(req, res) {
   };
 ```
 
-In the case of this sample weather API, the controller calls the backend service (the [OpenWeatherMap](http://openweathermap.org/) API). When you call the API like this:
+In the case of this sample weather API, the controller calls the back-end service (the [OpenWeatherMap](http://openweathermap.org/) API). When you call the API like this:
 
 `curl http://localhost:10010/weather?city=Boulder,CO`
 
