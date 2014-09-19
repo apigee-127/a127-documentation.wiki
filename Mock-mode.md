@@ -12,7 +12,7 @@ The handy and convenient Apigee-127 mock mode lets you "mock up" API paths and r
 
 Use mock mode when you're designing your API's paths and response objects in the Swagger editor. Basically, mock mode let's you perfect your API design without writing any Node.js code. 
 
-When you're happy with the API design and the shape of the response object schemas, then you can wire up and implement the API's controller/handlers. 
+When you're happy with the overall API design, then you can wire up and implement the API's controller/handlers. 
 
 ### <a name="starting"></a>Starting a project in mock mode
 
