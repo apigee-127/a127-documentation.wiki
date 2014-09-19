@@ -1,4 +1,4 @@
-## Modeling an API in mock mode
+## Running Apigee-127 in mock mode
 
 The handy and convenient Apigee 127 mock mode lets you "mock up" API paths and response objects in the Swagger editor and test them without writing any controller code. 
 
