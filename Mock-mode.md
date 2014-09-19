@@ -26,7 +26,7 @@ To start an Apigee-127 project in mock mode, use the `-m` flag:
 Here's a simple example where the API definition only has one path (`/weather`) and a response object called WeatherResponse. In this case, the WeatherResponse object returns a simple message of type string. Here's the Swagger YAML:
 
 
-    ```yaml 
+```yaml 
         swagger: 2.0
         info:
           version: "0.0.1"
@@ -55,7 +55,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
             properties:
               message:
                 type: string
-    ```
+```
 
 
 To test this API configuration in mock mode, start Apigee-127 with the mock mode "-m" flag:
@@ -101,7 +101,7 @@ An actual weather API isn't only going to return a string; it's going to return 
 
 For example, here's the WeatherResponse object from the [weather-basic](https://github.com/apigee-127/a127-samples/tree/master/weather-basic) sample on GitHub. It's got strings, numbers, arrays, and objects representing various aspects of weather data. 
 
-    ```yaml
+```yaml
        WeatherResponse:
         properties: 
           base: 
@@ -174,7 +174,7 @@ For example, here's the WeatherResponse object from the [weather-basic](https://
                 type: "number"
               speed: 
                 type: "number"
-    ```
+```
 
 
 If you call this API in mock mode, it returns the following JSON. Objects, arrays, strings, and numbers are all "mocked up" with mock values of the appropriate data type: 
@@ -276,7 +276,7 @@ In the case of this sample weather API, the controller calls the back-end servic
 The same response object that you previously modeled and tested in mock mode is filled in with the correct values:
 
 
-    ```json
+```json
     {
         "base": "cmc stations",
         "clouds": {
@@ -318,7 +318,7 @@ The same response object that you previously modeled and tested in mock mode is 
             "speed": 7.78
         }
     }
-    ```
+```
 
 
 
