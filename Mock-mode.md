@@ -2,25 +2,26 @@
 
 The handy and convenient Apigee-127 mock mode lets you "mock up" API paths and response objects in the Swagger editor and test them without writing any controller code. 
 
-* Running in mock mode
-* Quick example
-* Building and testing an API in mock mode
-* Wiring up and implementing the API controller
+* [When to use mock mode](#whentouse)
+* [Starting a project in mock mode](#starting)
+* [Quick example](#quickexample)
+* [Building and testing an API in mock mode](#buildtest)
+* [Wiring up and implementing the API controller](#wireup)
 
-### When to use mock mode
+### <a name="whentouse"></a>When to use mock mode
 
 Use mock mode when you're designing your API's paths and response objects in the Swagger editor. Basically, mock mode let's you perfect your API design without writing any Node.js code. 
 
 When you're happy with the API design and the shape of the response object schemas, then you can wire up and implement the API's controller/handlers. 
 
-### Running in mock mode
+### <a name="starting"></a>Starting a project in mock mode
 
 To start an Apigee-127 project in mock mode, use the `-m` flag:
 
 `a127 project start -m`
 
 
-### Quick Example
+### <a name="quickexample"></a>Quick Example
 
 Here's a simple example where the API definition only has one path (`/weather`) and a response object called WeatherResponse. In this case, the WeatherResponse object returns a simple message of type string:
 
@@ -94,7 +95,7 @@ The mock response is an integer:
 ```
 
 
-### Building and testing your API model in mock mode
+### <a name="buildtest"></a>Building and testing your API model in mock mode
 
 The actual weather API isn't only going to return a string, it's actually going to return a more complex response object consisting of objects, strings, and numbers. As you build your API, you can model and test the intended behavior  entirely in mock mode. 
 
@@ -223,7 +224,7 @@ If you call this API in mock mode, it returns the following JSON. Objects, array
 ```
 
 
-###Wiring up and implementing the API controller
+###<a name="wireup"></a>Wiring up and implementing the API controller
 
 After you're happy with your API design, you're ready to implement wire up the controller for the `/weather` path. 
 
