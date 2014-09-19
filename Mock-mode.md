@@ -77,14 +77,14 @@ Mock mode returns this response:
 
 If you change the response object to return an integer...
 
-    ```yaml
+```yaml
         WeatherResponse:
             required:
                 - message
             properties:
                 message:
                 type: integer
-        ```
+```
 
 The mock response is an integer:
 
