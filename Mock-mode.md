@@ -1,6 +1,6 @@
 ## Running Apigee-127 in mock mode
 
-The handy and convenient Apigee-127 mock mode lets you "mock up" API routes/paths and response objects in the Swagger editor and test them without writing any controller code. 
+The handy and convenient Apigee-127 mock mode lets you "mock up" API routes/paths and response objects in the Swagger editor and test them without writing any controller code. By default, mock mode responses are system-generated; however, you can optionally implement custom mock controllers to return custom responses.
 
 * [When to use mock mode](#whentouse)
 * [Starting a project in mock mode](#starting)
@@ -67,7 +67,7 @@ When you call the API, like this:
 
 `curl -i http://localhost:10010/weather` 
 
-Mock mode returns this response:
+Mock mode returns this system-generated response:
 
 
 ```json
