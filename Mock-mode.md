@@ -1,6 +1,6 @@
 ## Running Apigee-127 in mock mode
 
-The handy and convenient Apigee 127 mock mode lets you "mock up" API paths and response objects in the Swagger editor and test them without writing any controller code. 
+The handy and convenient Apigee-127 mock mode lets you "mock up" API paths and response objects in the Swagger editor and test them without writing any controller code. 
 
 * Running in mock mode
 * Quick example
@@ -15,7 +15,7 @@ When you're happy with the API design and the shape of the response object schem
 
 ### Running in mock mode
 
-To start an Apigee 127 project in mock mode, use the `-m` flag:
+To start an Apigee-127 project in mock mode, use the `-m` flag:
 
 `a127 project start -m`
 
@@ -57,7 +57,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
     ```
 
 
-To test this configuration in mock mode, start Apigee 127 in mock mode flag:
+To test this configuration in mock mode, start Apigee-127 in mock mode flag:
 
 `a127 project start -m`
 
