@@ -6,6 +6,7 @@ The handy and convenient Apigee-127 mock mode lets you "mock up" API routes/path
 * [Starting a project in mock mode](#starting)
 * [Quick example: mock mode in action](#quickexample)
 * [Building and testing an API in mock mode](#buildtest)
+* [Implementing mock controllers](#mockcontrollers)
 * [Wiring up and implementing the API controller](#wireup)
 
 ### <a name="whentouse"></a>When to use mock mode
@@ -223,6 +224,30 @@ If you call this API in mock mode, it returns the following JSON. Objects, array
     }
 ```
 
+
+### <a name="mockcontrollers"></a>Implementing mock mode controllers
+
+By default, mock mode returns programmed responses, like "Sample text" for a string, a number for an integer, and so on. 
+
+But you can also create mock controllers with handler methods that return custom responses. 
+
+Place these custom "mock" controllers in the `/api/mock` directory. 
+
+Here's an example from the Apigee-127 [example-project](https://github.com/apigee-127/example-project). It's a mock controller that returns some data whenever the `search()` handler method is called:
+
+
+```javascript
+    'use strict';
+
+    module.exports = {
+      search: search
+    };
+
+    function search(req, res, next) {
+
+      res.json([{ user: 'mock', created: new Date(), text: 'this'}]);
+    }
+```
 
 ###<a name="wireup"></a>Wiring up and implementing the API controller
 
