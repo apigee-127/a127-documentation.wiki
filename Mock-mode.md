@@ -1,16 +1,16 @@
 ## Running Apigee-127 in mock mode
 
-The handy and convenient Apigee-127 mock mode lets you "mock up" API paths and response objects in the Swagger editor and test them without writing any controller code. 
+The handy and convenient Apigee-127 mock mode lets you "mock up" API routes/paths and response objects in the Swagger editor and test them without writing any controller code. 
 
 * [When to use mock mode](#whentouse)
 * [Starting a project in mock mode](#starting)
-* [Quick example](#quickexample)
+* [Quick example: mock mode in action](#quickexample)
 * [Building and testing an API in mock mode](#buildtest)
 * [Wiring up and implementing the API controller](#wireup)
 
 ### <a name="whentouse"></a>When to use mock mode
 
-Use mock mode when you're designing your API's paths and response objects in the Swagger editor. Basically, mock mode let's you perfect your API design without writing any Node.js code. 
+Mock mode is useful when you are designing your API model in the Swagger editor, but you're not ready to implement the API's handler/controllers. For example, you might use mock mode when you're trying to decide which API routes you need and what kind of data each API operation should return. Basically, mock mode let's you perfect your API design without writing any Node.js code. 
 
 When you're happy with the overall API design, then you can wire up and implement the API's controller/handlers. 
 
@@ -21,9 +21,9 @@ To start an Apigee-127 project in mock mode, use the `-m` flag:
 `a127 project start -m`
 
 
-### <a name="quickexample"></a>Quick Example
+### <a name="quickexample"></a>Quick example: mock mode in action
 
-Here's a simple example where the API definition only has one path (`/weather`) and a response object called WeatherResponse. In this case, the WeatherResponse object returns a simple message of type string:
+Here's a simple example where the API definition only has one path (`/weather`) and a response object called WeatherResponse. In this case, the WeatherResponse object returns a simple message of type string. Here's the Swagger YAML:
 
 
     ```yaml 
@@ -58,7 +58,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
     ```
 
 
-To test this configuration in mock mode, start Apigee-127 in mock mode flag:
+To test this API configuration in mock mode, start Apigee-127 with the mock mode "-m" flag:
 
 `a127 project start -m`
 
