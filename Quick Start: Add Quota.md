@@ -48,7 +48,7 @@ Now, try running the app as in the [quickstart](https://github.com/apigee-127/a1
 ```
 The quota policy will only allow the first two requests per minute. From the third request onwards, you will get an error saying that the quota was exceeded.
 
-# Using a helper function for customized quotas
+# <a name='quota-helper'></a>Using a helper function for customized quotas
 
 The example above shows how you can enforce a global quota for your API - but what if you want per-Developer, per-App or per-Token Quotas?  We've got you covered!  You can also use a Helper function to customize how a Quota is caluculated.  
 
