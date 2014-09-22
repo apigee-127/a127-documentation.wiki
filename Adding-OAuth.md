@@ -2,20 +2,26 @@
 
 This topic explains how to add OAuth 2.0 security to your Apigee-127 API using [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) configurations placed in the API's Swagger specification file. 
 
-## Code samples
+* Examples and code samples
+* About Volos.js support for OAuth 2.0
+* Overview of steps
+
+## Examples and code samples
+
+See how to add OAuth 2.0 security to the "quick start" API with Apigee as the token manager. See [Quick Start: Add Apigee OAuth 2.0 to the API](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth) for an end-to-end, working example.
 
 Both the [weather-advanced](https://github.com/apigee-127/a127-samples/tree/master/weather-advanced) and the [example-project](https://github.com/apigee-127/example-project) samples on GitHub demonstrate how to use OAuth 2.0 with an Apigee-127 app. You can clone those samples and examine the code directly, and see the README.md files provided with the samples for more details. 
 
 
 ## About Volos.js support for OAuth 2.0
 
-Volos.js supports two implementations for adding OAuth 2.0 security to an API:
+OAuth 2.0 is provided to Apigee-127 through the [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) project. Volos.js supports two Node.js implementations for adding OAuth 2.0 security to an API:
 
 * [volos-oauth-redis](https://www.npmjs.org/package/volos-oauth-redis): Uses Redis as a database for managing OAuth tokens and related activities. 
 
 * [volos-oauth-apigee](https://www.npmjs.org/package/volos-oauth-apigee): Communicates with Apigee Edge through APIs for managing OAuth tokens and related activities. 
 
-In this topic, we'll discuss using Apigee Edge as the token manager. 
+In this topic, we'll discuss using Apigee Edge as the token manager. Where appropriate, we'll point out how to perform comparable steps using Redis. 
 
 ## Overview of steps
 
@@ -35,6 +41,8 @@ If it is not present already, add the `volos-oauth-apigee` module to your depend
 
 >Note: The skeleton project that is installed when you create a new Apigee-127 project already includes this dependency. 
 
+>Note: If you want to use Redis, you would add the `volos-oauth-redis` module. You can read more about how to set things up for using Redis [here](https://github.com/apigee-127/volos/tree/master/oauth/redis) and [here](https://github.com/apigee-127/volos/tree/master/oauth/common). 
+
 For example:
 
 ```json
@@ -46,8 +54,6 @@ For example:
 ```
 
 **Important** After updating package.json, you must run `npm install`. 
-
-**Note:**  As mentioned previously, you can also use the Volos.js Redis implementation for OAuth. In that case, you would add the `volos-oauth-redis`dependency. More information [here](https://github.com/apigee-127/volos).
 
 ## 2. Add required components to the main Node.js file
 
@@ -71,52 +77,52 @@ You need to include the `a127-magic` and Apigee 127 middleware to your app's mai
 
 2. In the Swagger configuration file, configure the `x-a127-config` and `x-volos-resources` extensions as follows. 
 
- If you look at the default swagger.yaml file that is in the default skeleton project, you'll see the lines:
+If you look at the default swagger.yaml file that is in the default skeleton project, you'll see the lines:
 
-```yaml
-  x-a127-config: {}
-  x-volos-resources: {}
-```
+  ```yaml
+    x-a127-config: {}
+    x-volos-resources: {}
+  ```
 
 Replace those lines with the following stanzas. 
 
 **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
  
-```yaml
-  x-a127-config:
-    apigeeProxyKey: &apigeeProxyKey CONFIGURED
-    apigeeProxyUri: &apigeeProxyUri CONFIGURED
-  x-volos-resources:
-    oauth2:
-      provider: volos-oauth-apigee
-      options:
-        key: *apigeeProxyKey
-        uri: *apigeeProxyUri
-        validGrantTypes:
-          - client_credentials
-          - authorization_code
-          - implicit_grant
-          - password
-        #passwordCheck:
-          #helper: volos
-          #function: passwordCheck
-      paths:
-        note: these will be placed in the paths section
-        authorize: /authorize
-        token: /accessToken
-        invalidate: /invalidate
-        refresh: /refresh
-```
+      ```yaml
+        x-a127-config:
+          apigeeProxyKey: &apigeeProxyKey CONFIGURED
+          apigeeProxyUri: &apigeeProxyUri CONFIGURED
+        x-volos-resources:
+          oauth2:
+        provider: volos-oauth-apigee
+        options:
+          key: *apigeeProxyKey
+          uri: *apigeeProxyUri
+          validGrantTypes:
+            - client_credentials
+            - authorization_code
+            - implicit_grant
+            - password
+          #passwordCheck:
+            #helper: volos
+            #function: passwordCheck
+        paths:
+          note: these will be placed in the paths section
+          authorize: /authorize
+          token: /accessToken
+          invalidate: /invalidate
+          refresh: /refresh
+      ```
 
->Note: For now, leave the passwordCheck stanza commented. We'll use it later when we discuss password credential type. 
+        >Note: For now, leave the passwordCheck stanza commented. We'll use it later when we discuss password credential type. 
 
-One more thing -- add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
+        One more thing -- add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
-```yaml
-  consumes:
-    - application/json
-    - application/x-www-form-urlencoded
-```
+  ```yaml
+    consumes:
+      - application/json
+      - application/x-www-form-urlencoded
+  ```
 
 ## 4. Implement the `passwordCheck` function in `api/helpers/volos.js`
 
