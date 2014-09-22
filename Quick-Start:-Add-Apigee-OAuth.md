@@ -34,10 +34,10 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
 3. Open the Swagger editor: `a127 project edit`.
 4. Look for these lines:
 
-```yaml
-  x-a127-config: {}
-  x-volos-resources: {}
-```
+  ```yaml
+    x-a127-config: {}
+    x-volos-resources: {}
+  ```
 
 5. Replace those lines with the following stanzas. 
 
