@@ -28,6 +28,8 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
 
 ## Adding OAuth 2.0 to the API
 
+Now, let's add OAuth security to the API. Most of the configuration work is done right in the Swagger editor with [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) extensions. 
+
 1. Create and test the "quick start" sample API, as explained in "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). 
 2. Be sure you have created an Apigee-127 account with your Apigee account information, as explained in the previous section. 
 2. Open `app.js` and uncomment `app.use(express.bodyParser());`.
