@@ -140,7 +140,8 @@ The last configuration step is to apply an `oauth2` authorization to each path t
 ```yaml
     /weather:
         x-swagger-router-controller: weather
-        !v
+        x-volos-authorizations:
+          oauth2: {}
 ```
 
 
