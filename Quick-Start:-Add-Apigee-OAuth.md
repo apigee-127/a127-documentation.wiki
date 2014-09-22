@@ -94,7 +94,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
 
-## <a name="verifyconfig"></a>Verify the configuration
+## <a name="verifyconfig"></a>Verifying the configuration
 
 To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager.
 
@@ -114,9 +114,11 @@ If you added OAuth correctly, the request is rejected because you need to obtain
 
 Let's get an access token using the OAuth 2.0 Client Credentials grant type. 
 
->Note: OAuth 2.0 is a fairly comnplex topic. You can find many articles on the web. If you're new to OAuth 2.0, we recommend that you familiarize yourself with concepts like the client credentials grant type. 
+>Note: OAuth 2.0 is a fairly complex topic. You can find many articles on the web. If you're new to OAuth 2.0, we recommend that you familiarize yourself with concepts like the client credentials grant type. 
 
-You can request an access token like this:
+You can request an access token by calling this API. 
+
+>Tip: The route for this API is /accesstoken, which you added as one of the `tokenPaths` in the Swagger file. 
 
 `curl -X POST "http://localhost:10010/accesstoken" -d '{"grant_type":"client_credentials", "client_id":"<my-client-id", "client_secret":"<my-client-secret"}'`
 
@@ -131,16 +133,16 @@ Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need
 >Note: If you already have a Developer App on Edge that you can use, then you can skip these the first three steps below. 
 
 1. Log in to Apigee Edge.
-1. Create a new Product. (**Publish > Product** and fill in the form. You do not have to select an API proxy for this exersize.)
+1. Create a new Product. (**Publish > Product** and fill in the form. You can leave the API Proxy field blank -- it isn't necessary to select an API proxy for this exercise.)
 2. Create a new Developer. (**Publish > Developer** and fill out the form).
-3. Create a new Developer App. (**Publish > Developer App** and fill out the form, and click Save)
-4. Open the Developer App you just created. Click **Show** next to the Consumer Key and Consumer Secret fields (see the following figure):
+3. Create a new Developer App. (**Publish > Developer App** and fill out the form, and click **Save**)
+4. Open the Developer App you just created. Click **Show** next to the Consumer Key and Consumer Secret fields (in the following figure, the keys are shown):
 
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/dev-app.png)
 
 ## <a name="callapi"></a>Call the secure API
 
-To call your secure API, substitute the Consumer Key and Consumer Secret values for the `client_id` and `client_secret` items in the `/accesstoken` API call, as follows: 
+To call your secure API, substitute the Consumer Key and Consumer Secret values for the `client_id` and `client_secret` attributes in the `/accesstoken` API call, as follows: 
 
 >Note: Here, we pipe the output to a Python utility that prints JSON in a nice, indented format. You can freely obtain this utility if you wish. 
 
@@ -170,11 +172,15 @@ To call your secure API, substitute the Consumer Key and Consumer Secret values 
 
 Now, you have an access token and you can execute the `/hello` API by calling it like this:
 
+>Note: Be sure to start the project before calling the API: `a127 project start`):
+
 `curl -i "http://localhost:10010/hello?name=Scott" -H "Authorization: Bearer 7zSVVqNCsGYQKWDKy2C02XGOTUBA"`
 
 And it returns: 
 
 `Hello, Scott`
+
+If this succeeds, it shows that the access token was accepted, and you've successfully completed the OAuth 2.0 config. 
 
 ## <a name="summary"></a>Summary
 
