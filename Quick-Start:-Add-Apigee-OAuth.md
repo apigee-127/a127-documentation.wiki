@@ -6,7 +6,8 @@ This topic explains how to add OAuth 2.0 support to the "quick start" example AP
 
 * [Before you begin](#beforeyoubegin)
 * [Configuring OAuth 2.0 for your project](#configuring)
-* [Obtaining an access token](getaccesstoken)
+* [Verifying the configuration](#verifyconfig)
+* [Obtaining an access token](obtainaccesstoken)
 * [Calling the secure API](callapi)
 * [Summary](summary)
 
@@ -84,7 +85,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 7. Apply an `oauth2` authorization to the `/hello` path as follows:
 
   ```yaml
-      /weather:
+      /hello:
           x-swagger-router-controller: hello
           x-volos-authorizations:
             oauth2: {}
@@ -93,11 +94,11 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
 
-## <a name="getaccesstoken"></a>Obtaining an access token
+## <a name="verifyconfig"></a>Verify the configuration
 
 To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager.
 
-First, start up the app and try calling it. For example,
+First, verify that the security mechanism is working. Start up the app and try calling it. For example,
 
 1. `a127 project start`
 
@@ -107,7 +108,9 @@ First, start up the app and try calling it. For example,
         {"error_description":"Missing Authorization header","error":"missing_authorization"}
     ```
 
-The request is rejected because you need to obtain and present an access token. 
+If you added OAuth correctly, the request is rejected because you need to obtain and present an access token. 
+
+## <a name="obtainaccesstoken"></a>Obtaining an access token
 
 Let's get an access token using the OAuth 2.0 Client Credentials grant type. 
 
