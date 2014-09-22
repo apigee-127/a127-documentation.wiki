@@ -9,14 +9,17 @@ This explains how to add OAuth 2.0 support to the "quick start" example API. In 
 To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-127 account with your Apigee account information. If you already created an Apigee-127 account, you can skip these steps. To verify that you have an active account, execute `a127 account list`. 
 
 1. Execute `a127 account create <account-name>`.
-2. Follow the prompts to create an Apigee-127 account. Be sure to select `apigee` as the provider:
+2. Follow the prompts to create an Apigee-127 account using Apigee as the account provider. 
 
- a127 account create my-account
+>Note: Be sure to select `apigee` as the provider.
+
+ `a127 account create my-account`
 ```bash
     [?] Provider? 
       amazon 
     ❯ apigee 
       local
+    ...
 ```
 
 >Note: If you do not have an account on Apigee Edge, you'll be prompted to create one. 
