@@ -97,9 +97,9 @@ Replace those lines with the following stanzas.
           - authorization_code
           - implicit_grant
           - password
-        passwordCheck:
-          helper: volos
-          function: passwordCheck
+        #passwordCheck:
+          #helper: volos
+          #function: passwordCheck
       paths:
         note: these will be placed in the paths section
         authorize: /authorize
@@ -107,6 +107,8 @@ Replace those lines with the following stanzas.
         invalidate: /invalidate
         refresh: /refresh
 ```
+
+>Note: For now, leave the passwordCheck stanza commented. We'll use it later when we discuss password credential type. 
 
 One more thing -- add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
@@ -156,6 +158,8 @@ First, try calling the app. For example,
 
 The request is rejected because you need to obtain and present an access token. 
 
+### Requesting an access token using the client credentials method
+
 Let's get an access token using the OAuth 2.0 Client Credentials method. In a following section, we'll show how to obtain a token using password credentials. 
 
 You can request an access token like this:
@@ -174,7 +178,9 @@ You need to create a Developer App on Apigee Edge, then, you can obtain the keys
 2. Create a new Developer. (**Publish > Developer** and fill out the form).
 3. Create a new Developer App. (**Publish > Developer App** and fill out the form, and click Save)
 4. Open the Developer App you just created. Click Show next to the Consumer Key and Consumer Secret fields. 
+
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/dev-app.png)
+
 5. Substitute these values for the `client_id` and `client_secret` items in the `/accesstoken` API call. 
 6. Execute the above curl command with the substituted values. Here's an example (piped to a Python utility that prints JSON in a nice, indented format):
 
@@ -205,6 +211,40 @@ You need to create a Developer App on Apigee Edge, then, you can obtain the keys
 Now, you have an access token and you can execute the API by calling it like this:
 
 `curl -i "http://localhost:10010/hello?name=Scott" -H "Authorization: Bearer 7zSVVqNCsGYQKWDKy2C02XGOTUBA"`
+
+### Requesting an access token using the password credentials method
+
+If you want to use password credentials, you need a way to validate user credentials before retrieving an access token from Apigee. Here's how:
+
+1. Uncomment the `passwordCheck` stanza in the Swagger spec in the oauth2 options section. It specifies in which "helper" file the app can find the passwordCheck method. In this case, it looks in `api/helpers/volos.js`. The uncommented stanza should look like this:
+
+```yaml
+   passwordCheck:
+          helper: volos
+          function: passwordCheck
+```
+
+2. Implement the `passwordCheck` function in `api/helpers/volos.js`. 
+
+Here is the sample code. You can copy and paste it into `api/helpers/volos.js`. 
+
+>Note: In reality, you might implement this method to verify the user's credentials in an LDAP system, for example. 
+
+```javascript
+module.exports.passwordCheck = passwordCheck;
+
+function passwordCheck(username, password, cb) {
+  // Implement as necessary
+  var passwordOk = (username === 'scott' && password === 'apigee');
+  cb(null, passwordOk);
+}
+```
+
+3. Start the app (a127 project start). 
+4. Obtain the access token by calling this API (with the default values for username and password):
+
+`curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=password&client_id=o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP&client_secret=S9vYUARVkADrDvc1&password=apigee&username=scott"`
+
 
 ### Obtaining the access token programmatically
 
