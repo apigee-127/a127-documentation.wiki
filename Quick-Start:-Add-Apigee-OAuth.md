@@ -4,12 +4,13 @@ This topic explains how to add OAuth 2.0 support to the "quick start" example AP
 
 >Note: For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
 
-* Before you begin
-* Configuring OAuth 2.0 for your project
-* Obtaining an access token
-* Summary
+* [Before you begin](#beforeyoubegin)
+* [Configuring OAuth 2.0 for your project](#configuring)
+* [Obtaining an access token](getaccesstoken)
+* [Calling the secure API](callapi)
+* [Summary](summary)
 
-## Before you begin
+## <a name="beforeyoubegin"></a>Before you begin
 
 To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-127 account with your Apigee account information. If you already created an Apigee-127 account, you can skip these steps. To verify that you have an active account, execute `a127 account list`. 
 
@@ -31,7 +32,7 @@ To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-
 
 For more details on account creation, see the [Apigee-127 Command-Line Reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
 
-## Configuring OAuth 2.0 for your project
+## <a name="configuring"></a>Configuring OAuth 2.0 for your project
 
 Now, let's add OAuth security to the API. Most of the configuration work is done right in the Swagger editor with [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) extensions. 
 
@@ -92,7 +93,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
 
-## Obtaining an access token
+## <a name="getaccesstoken"></a>Obtaining an access token
 
 To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager.
 
@@ -107,8 +108,6 @@ First, start up the app and try calling it. For example,
     ```
 
 The request is rejected because you need to obtain and present an access token. 
-
-### Requesting an access token using the client credentials method
 
 Let's get an access token using the OAuth 2.0 Client Credentials grant type. 
 
@@ -136,7 +135,9 @@ Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need
 
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/dev-app.png)
 
-5. Substitute these values for the `client_id` and `client_secret` items in the `/accesstoken` API call, as follows: 
+## <a name="callapi"></a>Call the secure API
+
+To call your secure API, substitute the Consumer Key and Consumer Secret values for the `client_id` and `client_secret` items in the `/accesstoken` API call, as follows: 
 
 >Note: Here, we pipe the output to a Python utility that prints JSON in a nice, indented format. You can freely obtain this utility if you wish. 
 
@@ -172,7 +173,7 @@ And it returns:
 
 `Hello, Scott`
 
-## Summary
+## <a name="summary"></a>Summary
 
 If you've followed these steps, you have added OAuth 2.0 security to the "quick start" API. With this security in place, no one can call the API without a valid access token. 
 
