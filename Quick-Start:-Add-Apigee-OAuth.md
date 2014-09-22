@@ -43,46 +43,46 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
 
 **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
  
-```yaml
-  x-a127-config:
-    apigeeProxyKey: &apigeeProxyKey CONFIGURED
-    apigeeProxyUri: &apigeeProxyUri CONFIGURED
-  x-volos-resources:
-    oauth2:
-      provider: volos-oauth-apigee
-      options:
-        key: *apigeeProxyKey
-        uri: *apigeeProxyUri
-        validGrantTypes:
-          - client_credentials
-          - authorization_code
-          - implicit_grant
-          - password
-      tokenPaths:
-        note: these will be placed in the paths section
-        authorize: /authorize
-        token: /accessToken
-        invalidate: /invalidate
-        refresh: /refresh
-```
+  ```yaml
+    x-a127-config:
+      apigeeProxyKey: &apigeeProxyKey CONFIGURED
+      apigeeProxyUri: &apigeeProxyUri CONFIGURED
+    x-volos-resources:
+      oauth2:
+        provider: volos-oauth-apigee
+        options:
+          key: *apigeeProxyKey
+          uri: *apigeeProxyUri
+          validGrantTypes:
+            - client_credentials
+            - authorization_code
+            - implicit_grant
+            - password
+        tokenPaths:
+          note: these will be placed in the paths section
+          authorize: /authorize
+          token: /accessToken
+          invalidate: /invalidate
+          refresh: /refresh
+  ```
 
 6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
-```yaml
-  consumes:
-    - application/json
-    - application/x-www-form-urlencoded
-```
+  ```yaml
+    consumes:
+      - application/json
+      - application/x-www-form-urlencoded
+  ```
 
 
 7. Apply an `oauth2` authorization to the `/hello` path as follows:
 
-```yaml
-    /weather:
-        x-swagger-router-controller: hello
-        x-volos-authorizations:
-          oauth2: {}
-```
+  ```yaml
+      /weather:
+          x-swagger-router-controller: hello
+          x-volos-authorizations:
+            oauth2: {}
+  ```
 
 
 That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
@@ -135,29 +135,29 @@ Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need
 
 >Note: Here, we pipe the output to a Python utility that prints JSON in a nice, indented format. You can freely obtain this utility if you wish. 
 
-```bash
-  curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP&client_secret=S9vYUARVkADrDvc1" | python -m json.tool
-  {
-      "access_token": "7zSVVqNCsGYQKWDKy2C02XGOTUBA",
-      "api_product_list": "[Test App product]",
-      "api_profile_name": null,
-      "application_name": "921c456d-77c0-4b31-9814-c1f7d4c47b8f",
-      "client_id": "o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP",
-      "developer_email": "someperson@example.com",
-      "expires_in": 1799,
-      "issued_at": 1411398701495,
-      "organization_id": "0",
-      "organization_name": "wwitman",
-      "refresh_count": 0,
-      "refresh_token": null,
-      "refresh_token_expires_in": 0,
-      "refresh_token_status": null,
-      "scope": "",
-      "state": null,
-      "status": "approved",
-      "token_type": "bearer"
-  }
-```
+  ```bash
+    curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP&client_secret=S9vYUARVkADrDvc1" | python -m json.tool
+    {
+        "access_token": "7zSVVqNCsGYQKWDKy2C02XGOTUBA",
+        "api_product_list": "[Test App product]",
+        "api_profile_name": null,
+        "application_name": "921c456d-77c0-4b31-9814-c1f7d4c47b8f",
+        "client_id": "o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP",
+        "developer_email": "someperson@example.com",
+        "expires_in": 1799,
+        "issued_at": 1411398701495,
+        "organization_id": "0",
+        "organization_name": "wwitman",
+        "refresh_count": 0,
+        "refresh_token": null,
+        "refresh_token_expires_in": 0,
+        "refresh_token_status": null,
+        "scope": "",
+        "state": null,
+        "status": "approved",
+        "token_type": "bearer"
+    }
+  ```
 
 Now, you have an access token and you can execute the `/hello` API by calling it like this:
 
