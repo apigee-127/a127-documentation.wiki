@@ -42,7 +42,7 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
 5. Replace those lines with the following stanzas. 
 
 **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
- 
+
   ```yaml
     x-a127-config:
       apigeeProxyKey: &apigeeProxyKey CONFIGURED
@@ -65,7 +65,6 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
           invalidate: /invalidate
           refresh: /refresh
   ```
-
 6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
   ```yaml
@@ -73,7 +72,6 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
       - application/json
       - application/x-www-form-urlencoded
   ```
-
 
 7. Apply an `oauth2` authorization to the `/hello` path as follows:
 
