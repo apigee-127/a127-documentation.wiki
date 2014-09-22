@@ -41,7 +41,7 @@ For more details on account creation, see the [Apigee-127 Command-Line Reference
 
 5. Replace those lines with the following stanzas. 
 
-**Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
+    **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
 
   ```yaml
     x-a127-config:
