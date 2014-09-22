@@ -1,8 +1,13 @@
 # Quick Start: Add Apigee OAuth 2.0 to the API
 
-This explains how to add OAuth 2.0 support to the "quick start" example API. In this example, we'll configure the API to use the Apigee Edge OAuth 2.0 manager to obtain access tokens. 
+This topic explains how to add OAuth 2.0 support to the "quick start" example API. In this example, we'll configure the API to use the Apigee Edge OAuth 2.0 manager to obtain access tokens. 
 
 >Note: For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
+
+* Before you begin
+* Configuring OAuth 2.0 for your project
+* Obtaining an access token
+* Summary
 
 ## Before you begin
 
@@ -26,7 +31,7 @@ To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-
 
 For more details on account creation, see the [Apigee-127 Command-Line Reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
 
-## Adding OAuth 2.0 to the API
+## Configuring OAuth 2.0 for your project
 
 Now, let's add OAuth security to the API. Most of the configuration work is done right in the Swagger editor with [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) extensions. 
 
@@ -87,7 +92,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
 
-## Obtain an access token
+## Obtaining an access token
 
 To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager.
 
