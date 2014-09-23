@@ -1,6 +1,6 @@
 # Quick Start: Add Apigee OAuth 2.0 to the API
 
-This topic explains how to add OAuth 2.0 support to the "quick start" example API. In this example, we'll configure the API to use the Apigee Edge OAuth 2.0 manager to obtain access tokens. 
+This topic explains how to add OAuth 2.0 support to the "quick start" example API. In this example, we'll configure the API to use the Apigee Edge OAuth 2.0 token manager to obtain access tokens. 
 
 >Note: For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
 
