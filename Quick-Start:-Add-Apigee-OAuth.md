@@ -92,7 +92,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
   ```
 
 
-That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through the steps next. 
+That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through these steps next. 
 
 ## <a name="verifyconfig"></a>Verifying the configuration
 
@@ -118,11 +118,11 @@ Let's get an access token using the OAuth 2.0 Client Credentials grant type.
 
 You can request an access token by calling this API. 
 
->Tip: The route for this API is /accesstoken, which you added as one of the `tokenPaths` in the Swagger file. 
+>Note: The route for this API is `/accesstoken`, which you added as one of the `tokenPaths` in the Swagger file. 
 
-`curl -X POST "http://localhost:10010/accesstoken" -d '{"grant_type":"client_credentials", "client_id":"<my-client-id", "client_secret":"<my-client-secret"}'`
+`curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=<my-client-id>&client_secret=<my-client-secret"`
 
-Obviously, there's a trick. Before you can call this API, you need to obtain values for the `client_id` and `client_secret` parameters. 
+Obviously, there's a missing step here. Before you can call this API, you need to obtain values for the `client_id` and `client_secret` parameters. 
 
 For this example, we'll show you how to obtain those values directly from Apigee Edge through the Edge management UI. 
 
@@ -132,7 +132,7 @@ Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need
 
 >Note: If you already have a Developer App on Edge that you can use, then you can skip these the first three steps below. 
 
-1. Log in to Apigee Edge.
+1. Sign in to your [Apigee account](http://www.apigee.com).
 1. Create a new Product. (**Publish > Product** and fill in the form. You can leave the API Proxy field blank -- it isn't necessary to select an API proxy for this exercise.)
 2. Create a new Developer. (**Publish > Developer** and fill out the form).
 3. Create a new Developer App. (**Publish > Developer App** and fill out the form, and click **Save**)
