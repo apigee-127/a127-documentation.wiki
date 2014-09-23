@@ -53,25 +53,25 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
     **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
 
   ```yaml
-    x-a127-config:
-      apigeeProxyKey: &apigeeProxyKey CONFIGURED
-      apigeeProxyUri: &apigeeProxyUri CONFIGURED
-    x-volos-resources:
-      oauth2:
-        provider: volos-oauth-apigee
-        options:
-          key: *apigeeProxyKey
-          uri: *apigeeProxyUri
-          validGrantTypes:
-            - client_credentials
-            - authorization_code
-            - implicit_grant
-            - password
-          tokenPaths:
-            authorize: /authorize
-            token: /accessToken
-            invalidate: /invalidate
-            refresh: /refresh
+  x-a127-config:
+    apigeeProxyKey: &apigeeProxyKey CONFIGURED
+    apigeeProxyUri: &apigeeProxyUri CONFIGURED
+  x-volos-resources:
+    oauth2:
+      provider: volos-oauth-apigee
+      options:
+        key: *apigeeProxyKey
+        uri: *apigeeProxyUri
+        validGrantTypes:
+          - client_credentials
+          - authorization_code
+          - implicit_grant
+          - password
+        tokenPaths:
+          authorize: /authorize
+          token: /accessToken
+          invalidate: /invalidate
+          refresh: /refresh
   ```
 6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
