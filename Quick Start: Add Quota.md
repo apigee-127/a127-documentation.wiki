@@ -6,17 +6,12 @@ An API quota specifies the number of request messages that an app is allowed to 
 
 Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your Swagger document!
 
-* First, update your `package.json` file in your project to include the `volos-quota-memory": ` module under 
+* First, install `volos-quota-memory` module via NPM 
   
-```json
-        "dependencies": {
-             "express": "",
-             "a127-magic": "",
-             "volos-quota-memory": ""
-        }
+```shell
+$ npm install volos-quota-memory --save
 ```
   **Note:**  You can also use a quota implementation that uses Redis or Apigee as its provider. More information [here](https://github.com/apigee-127/volos).
-* Run, `$ npm install`. 
 
 * Execute `$ a127 project edit` to open up the Swagger editor.
 
