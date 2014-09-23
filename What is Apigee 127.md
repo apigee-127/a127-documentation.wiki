@@ -1,26 +1,43 @@
 # What is Apigee 127?
 
+Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
+
+In this topic, we'll introduce the parts of Apigee-127 and discuss it's unique model-first approach to API development. 
+
 * [Quick overview](#overview)
 * [The Model-first Apigee 127 programming approach](#programming_model)
 * [Get started](#getstarted)
 
 ## <a name="overview"></a>Quick overview of Apigee 127
 
-Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
+Apigee-127 lets you model, build, and test your API model **first** in the intuitive, interactive Swagger editor. When you're happy with your design, you can focus on writing custom controller code (in Node.js) for each of your APIs operations. 
 
-Apigee 127 includes:
+These are the main parts of Apigee-127. 
 
-* A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee 
+* A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee. The editor lets you design, build, test your API with easy-to-learn YAML configuration. 
 
-* [Swagger Tools] [swagger-tools-github] middleware for Node.js including Message Validation, Authorization and Routing
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
 
-* [Volos.js] [volos-github] middleware for value-added functions such as Caching, Quota and OAuth 2.0
+* [Swagger Tools] [swagger-tools-github] middleware for Node.js including Message Validation, Authorization and Routing. Swagger Tools extensions provide the glue between the Swagger editor configuration and your API implementation.
 
-* A Node.js version of [apigeetool] [apigeetool-github] for deploying your application to Apigee Edge
+* [Volos.js] [volos-github] middleware adds value to your API with features such as Caching, Quota and OAuth 2.0. You can add Volos.js features directly in Node.js code, or, with Swagger Tools extensions, configure them directly in YAML in the Swagger editor. For example:
 
-* [Apigee 127 Command-Line Interface] [a127-cli] for managing project lifecycle
+    ```yaml
+      x-volos-resources:
+        cache:     
+              provider: volos-cache-memory
+              options:
+                  name: weather-cache
+                  ttl: 60000
+    ```
+
+* [Apigee 127 Command-Line Interface] [a127-cli] for managing project lifecycle. Create and start projects, manage Apigee-127 accounts, deploy projects, and more. For example, to create a new project:
+
+    `a127 project create`
 
 * An easy-to-manage local [Usergrid] [usergrid] runtime and portal
+
+* A Node.js version of [apigeetool] [apigeetool-github] for deploying your application to Apigee Edge
 
 ## <a name="programming_model"></a>The Model-first Apigee 127 programming approach
 
