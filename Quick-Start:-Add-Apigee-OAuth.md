@@ -85,10 +85,10 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 7. Apply an `oauth2` authorization to the `/hello` path as follows:
 
   ```yaml
-      /hello:
-          x-swagger-router-controller: hello
-          x-volos-authorizations:
-            oauth2: {}
+    /hello:
+      x-swagger-router-controller: hello
+      x-volos-authorizations:
+        oauth2: {}
   ```
 
 
