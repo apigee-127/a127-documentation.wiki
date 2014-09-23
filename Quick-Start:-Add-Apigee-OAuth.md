@@ -4,17 +4,41 @@ This topic explains how to add OAuth 2.0 support to the "quick start" example AP
 
 >Note: For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
 
+* [Before you begin](#beforeyoubegin)
 * [Configuring OAuth 2.0 for your project](#configuring)
 * [Verifying the configuration](#verifyconfig)
 * [Obtaining an access token](obtainaccesstoken)
 * [Calling the secure API](callapi)
-* [Summary](summary) 
+* [Summary](summary)
+
+## <a name="beforeyoubegin"></a>Before you begin
+
+To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-127 account with your Apigee account information. If you already created an Apigee-127 account, you can skip these steps. To verify that you have an active account, execute `a127 account list`. 
+
+1. Execute `a127 account create <account-name>`.
+2. Follow the prompts to create an Apigee-127 account using Apigee as the account provider. 
+
+>Note: Be sure to select `apigee` as the provider.
+
+ `a127 account create my-account`
+```bash
+    [?] Provider? 
+      amazon 
+    ❯ apigee 
+      local
+    ...
+```
+
+>Note: If you do not have an account on Apigee Edge, you'll be prompted to create one. 
+
+For more details on account creation, see the [Apigee-127 Command-Line Reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
 
 ## <a name="configuring"></a>Configuring OAuth 2.0 for your project
 
 Now, let's add OAuth security to the API. Most of the configuration work is done right in the Swagger editor with [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) extensions. 
 
 1. Create and test the "quick start" sample API, as explained in "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). 
+2. Be sure you have created an Apigee-127 account with your Apigee account information, as explained in the previous section. 
 2. Open `app.js` and uncomment `app.use(express.bodyParser());`.
 3. Open the Swagger editor: `a127 project edit`.
 4. Look for these lines:
