@@ -68,7 +68,6 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
             - implicit_grant
             - password
           tokenPaths:
-            note: these will be placed in the paths section
             authorize: /authorize
             token: /accessToken
             invalidate: /invalidate
