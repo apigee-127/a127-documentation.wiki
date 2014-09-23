@@ -67,12 +67,12 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
             - authorization_code
             - implicit_grant
             - password
-        tokenPaths:
-          note: these will be placed in the paths section
-          authorize: /authorize
-          token: /accessToken
-          invalidate: /invalidate
-          refresh: /refresh
+          tokenPaths:
+            note: these will be placed in the paths section
+            authorize: /authorize
+            token: /accessToken
+            invalidate: /invalidate
+            refresh: /refresh
   ```
 6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
@@ -109,6 +109,8 @@ First, verify that the security mechanism is working. Start up the app and try c
     ```
 
 If you added OAuth correctly, the request is rejected because you need to obtain and present an access token. 
+
+>Tip: If you get a message like Cannot POST /accesstoken, be sure that you uncommented app.use(express.bodyParser()) in app.js.
 
 ## <a name="obtainaccesstoken"></a>Obtaining an access token
 
