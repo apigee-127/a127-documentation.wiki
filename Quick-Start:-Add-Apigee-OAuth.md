@@ -150,11 +150,11 @@ To call your secure API, substitute the Consumer Key and Consumer Secret values 
   ```bash
     curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP&client_secret=S9vYUARVkADrDvc1" | python -m json.tool
     {
-        "access_token": "7zSVVqNCsGYQKWDKy2C02XGOTUBA",
+        "access_token": "7zSVVqNCsGYQKWDKyXGOTUBA",
         "api_product_list": "[Test App product]",
         "api_profile_name": null,
-        "application_name": "921c456d-77c0-4b31-9814-c1f7d4c47b8f",
-        "client_id": "o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP",
+        "application_name": "921c6d-78c0-4b81-9884-c1f7d7b8f",
+        "client_id": "o2lxnymzY9iDkjXb9PsNJCZNJXVP",
         "developer_email": "someperson@example.com",
         "expires_in": 1799,
         "issued_at": 1411398701495,
@@ -175,7 +175,7 @@ Now, you have an access token and you can execute the `/hello` API by calling it
 
 >Note: Be sure to start the project before calling the API: `a127 project start`):
 
-`curl -i "http://localhost:10010/hello?name=Scott" -H "Authorization: Bearer 7zSVVqNCsGYQKWDKy2C02XGOTUBA"`
+`curl -i "http://localhost:10010/hello?name=Scott" -H "Authorization: Bearer 7zSVVqNCsGYQKWDKyXGOTUBA"`
 
 And it returns: 
 
