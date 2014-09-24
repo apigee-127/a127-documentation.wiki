@@ -39,6 +39,9 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 1. Create and test the "quick start" sample API, as explained in "[Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start). 
 2. Be sure you have created an Apigee-127 account with your Apigee account information, as explained in the previous section. 
+
+   Note: Make sure that your project's `package.json` file includes `volos-oauth-apigee` module in the dependencies list. If you're using the default skeleton project, you don't need to do anything -- the module is already included in `package.json`. 
+
 2. Open `app.js` and uncomment `app.use(express.bodyParser());`.
 3. Open the Swagger editor: `a127 project edit`.
 4. Look for these lines:
