@@ -148,7 +148,7 @@ To call your secure API, substitute the Consumer Key and Consumer Secret values 
 >Note: Here, we pipe the output to a Python utility that prints JSON in a nice, indented format. You can freely obtain this utility if you wish. 
 
   ```bash
-    curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymzY9iDkjXNgGtb9PsNJCZNJXVP&client_secret=S9vYUARVkADrDvc1" | python -m json.tool
+    curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymziDkjXNgGtb9&client_secret=S9vUARV" | python -m json.tool
     {
         "access_token": "7zSVVqNCsGYQKWDKyXGOTUBA",
         "api_product_list": "[Test App product]",
