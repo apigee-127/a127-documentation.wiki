@@ -12,6 +12,7 @@
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
+    * [Operate in Mock Mode] [mock-mode]
     * [Add a Quota] [quickstart-add-qouta]
     * [Add a Path] [quickstart-add-path]
     * [Implement a Controller] [quickstart-implement-controller]
