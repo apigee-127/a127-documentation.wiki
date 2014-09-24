@@ -1,36 +1,82 @@
 ##Implementing an API controller
 
-* Now we can go ahead and implement the actual controller by creating a file called `weather.js` in the `api/controllers` folder.
+This topic explains how to implement a controller. The `x-swagger-router-controller` Swagger extension element is used to specify the name of a controller file. The quick start example defines a `hello_world` controller file, which is by default in `api/controllers/hello_world.js`. 
 
-* The `weather.js` file should contain a function that will take in request and response objects, query the Open Weather Map API using the city query parameter and return the current weather conditions. Open Weather returns a JSON object. Finally, we also need to export this function so that it is available to the outside world. We will use the `request` library to make the request. So, add it to `package.json`:
+```yaml
+paths:
+    /hello:
+      # binds a127 app logic to a route
+      x-swagger-router-controller: hello_world
+```
+
+By default, controller method names map to the HTTP operation names, like get() or post(). But you can specify any name you wish with the `operationId` element. In the following example, a GET request results in calling the hello() method in the controller. 
+
+```yaml
+    get:
+      description: Returns 'Hello' to the caller
+      # used as the method name of the controller
+      operationId: hello
+```
+
+## Weather API example
+
+Let's look at an example controller taken from the Weather API sample in the [Apigee-127 samples project](https://github.com/apigee-127/a127-samples) on GitHub. 
+
+The Weather API requires a controller function that takes in request and response objects, queries the Open Weather Map API using the `city` query parameter and returns the current weather conditions. 
+
+Note that Open Weather returns a JSON object. Also, we'll need to export the controller function so that it is available to the outside world. 
+
+We will use the `request` library to make the request. So, add it to `package.json`:
+
   ```javascript
     "dependencies": {
       "request": ""
     },
   ```
-  The `getWeatherByCity` function should look as follows:
-    ```javascript
-    'use strict';
-    
-    var util = require('util');
-    var request = require('request');
-    
-    module.exports = {
-      getWeatherByCity: getWeatherByCity
-    }
-    
-    function getWeatherByCity(req, res) {
-      var city = req.swagger.params.city.value;
-      var url = "http://api.openweathermap.org/data/2.5/weather?q="+city+"&units=imperial";
-      console.log('Executing request: '+url);
-      request.get(url).pipe(res);
-    };
-    ```
-* Try running the program by executing `a127 project start` and use the following curl command:
+
+>Note: If a controller requires additional Node.js modules, be sure to add them to your package.json file and execute `npm install`. 
+
+In the Swagger file, you can see that when a GET is performed on `/weather`, the target controller file is `api/controllers/weather.js`, and the target method to call is getWeatherByCity():
+
+```yaml
+    paths:
+      /weather:
+        x-swagger-router-controller: weather
+        get:
+          description: "Returns current weather in the specified city to the caller"
+          operationId: getWeatherByCity
+          parameters:
+            - name: city
+              in: query
+              description: "The city you want weather for in the form city,state,country"
+              required: true
+              type: "string"
+```
+
+Here is the controller implementation for the  `getWeatherByCity` function:
+
+```javascript
+      'use strict';
+      
+      var util = require('util');
+      var request = require('request');
+      
+      module.exports = {
+        getWeatherByCity: getWeatherByCity
+      }
+      
+      function getWeatherByCity(req, res) {
+        var city = req.swagger.params.city.value;
+        var url = "http://api.openweathermap.org/data/2.5/weather?q="+city+"&units=imperial";
+        console.log('Executing request: '+url);
+        request.get(url).pipe(res);
+      };
+```
+
+
+Here is how you call the Weather API, which returns data for a specified city. You can clone the [a127-samples](https://github.com/apigee-127/a127-samples) project and try it out for yourself!
   
   ```bash
     curl http://localhost:10010/weather\?city\=San%20Jose,CA
   ```
 
-## <a name="nextstep"></a>Next steps
-After implementing the controller, you can [add caching](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching) to the path, [use a quota](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota), or [apply OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth). You can also go ahead an [deploy it to Apigee Edge](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge) or [start using analytics](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics).
