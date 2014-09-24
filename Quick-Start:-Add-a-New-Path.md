@@ -103,7 +103,7 @@ The Open Weather API returns an object that looks like the following:
   ```
 
 
-To wire the path to the schema, you add a `responses` to the path with a reference to the schema definition. In this example, we specify two responses, a 200 and an Error response. Note that you use `$ref` syntax to refer to each specific schema definition, listed in the `#/definitions` section (which we describe below). 
+To wire the path to the schema, you use the `responses` element to refer to the schema definition. In this example, we specify two responses, a 200 and an Error response. Note that you use `$ref` syntax to refer to each specific schema definition, listed in the `#/definitions` section (which we describe below). 
 
 >Note: In this case, all other responses that are not 200 will be referred to the Error response schema.
 
