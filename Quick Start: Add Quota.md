@@ -15,7 +15,7 @@ For information on the `volos-quota-*` modules, see [the Volos.js page on GitHub
 
 ## <a name='configure'></a>Configuring the quota in the Swagger editor
 
-Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your API's Swagger specification file. You do this 
+Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your API's Swagger specification file. 
 
 1. Execute `$ a127 project edit` to open up the Swagger editor.
 2. In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory quota provider named `quota`. In this case, the quota limit is set to allow no more than 2 API calls per minute. 
