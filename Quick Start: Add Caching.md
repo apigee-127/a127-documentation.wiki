@@ -1,5 +1,12 @@
 # Quick start: Add caching to your API
 
+This topic explains how to add caching to the quick start API using Volos.js Swagger extensions. 
+
+* [Before you begin](#before)
+* [Configuring the cache in the Swagger editor](#configure)
+* [Testing the cache configuration](#test)
+* [Using a helper function to customize caching](#custom)
+
 
 ## <a name='before'></a>Before you begin
 
@@ -50,7 +57,7 @@ You set up your cache to hold values in memory for 60000 milliseconds. Let's tes
 
 The caching policy caches responses for the specified TTL duration. 
 
-## <a name='test'></a>Using a helper function to customize caching
+## <a name='custom'></a>Using a helper function to customize caching
 
 If you do not specify a helper function to evaluate the Cache Key the entire URI will be used.  This is less effective if you have API keys or other query parameters that result in many distinct URIs that could be cached using the same key.
 
