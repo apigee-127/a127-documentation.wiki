@@ -34,31 +34,6 @@ You've seen paths in previous Quick Start topics. The `/hello` path in the origi
               $ref: ErrorResponse
 ```
 
-* First, open up the swagger editor by running:
-    `$ a127 project edit`
-* Under the `paths` object, add the new path as follows:
-  ```yaml
-    paths:
-      /weather:
-        x-swagger-router-controller: weather
-        x-volos-authorizations: {}
-        x-volos-apply: {}
-        get:
-          description: "Returns current weather to the caller"
-          operationId: getWeatherByCity
-          produces:
-            - application/json
-          parameters:
-            - name: city
-              in: query
-              description: "The city you want weather for in the form city,country"
-              required: true
-              type: string
-          responses:
-            "200":
-              description: Success  
-  ```
-
 The parts of the path definition include:
 
 * `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
