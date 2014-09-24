@@ -14,13 +14,12 @@
 
     * [Operate in Mock Mode] [quickstart-mock-mode]
     * [Add a Quota] [quickstart-add-qouta]
-    * [Add a Path] [quickstart-add-path]
-    * [Implement a Controller] [quickstart-implement-controller]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
+    * [Add a Path] [quickstart-add-path]
+    * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
-
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
