@@ -19,9 +19,10 @@ That's it - You have now created, started and tested your first API project with
 ## Next steps
 
 Next, we'll show how to build out the API with important features like caching, quota management, OAuth 2.0, and more. 
+
+* [Operate in Mock Mode] [quickstart-mock-mode]
 * [Add a Quota] [quickstart-add-qouta]
 * [Add a Path] [quickstart-add-path]
-* [Operating in Mock Mode] [quickstart-mock-mode]
 * [Implement a Controller] [quickstart-implement-controller]
 * [Add Caching] [quickstart-add-caching]
 * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
