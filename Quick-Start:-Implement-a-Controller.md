@@ -18,6 +18,22 @@ By default, controller method names map to the HTTP operation names, like get() 
       operationId: hello
 ```
 
+Here is the `hello_world.js` implementation for the quick start example. It retrieves the query parameter value and returns a response. 
+
+```javascript
+    var util = require('util');
+
+    module.exports = {
+      hello: hello
+    };
+
+    function hello(req, res) {
+      var name = req.swagger.params.name.value;
+      var hello = name ? util.format('Hello, %s', name) : 'Hello, stranger!';
+      res.json(hello);
+    }
+```
+
 ## Weather API example
 
 Let's look at an example controller taken from the Weather API sample in the [Apigee-127 samples project](https://github.com/apigee-127/a127-samples) on GitHub. 
