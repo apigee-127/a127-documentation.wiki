@@ -18,16 +18,18 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
+    * [Operate in Mock Mode] [quickstart-mock-mode]
     * [Add a Quota] [quickstart-add-qouta]
-    * [Add a Path] [quickstart-add-path]
-    * [Implement a Controller] [quickstart-implement-controller]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
+    * [Anatomy of a Path] [quickstart-add-path]
+    * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
-
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+
+* [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
 
 * [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
 
@@ -35,10 +37,11 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
 
+* [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
+
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
-
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
 [quickstart-add-path]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path
