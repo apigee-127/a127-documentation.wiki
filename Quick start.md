@@ -1,6 +1,9 @@
 The purpose of this Quick Start is to show you how easily and quickly you can get a simple API up and running using Apigee-127.
 
 ## First steps
+
+First, we create a new Apigee-127 project and test the default "hello world" API.
+
 1. `$ npm install -g apigee-127` (as described in [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)). 
 3. Create a root folder for your Apigee-127 projects and cd to that folder.
 4. Execute: `a127 project create hello-world`.  This will clone a project skeleton from GitHub into a directory from the working directory named `hello-world`.  It will then run `npm install` to download dependencies for the project.  [Windows Users please see the note below regarding npm](#windows-note)
@@ -14,6 +17,8 @@ That's it - You have now created, started and tested your first API project with
 
 
 ## Next steps
+
+Next, we'll show how to build out the API with important features like caching, quota management, OAuth 2.0, and more. 
 * [Add a Quota] [quickstart-add-qouta]
 * [Add a Path] [quickstart-add-path]
 * [Operating in Mock Mode] [quickstart-mock-mode]

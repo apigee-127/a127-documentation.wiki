@@ -23,3 +23,14 @@ app.listen(process.env.PORT || 10010);
 * **Error stating that node_modules is too big when you deploy to Apigee Edge**
 
 If you receive an error like this, use the `-r` option with `a127 project deploy` command. When this flag is set, the deployment tool ([apigeetool](https://www.npmjs.org/package/apigeetool)) does not ZIP and upload the contents of node_modules; rather, it runs `npm` on Apigee Edge. 
+
+* **Windows users**
+
+For some versions of npm on Windows will have problems on the `npm install` step of `a127 project create`.  They are related to a `debug` module on npm not being managed properly.  The following steps should resolve this issue:
+
+1. In the project directory, execute the following commands:
+  1. `npm install yamljs`
+  2. `npm install debug`
+  3. `npm install swagger-tools`
+
+Now, when you run `a127 project start` your project should start successfully.
