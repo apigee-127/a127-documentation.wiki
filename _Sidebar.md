@@ -17,7 +17,7 @@
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
-    * [Add a Path] [quickstart-add-path]
+    * [Anatomy of a Path] [quickstart-add-path]
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
