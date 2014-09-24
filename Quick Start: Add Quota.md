@@ -3,7 +3,9 @@
 This topic explains how to add a quota to the quick start API. A quota specifies the number of request messages that an app is allowed to submit to an API over the course of a time unit of hours, minutes, or days. 
 
 * [Before you begin](#before)
-* [Configuring the quota in the Swagger editor](configure)
+* [Configuring the quota in the Swagger editor](#configure)
+* [Testing the quota configuration](#test)
+* [Using a helper function for customized quotas](#quota-helper)
 
 ## <a name='before'></a>Before you begin
 
@@ -39,7 +41,7 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
             quota: {}
 ```
 
-## <a name='test'></a>Testing the configuration
+## <a name='test'></a>Testing the quota configuration
 
 You set up your quota to allow two API calls per minute. On the third call within a minute, the API will return an error. Let's test it out. 
 
