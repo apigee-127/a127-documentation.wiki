@@ -148,6 +148,9 @@ To print a list of valid options for a command:
 
 * **start** - Starts a local instance of the Apache Usergrid service.
 * **stop** - Stops the running Usergrid service.
+
+    Note: If you are unsure if Usergrid is running, hit localhost:8080. If you get a "Page Not Found" error, Usergrid is not running. In that case, try stopping and then starting Usergrid using `a127 usergrid stop` and `a127 usergrid start`.
+
 * **download** - Downloads Apache Usergrid to your machine. 
 * **portal** - Opens the Usergrid portal. Use the portal to manage Usergrid projects, create data sets, manage app security, and more. The default login credentials are test/test. 
 
