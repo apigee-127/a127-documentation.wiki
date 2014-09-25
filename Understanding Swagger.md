@@ -22,6 +22,8 @@ Use this editor to configure the `swagger.yaml` configuration file. A basic vers
 
 Behind the scenes, Apigee-127 Swagger middleware validates and processes the Swagger configuration file, and routes API operation endpoints to controller files. All **you** need to do is implement your custom API controller logic. 
 
+>Note: The editor is served locally and automatically saves your work *as you edit*. In addition, if the project is running (`a127 project start`), it is automatically restarted each time the editor saves. Just be careful if you kill the editor, that you do not lose unsaved work. 
+
 **Try it:**
 
 1. `a127 project create test-project`
