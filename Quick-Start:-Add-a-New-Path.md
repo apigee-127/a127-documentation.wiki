@@ -36,13 +36,55 @@ You've seen paths in previous Quick Start topics. The `/hello` path in the origi
 
 The parts of the path definition include:
 
-* `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`.
+* `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`. See [More about route handling]() below. 
 
 * `x-volos-authorizations` can be used to apply schemes such as OAuth2. 
 
 * `x-volos-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
 * The other keys conform to the Swagger 2.0 [specifications](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). The parameters is a YAML array that defines all the parameters required for the call. The responses object defines the response specifications for response codes.
+
+## More about route handling
+
+As noted previously, `the x-swagger-router-controller` maps a path to a controller file. You can specify a route router either at the path level or operation level in the Swagger file. For example, at the path level, like this:
+
+```yaml
+paths:
+  /hello:
+    x-swagger-router-controller: hello_world
+    x-volos-authorizations: {}
+    x-volos-apply: {}
+    get:
+      description: Returns 'Hello' to the caller
+      # used as the method name of the controller
+      operationId: hello
+```
+
+or at the operation level, like this:
+
+```yaml
+paths:
+  /hello:
+    x-volos-authorizations: {}
+    x-volos-apply: {}
+    get:
+      x-swagger-router-controller: hello_world
+      description: Returns 'Hello' to the caller
+      # used as the method name of the controller
+      operationId: hello
+```
+
+Routers applied at the operation level override routers specified at the path level. 
+
+When you call your API with a given path, like `GET /hello`, the middleware checks to make sure there is an operation (e.g., "get") defined for that path. If not, then a 405 code is returned. If the path does have a corresponding operation defined, then a 200 response is returned. If you are running in mock mode, you'll get back a mock response, otherwise, you'll get back whatever response is returned by the controller. If you hit a path that is not specified in the Swagger file at all, then that's a 404. 
+
+When you call your API, the middleware attempts to match a route defined in the Swagger file to a corresponding controller method. When you test your API, one of three possible results can occur:
+
+* A route defined in the Swagger file matches a controller file, and the controller has a method for the operation. In this case, either the route method is executed or, if you are in mock mode, a mock response is returned.
+
+* A route defined in the Swagger file matches a controller file, but there is no method in the controller for the operation. In this case, a 405 HTTP code is returned. 
+
+* The requested route is not present in the Swagger file. In this case, a 404 code is returned. 
 
 ## Request and response models
 
