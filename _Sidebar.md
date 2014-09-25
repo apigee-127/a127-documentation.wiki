@@ -12,7 +12,6 @@
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
-    * [Operate in Mock Mode] [quickstart-mock-mode]
     * [Add a Quota] [quickstart-add-qouta]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
