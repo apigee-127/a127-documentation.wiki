@@ -1,6 +1,12 @@
 ## Troubleshooting tips
 
-This topic lists common problems that you may encounter when using Apigee-127 and their solutions.
+This topic lists common problems that you may encounter when using Apigee-127 and their solutions. Issues discussed in this topic include:
+
+* Incorrect or expired keys
+* Use of bodyParser() method when parsing a request body
+* Error stating that node_modules is too big when you deploy to Apigee Edge
+* Problem running npm on Windows
+* How to verify that Usergrid is running
 
 ###Incorrect or expired keys
 
@@ -23,7 +29,7 @@ app.listen(process.env.PORT || 10010);
 
 If you receive an error like this, use the `-r` option with `a127 project deploy` command. When this flag is set, the deployment tool ([apigeetool](https://www.npmjs.org/package/apigeetool)) does not ZIP and upload the contents of node_modules; rather, it runs `npm` on Apigee Edge. 
 
-###Windows users
+###Problem running npm on Windows
 
 For some versions of npm on Windows will have problems on the `npm install` step of `a127 project create`.  They are related to a `debug` module on npm not being managed properly.  The following steps should resolve this issue:
 
@@ -34,7 +40,7 @@ For some versions of npm on Windows will have problems on the `npm install` step
 
 Now, when you run `a127 project start` your project should start successfully.
 
-### Verify Usergrid is running
+### How to verify that Usergrid is running
 
 If you try to start Usergrid with `a127 usergrid start`, and Usergrid is already running, you'll see the message "Usergrid is running." In some cases, you may see this message when Usergrid is not running. To verify that Usergrid is running, hit localhost:8080. If you get a "Page Not Found" error, then Usergrid is not actually running. If this happens, try stopping and starting Usergrid like this:
 
