@@ -1,6 +1,6 @@
 The purpose of this Quick Start is to show you how easily and quickly you can get a simple API up and running using Apigee-127.
 
-## First steps
+### Get an API up and running
 
 First, we create a new Apigee-127 project and test the default "hello world" API.
 
@@ -11,16 +11,23 @@ First, we create a new Apigee-127 project and test the default "hello world" API
 7. Type `$ a127 project start` to start your API.  You now have an API running with Apigee-127!
 9. In another terminal, run: `$ curl http://localhost:10010/hello?name=Me`.  You should see the response `Hello, Me`.
 
-That's it - You have now created, started and tested your first API project with Apigee-127!  
+That's it - You have now created, started and tested your first API project with Apigee-127! 
 
-> To understand what happens behind the scenes see: [Quick Start Deep Dive] (https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive) 
+## Open the Swagger editor
 
+Before moving on to another topic, start the Swagger editor. It loads in the Swagger specification file for the quick start API and lets you design and test your API interactively.
+
+`a127 project edit`
+
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
+*The Swagger editor for Apigee-127*
+
+You'll start working with the editor in the next Quick Start topic: [Add a Quota][quickstart-add-qouta]. 
 
 ## Next steps
 
 Next, we'll show how to build out the API with important features like caching, quota management, OAuth 2.0, and more. 
 
-* [Operate in Mock Mode] [quickstart-mock-mode]
 * [Add a Quota] [quickstart-add-qouta]
 * [Add a Path] [quickstart-add-path]
 * [Implement a Controller] [quickstart-implement-controller]
