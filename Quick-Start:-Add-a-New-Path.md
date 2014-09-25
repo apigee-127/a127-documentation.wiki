@@ -46,7 +46,7 @@ The parts of the path definition include:
 
 ## More about route handling
 
-As noted previously, `the x-swagger-router-controller` maps a path to a controller file. You can specify a route router either at the path level or operation level in the Swagger file. For example, at the path level, like this:
+As noted previously, `the x-swagger-router-controller` maps a path to a controller file. You can specify a router handler either at the path level or operation level in the Swagger file. For example, at the path level, like this:
 
 ```yaml
 paths:
