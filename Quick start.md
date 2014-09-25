@@ -21,7 +21,6 @@ From the root folder of the Apigee-127 project, execute:
 
 `a127 project edit`
 
-*The Swagger editor for Apigee-127*
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor.png)
 *The Swagger editor for Apigee-127*
 
