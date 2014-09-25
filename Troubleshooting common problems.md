@@ -1,13 +1,12 @@
-
 ## Troubleshooting tips
 
 This topic lists common problems that you may encounter when using Apigee-127 and their solutions.
 
-* **Incorrect or expired keys**
+###Incorrect or expired keys
 
 A possible source of error is using incorrect or expired app keys in your configuration. Make sure, for example, that your Twitter credentials are current.
 
-* **Use of bodyParser() method when parsing a request body**
+###Use of bodyParser() method when parsing a request body
 
 If your app needs to parse a request body, be sure to place the bodyParser() before including the Apigee-127 middleware. Here is the recommended pattern:
 
@@ -20,11 +19,11 @@ app.use(a127.middleware());
 app.listen(process.env.PORT || 10010);
 ```
     
-* **Error stating that node_modules is too big when you deploy to Apigee Edge**
+###Error stating that node_modules is too big when you deploy to Apigee Edge
 
 If you receive an error like this, use the `-r` option with `a127 project deploy` command. When this flag is set, the deployment tool ([apigeetool](https://www.npmjs.org/package/apigeetool)) does not ZIP and upload the contents of node_modules; rather, it runs `npm` on Apigee Edge. 
 
-* **Windows users**
+###Windows users
 
 For some versions of npm on Windows will have problems on the `npm install` step of `a127 project create`.  They are related to a `debug` module on npm not being managed properly.  The following steps should resolve this issue:
 
@@ -34,3 +33,10 @@ For some versions of npm on Windows will have problems on the `npm install` step
   3. `npm install swagger-tools`
 
 Now, when you run `a127 project start` your project should start successfully.
+
+### Verify Usergrid is running
+
+If you try to start Usergrid with `a127 usergrid start`, and Usergrid is already running, you'll see the message "Usergrid is running." In some cases, you may see this message when Usergrid is not running. To verify that Usergrid is running, hit localhost:8080. If you get a "Page Not Found" error, then Usergrid is not actually running. If this happens, try stopping and starting Usergrid like this:
+
+`a127 usergrid stop`
+`a127 usergrid start`
