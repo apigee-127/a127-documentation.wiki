@@ -1,10 +1,10 @@
 The purpose of this Quick Start is to show you how easily and quickly you can get a simple API up and running using Apigee-127.
 
-* [1. Get an API up and running](#upandrunning)
-* [2. Open the Swagger editor](#openeditor)
+* [Get an API up and running](#upandrunning)
+* [Open the Swagger editor](#openeditor)
 * [Next steps](#nextsteps)
 
-### <a name="upandrunning"></a>1. Get an API up and running
+### <a name="upandrunning"></a>Get an API up and running
 
 First, we create a new Apigee-127 project and test the default "hello world" API.
 
@@ -17,7 +17,7 @@ First, we create a new Apigee-127 project and test the default "hello world" API
 
 That's it - You have now created, started and tested your first API project with Apigee-127! 
 
-### <a name="openeditor"></a>2. Open the Swagger editor
+### <a name="openeditor"></a>Open the Swagger editor
 
 Before moving on to another topic, start the Swagger editor. It loads in the Swagger specification file for the quick start API and lets you design and test your API interactively.
 
