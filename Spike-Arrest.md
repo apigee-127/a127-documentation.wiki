@@ -76,7 +76,7 @@ The spike arrest policy is enforced if the number of calls violates the specifie
 
 * **allow:** The maximum number of requests to allow during the timeUnit.
 
-* **bufferSize:** (optional, default = 0) if bufferSize > 0, SpikeArrest will attempt to smooth requests by returning only when the next appropriate execution window is available. bufferSize is how many requests to "queue" before returning (immediately) with a isAllowed = false.
+* **bufferSize:** (optional, default = 0) if bufferSize > 0, SpikeArrest will attempt to smooth requests by returning only when the next appropriate execution window is available. bufferSize is how many requests to "queue" before returning (immediately).
 
 ## <a name='howitworks'></a>How it works
 
