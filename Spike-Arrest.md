@@ -80,6 +80,6 @@ For example, 10ps gets smoothed like this:
 
 ## <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
 
-[TBD]
+Coming soon.
 
 
