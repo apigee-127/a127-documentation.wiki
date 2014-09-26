@@ -44,6 +44,7 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
+[quickstart-add-spikearrest]: https://github.com/apigee-127/a127-documentation/wiki/Spike-Arrest
 [quickstart-add-path]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path
 [quickstart-implement-controller]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Implement-a-Controller
 [quickstart-mock-mode]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Operating-in-Mock-Mode
