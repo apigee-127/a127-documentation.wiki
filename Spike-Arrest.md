@@ -2,8 +2,6 @@
 
 A Spike Arrest policy protects against traffic spikes. It throttles the number of requests processed by an API proxy and sent to a backend, protecting against performance lags and downtime.
 
->Note: This doc topic is a work in progress. You can read more about the Volos.js spike arrest module, which provides this feature, [here](https://github.com/apigee-127/volos/tree/master/spikearrest/common). 
-
 This topic explains how to add a spike arrest policy to an Apigee-127 API. 
 
 * [Before you begin](#before)
@@ -12,6 +10,7 @@ This topic explains how to add a spike arrest policy to an Apigee-127 API.
 * [Spike arrest options](#options)
 * [How it works](#howitworks)
 * [Using a helper function for customized spike arrests](#spikearrest-helper)
+* [Related information](#related)
 
 ## <a name='before'></a>Before you begin
 
@@ -102,3 +101,7 @@ For example, 10 per second with a buffer of 10 means requests caught in the queu
 ## <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
 
 Coming soon.
+
+## <a name='related'></a>Related information
+
+See the [volos-spikearrest-common](https://github.com/apigee-127/volos/tree/master/spikearrest/common) description on GitHub for details on the underlying Volos.js module. 
