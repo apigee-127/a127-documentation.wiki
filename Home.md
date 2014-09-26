@@ -18,8 +18,8 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
-    * [Operate in Mock Mode] [quickstart-mock-mode]
     * [Add a Quota] [quickstart-add-qouta]
+    * [Add Spike Arrest][quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
