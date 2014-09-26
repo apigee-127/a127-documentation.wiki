@@ -13,7 +13,7 @@
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Add a Quota] [quickstart-add-qouta]
-    * [Add Spike Arrest](quickstart-add-spike-arrest]
+    * [Add Spike Arrest][quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
