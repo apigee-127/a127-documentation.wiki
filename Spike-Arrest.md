@@ -9,6 +9,7 @@ This topic explains how to add a spike arrest policy to an Apigee-127 API.
 * [Before you begin](#before)
 * [Configuring spike arrest in the Swagger editor](#configure)
 * [Testing the spike arrest configuration](#test)
+* [Spike arrest options](#options)
 * [How it works](#howitworks)
 * [Using a helper function for customized spike arrests](#spikearrest-helper)
 
@@ -62,11 +63,24 @@ You set up your spike arrest to allow 10 API calls per minute. When this limit i
 
 The spike arrest policy is enforced if the number of calls violates the specified rule. The next section explains in more detail how the spike arrest policy works. 
 
+## <a name='options'></a>Spike arrest options
+
+```yaml
+    options:
+      timeUnit: "minute"
+      bufferSize: 10
+      allow: 10
+```
+
+* **timeUnit:** How often the SpikeArrest resets - may be in seconds or minutes.
+
+* **allow:** The maximum number of requests to allow during the timeUnit.
+
+* **bufferSize:** (optional, default = 0) if bufferSize > 0, SpikeArrest will attempt to smooth requests by returning only when the next appropriate execution window is available. bufferSize is how many requests to "queue" before returning (immediately) with a isAllowed = false.
+
 ## <a name='howitworks'></a>How it works
 
 Think of Spike Arrest as a way to generally protect against traffic spikes rather than as a way to limit traffic to a specific number of requests. Your APIs and backend can handle a certain amount of traffic, and the Spike Arrest policy helps you smooth traffic to the general amounts you want.
-
-The runtime Spike Arrest behavior differs from what you might expect to see from the literal per-minute or per-second values you enter.
 
 To prevent spike-like behavior, Spike Arrest calculates the allowed traffic into windows by dividing your settings into appropriate intervals:
 
@@ -82,7 +96,9 @@ If the Spike Arrest is set up with a buffer (bufferSize > 0), however, it will n
 
 Using a buffer can be a great way to continue to fulfill requests during an quick, odd spike. However, be aware that when requests exceed the SpikeArrest window, this will delay responses up to: bufferSize * (timeUnit / allow).
 
+For example, 10 per second with a buffer of 10 means requests caught in the queue could be delayed up to 1 second!     
+
+
 ## <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
 
 Coming soon.
-
