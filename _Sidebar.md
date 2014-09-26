@@ -13,6 +13,7 @@
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Add a Quota] [quickstart-add-qouta]
+    * [Add Spike Arrest](quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
@@ -37,6 +38,7 @@
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
+[quickstart-add-spike-arrest]: https://github.com/apigee-127/a127-documentation/wiki/Spike-Arrest
 [quickstart-add-path]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path
 [quickstart-implement-controller]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Implement-a-Controller
 [quickstart-mock-mode]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Operating-in-Mock-Mode
