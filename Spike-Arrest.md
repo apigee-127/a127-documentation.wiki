@@ -72,7 +72,7 @@ For example, say you enter a rate of 30pm (30 requests per minute). In testing, 
 
 What actually happens, then? To prevent spike-like behavior, Spike Arrest smooths the allowed traffic by dividing your settings into smaller intervals:
 
-Per-minute rates get smoothed into requests allowed intervals of seconds.
+Per-minute rates get smoothed into requests allowed in intervals of seconds.
 For example, 30pm gets smoothed like this:
 60 seconds (1 minute) / 30pm = 2-second intervals, or about 1 request allowed every 2 seconds. A second request inside of 2 seconds will fail. Also, a 31st request within a minute will fail.
 Per-second rates get smoothed into requests allowed in intervals of milliseconds.
