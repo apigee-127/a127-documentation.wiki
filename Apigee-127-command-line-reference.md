@@ -45,10 +45,10 @@ To print a list of valid options for a command:
         -n, --name [name]        override deployment name
         -m, --main [main]        override deployment main file
         -b, --base [path]        override deployment base path (default is /projectName)
-        -r, --resolve-modules    resolve node modules on server instead of uploading (Apigee only, beta) ** See the Tip below **
+        -d, --docs [path]        override the default path for docs (default is /docs). 
 ```
 
->Tip: If you receive an error that says node_modules is too large to deploy to Apigee Edge, use the `-r` option with `a127 project deploy` command. When this flag is set, the deployment tool ([apigeetool](https://www.npmjs.org/package/apigeetool)) does not ZIP and upload the contents of node_modules; rather, it runs `npm` on Apigee Edge.
+>Note: When you deploy your project to Apigee Edge, Node.js modules are installed or updated automatically for you on Edge. The command does not upload any files from your local `node_modules` directory. 
 
 
 * **undeploy** - Undeploys the project from the currently configured cloud platform account.
@@ -87,7 +87,7 @@ To print a list of valid options for a command:
     -u, --username [username]          username
     -w, --password [password]          password
     -e, --environment [environment]    environment
-    -v, --virtualhosts [virtualhosts]  virtual hosts
+    -v, --virtualhosts [virtualhosts]  virtual hosts -- by default "default,secure" is set, giving both http and https support. For http only, set this to default. For https only, set to https. 
 ```
 Example:
 
