@@ -15,6 +15,11 @@ The `apigee-127` module and its dependencies are designed for Node.js and is ava
 $ sudo npm install -g apigee-127
 ```
 
+> NOTE: The npm installation requires permission to create a folder in the ~/.a127 directory. When installing apigee-127 you may need to add the flag --unsafe-perm to the install command. For example:
+    ```bash
+        $sudo npm install -g apigee-127 --unsafe-perm
+    ```
+
 > NOTE: `sudo` may be required with the `-g` option which places the `a127` command-line commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. 
 > 
 > Typically, the `-g` option places modules in: `/usr/local/lib/node_modules/apigee-127` on *nix-based machines.

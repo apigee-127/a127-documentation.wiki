@@ -45,7 +45,6 @@ To print a list of valid options for a command:
         -n, --name [name]        override deployment name
         -m, --main [main]        override deployment main file
         -b, --base [path]        override deployment base path (default is /projectName)
-        -d, --docs [path]        override the default path for docs (default is /docs). 
 ```
 
 >Note: When you deploy your project to Apigee Edge, Node.js modules are installed or updated automatically for you on Edge. The command does not upload any files from your local `node_modules` directory. 
