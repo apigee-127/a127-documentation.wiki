@@ -12,19 +12,15 @@ The `apigee-127` module and its dependencies are designed for Node.js and is ava
 
 ### Linux / Mac from a Terminal Window:
 
-> NOTE: The npm installation requires permission to create a folder in the ~/.a127 directory. When installing apigee-127 you may need to add the flag --unsafe-perm to the install command. For example:
     ```bash
         $sudo npm install -g apigee-127 --unsafe-perm
     ```
 
-> NOTE: `sudo` may be required with the `-g` option which places the `a127` command-line commands in you PATH. If you do not use `-g`, then you need to add the `apigee-127/bin `directory to your PATH manually. 
-> 
-> Typically, the `-g` option places modules in: `/usr/local/lib/node_modules/apigee-127` on *nix-based machines.
+> NOTE: The --unsafe-perm option gives npm permission to create a folder in the `~/.a127` directory. Installing with `sudo` places the `a127` command-line tool in your PATH. 
 
+> NOTE: Using `sudo` with the `-g` option places the `a127` command-line tool in your PATH (in `/usr/local/bin` by default). Also, `-g` typically places modules in: : `/usr/local/lib/node_modules/apigee-127` on *nix-based machines.
 
-```bash
-$ sudo npm install -g apigee-127
-```
+> NOTE: Advanced npm users may choose to change the default npm `prefix` setting to point to a directory that doesn't require `sudo` to write to. The default `prefix` setting is `/usr/local`. For example: `npm set prefix /Users/myhome/.npm`. For details, refer to the npm documentation. 
 
 
 ### Windows, from a Command Prompt
