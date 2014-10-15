@@ -12,9 +12,7 @@ The `apigee-127` module and its dependencies are designed for Node.js and is ava
 
 ### Linux / Mac from a Terminal Window:
 
-    ```bash
-        $sudo npm install -g apigee-127 --unsafe-perm
-    ```
+    $sudo npm install -g apigee-127 --unsafe-perm
 
 > NOTE: The --unsafe-perm option gives npm permission to create a folder in the `~/.a127` directory. Installing with `sudo` places the `a127` command-line tool in your PATH. 
 
@@ -25,9 +23,7 @@ The `apigee-127` module and its dependencies are designed for Node.js and is ava
 
 ### Windows, from a Command Prompt
 
-```
-npm install -g apigee-127
-```
+    npm install -g apigee-127
 
 ## Location of files
 
