@@ -6,7 +6,9 @@ In this topic, we'll introduce the parts of Apigee-127 and discuss it's unique m
 
 * [Quick overview](#overview)
 * [The Model-first Apigee 127 programming approach](#programming_model)
-* [Get started](#getstarted)
+* [Learn from working code samples](#samplescode)
+* [Watch Apigee-127 videos](#videos)
+* [Get help](#gethelp)
 
 ## <a name="overview"></a>Quick overview of Apigee 127
 
@@ -126,11 +128,29 @@ x-volos-resources:
 
 ** However, to take advantage of the full suite of Apigee's value-added services the API should be deployed there. 
 
-# <a name="getstarted"></a>Ready to get started?
 
-* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
-* [Quick start deep-dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
-* [Twitter search example with Apigee 127](https://github.com/apigee-127/a127-documentation/wiki/Example-Project)
+## <a name="samplescode"></a>Learn from working code samples
+
+* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) -- Read or work through a basic end-to-end "hello world" example. Build up the basic project by adding caching, analytics, OAuth 2.0 security, and quota enforcement to the API. 
+
+* [Twitter search example with Apigee-127](https://github.com/apigee-127/example-project/blob/master/README.md) -- Learn from a working reference implementation: an Apigee-127 API that calls the Twitter Search service on the back-end. 
+
+* [Sample applications](https://github.com/apigee-127/a127-samples) -- Learn from working samples including basic and advanced weather APIs built with Apigee-127.
+
+## <a name="videos"></a>Watch Apigee-127 videos
+
+* [Introduction to Apigee-127](http://www.youtube.com/watch?v=JD4YFacOF8o) -- A short video overview of Apigee-127. 
+
+* [Hands-on Apigee-127 demo](https://www.youtube.com/watch?v=So91lkdzDyU) -- See how easy it is to create, edit, run, and deploy a new Apigee-127 project.
+* [Building a basic weather API](http://pdl.vimeocdn.com/62744/691/285569531.mp4?token2=1411579515_7932888953fc49ef7125fdcef967b80b&amp;aksessionid=f20e8f196622695a) -- This sample implements a basic weather API in Apigee-127. 
+
+* [Building an advanced weather API](http://pdl.vimeocdn.com/68903/630/285597934.mp4?token2=1411580029_3c000d7b80b0abc4255d8b5e68aacd80&amp;aksessionid=5ce6aad8a4d172a2) -- This sample uses custom Apigee-127 Swagger extensions to provide quotas, OAuth 2.0, caching, and analytics.
+
+* [Integrating the Apigee Analytics Service with Apigee-127](http://pdl.vimeocdn.com/51764/625/285573141.mp4?token2=1411580343_80818b2645fb16c3dbcc5376b12877be&amp;aksessionid=df1515a31e72b2f3) -- This sample demonstrates how to leverage Apigee Analytics with your Apigee-127 API. 
+
+## <a name="gethelp"></a>Get help
+
+Need help using Apigee-127? Have an issue to report? See the [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues).
 
 [aws-eb]: http://aws.amazon.com/elasticbeanstalk/
 [heroku]: https://www.heroku.com/
