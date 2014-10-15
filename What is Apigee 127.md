@@ -142,11 +142,6 @@ x-volos-resources:
 * [Introduction to Apigee-127](http://www.youtube.com/watch?v=JD4YFacOF8o) -- A short video overview of Apigee-127. 
 
 * [Hands-on Apigee-127 demo](https://www.youtube.com/watch?v=So91lkdzDyU) -- See how easy it is to create, edit, run, and deploy a new Apigee-127 project.
-* [Building a basic weather API](http://pdl.vimeocdn.com/62744/691/285569531.mp4?token2=1411579515_7932888953fc49ef7125fdcef967b80b&amp;aksessionid=f20e8f196622695a) -- This sample implements a basic weather API in Apigee-127. 
-
-* [Building an advanced weather API](http://pdl.vimeocdn.com/68903/630/285597934.mp4?token2=1411580029_3c000d7b80b0abc4255d8b5e68aacd80&amp;aksessionid=5ce6aad8a4d172a2) -- This sample uses custom Apigee-127 Swagger extensions to provide quotas, OAuth 2.0, caching, and analytics.
-
-* [Integrating the Apigee Analytics Service with Apigee-127](http://pdl.vimeocdn.com/51764/625/285573141.mp4?token2=1411580343_80818b2645fb16c3dbcc5376b12877be&amp;aksessionid=df1515a31e72b2f3) -- This sample demonstrates how to leverage Apigee Analytics with your Apigee-127 API. 
 
 ## <a name="gethelp"></a>Get help
 
