@@ -26,6 +26,8 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 
 	This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
+>Note: If you have a problem, see the [Troubleshooting](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems) page. 
+
 	
 ### Windows, from a Command Prompt
 
