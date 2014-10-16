@@ -9,25 +9,28 @@ You can install `apigee-127` either through npm or by cloning and linking the co
 
 Apigee-127 includes a command-line interface that is most easily used when it is on the PATH of your environment.  npm allows you to install a module globally using the `-g` option.  Using this option with a default configuration will attempt to put the `a127` executable in a directory that needs root permissions such as `/usr/local/bin`.  You have two options:
 
-1. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm option` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
 
-```bash
-    $ sudo npm install -g apigee-127 --unsafe-perm
-```
+1. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
-2. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
+	Once you have configured npm in this manner, open a Terminal window and type the following command:
 
-Once you have configured npm in this manner, open a Terminal window and type the following command:
+	```bash
+    	$ npm install -g apigee-127
+	```
 
-```bash
-    $ npm install -g apigee-127
-```
+	This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
-This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
+2. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm option` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
+
+	```bash
+    	$ sudo npm install -g apigee-127 --unsafe-perm
+	```
+	
 ### Windows, from a Command Prompt
 
-    npm install -g apigee-127
+    	npm install -g apigee-127
+    
 
 ## Location of files
 
