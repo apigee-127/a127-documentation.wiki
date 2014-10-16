@@ -7,6 +7,7 @@ This topic lists common problems that you may encounter when using Apigee-127 an
 * Error stating that node_modules is too big when you deploy to Apigee Edge
 * Problem running npm on Windows
 * How to verify that Usergrid is running
+* Installation errors
 
 ###Incorrect or expired keys
 
