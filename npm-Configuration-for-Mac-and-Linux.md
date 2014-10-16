@@ -5,7 +5,7 @@ Many Node.js developers choose to use a different prefix such that they do not n
 
 ### Here are the steps:
 
-1. Set the 'prefix' for npm by using the following command.  This will create a file `~/.npmrc` that contains configuration information for npm.
+1. Set the 'prefix' for npm by using the following command (documented here: [npm-config](https://www.npmjs.org/doc/misc/npm-config.html).  This will create a file `~/.npmrc` that contains configuration information for npm.
 
 	```bash
 	$ npm set prefix ~/npm
