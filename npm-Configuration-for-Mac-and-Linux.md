@@ -18,3 +18,5 @@ Many Node.js developers choose to use a different prefix such that they do not n
 	```
 
 	This will enable you to easily use executable scripts installed using `-g` through npm - both for Apigee-127 and for other tools as well!
+
+>Note: If you have a problem, see the [Troubleshooting](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems) page. 
