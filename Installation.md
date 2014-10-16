@@ -15,13 +15,15 @@ Apigee-127 includes a command-line interface that is most easily used when it is
     $ npm install -g apigee-127 --unsafe-perm
 ```
 
-2. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: X
+2. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
 Once you have configured npm in this manner, open a Terminal window and type the following command:
 
 ```bash
     $ npm install -g apigee-127
 ```
+
+This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
 ### Windows, from a Command Prompt
 
