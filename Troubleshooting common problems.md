@@ -45,17 +45,17 @@ Now, when you run `a127 project start` your project should start successfully.
 
 If you try to start Usergrid with `a127 usergrid start`, and Usergrid is already running, you'll see the message "Usergrid is running." In some cases, you may see this message when Usergrid is not running. To verify that Usergrid is running, hit localhost:8080. If you get a "Page Not Found" error, then Usergrid is not actually running. If this happens, try stopping and starting Usergrid like this:
 
-`a127 usergrid stop`
-`a127 usergrid start`
+    $ a127 usergrid stop
+    $ a127 usergrid start
 
 ### Installation errors
 
-If you install Apigee-127 using `sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/Installation)) and LATER decide to SWITCH to using the non-`sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux)), you may receive errors. The cause may be the permission settings on the `~/.a127` directory. 
+If you install Apigee-127 using the `sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/Installation)) and LATER decide to SWITCH to using the non-`sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux)), you may receive errors. This may be caused by the permission settings on the `~/.a127` directory. 
 
 In this case, we recommend that you either remove or rename this directory, or change ownership on it and try installing again. 
 
 You can also try clearing the npm cache:
     
-    # rm -rf ~/.npm
-    # npm cache clear
+    $ rm -rf ~/.npm
+    $ npm cache clear
 
