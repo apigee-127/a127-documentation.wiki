@@ -12,7 +12,7 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 1. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm option` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
 
 ```bash
-    $ npm install -g apigee-127 --unsafe-perm
+    $ sudo npm install -g apigee-127 --unsafe-perm
 ```
 
 2. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
