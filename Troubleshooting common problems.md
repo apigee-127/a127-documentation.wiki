@@ -49,7 +49,7 @@ If you try to start Usergrid with `a127 usergrid start`, and Usergrid is already
 
 ### Installation errors
 
-If you install Apigee-127 using `sudo` option (described here) and LATER decide to SWITCH to using the non-`sudo` option (described here), you may receive errors. The cause may be the permission settings on the `~/.a127` directory. 
+If you install Apigee-127 using `sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/Installation)) and LATER decide to SWITCH to using the non-`sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux)), you may receive errors. The cause may be the permission settings on the `~/.a127` directory. 
 
 In this case, we recommend that you either remove or rename this directory, or change ownership on it and try installing again. 
 
