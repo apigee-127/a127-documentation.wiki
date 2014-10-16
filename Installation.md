@@ -21,7 +21,7 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 	This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
 
-2. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm option` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
+2. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
 
 	```bash
     	$ sudo npm install -g apigee-127 --unsafe-perm
@@ -29,7 +29,10 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 	
 ### Windows, from a Command Prompt
 
+
+	```
     	npm install -g apigee-127
+    ```
     
 
 ## Location of files
