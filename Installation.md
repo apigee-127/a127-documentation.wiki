@@ -1,24 +1,27 @@
 # Prerequisites
-
-If you choose to install Apigee-127 using npm you will need npm version 1.3 or higher.  You will also need [Node.js](http://nodejs.org/download/) version 0.10.24 or higher.
+* [Node.js](http://nodejs.org/download/) version 0.10.24 or higher installed on the machine where you want to run Apigee-127
+* npm version 1.3 or higher
 
 # Installation
-
 You can install `apigee-127` either through npm or by cloning and linking the code from GitHub.  This document covers the installation details for installing from npm.
 
-## Installation from npm
+### Linux / Mac OS X, in a Terminal Window:
 
-The `apigee-127` module and its dependencies are designed for Node.js and is available through npm using the following command:
+Apigee-127 includes a command-line interface that is most easily used when it is on the PATH of your environment.  npm allows you to install a module globally using the `-g` option.  Using this option with a default configuration will attempt to put the `a127` executable in a directory that needs root permissions such as `/usr/local/bin`.  You have two options:
 
-### Linux / Mac from a Terminal Window:
+1. Use `sudo` to execute the command, in which case you will need to add the `--unsafe-perm option` option.   The `--unsafe-perm` option gives npm permission to create a folder in the `~/.a127` directory to store things like the skeleton files for a starter project.  This command would be:
 
-    $sudo npm install -g apigee-127 --unsafe-perm
+```bash
+    $ npm install -g apigee-127 --unsafe-perm
+```
 
-> NOTE: The --unsafe-perm option gives npm permission to create a folder in the `~/.a127` directory. Installing with `sudo` places the `a127` command-line tool in your PATH (in `/usr/local/bin` by default). Also, `-g` typically places modules in:  `/usr/local/lib/node_modules/apigee-127` on *nix-based machines.
+2. Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: X
 
+Once you have configured npm in this manner, open a Terminal window and type the following command:
 
-> NOTE: Advanced npm users may choose to change the default npm `prefix` setting to point to a directory that doesn't require `sudo` to write to. The default `prefix` setting is `/usr/local`. For example: `npm set prefix /Users/myhome/.npm`. For details, refer to the npm documentation. 
-
+```bash
+    $ npm install -g apigee-127
+```
 
 ### Windows, from a Command Prompt
 
