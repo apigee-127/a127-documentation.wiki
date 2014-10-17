@@ -68,9 +68,7 @@ The key/value pairs are read by Apigee-127 and used to replace anchors in the Sw
 
 ### <a name="secrets"></a>Apigee-127 account
 
-You can add key/value pairs to an Apigee-127 account with the `a127 account setValue key value` command (see [Setting config values in your account](#settingvalues) for details). When you start or deploy a project, the values configured for the currently active account are loaded. 
-
-Apigee-127 replaces corresponding anchors in the Swagger file with these values when the Swagger file is loaded. For example, if this key/value appears in your account:
+You can add key/value pairs to an Apigee-127 account with the `a127 account setValue key value` command (see [Setting config values in your account](#settingvalues) for details). When you start or deploy a project, the values configured for the currently active account are processed replaced in corresponding anchors in the Swagger file. For example, if this key/value appears in your account:
 
     foo:bar
 
