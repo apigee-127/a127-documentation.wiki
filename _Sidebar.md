@@ -10,6 +10,8 @@
 
 * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
 
+* [Configuring Apigee-127 projects](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
+
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
 
     * [Add a Quota] [quickstart-add-qouta]
