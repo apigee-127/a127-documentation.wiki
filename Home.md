@@ -16,6 +16,8 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
 
+* [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config.md)
+
 * [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
