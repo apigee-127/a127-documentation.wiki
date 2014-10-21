@@ -1,6 +1,6 @@
 # Using Apigee-127 with on-premise Apigee accounts
 
-If you are using an on-premise installation of Apigee Edge, you need to configure your Apigee-127 account to point to the base URI for your on-premise Apigee Edge installation. 
+If you are using an on-premise installation of Apigee Edge, you need to configure your Apigee-127 account to point to the base URI for your on-premise Apigee Edge installation. You can then deploy APIs created with Apigee-127 to your on-prem installation.
 
 Simply specify the base URI when you create an Apigee-127 account using the `a127 account create` command. For example:
 
