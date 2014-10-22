@@ -42,3 +42,21 @@ Apigee-127 places most of its files that it depends on at a global level in `~/.
 ## Dependencies
 
 For a list of dependencies and Node.js modules that are relevant to an Apigee-127 project, see [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+
+## Handling SHASUM check errors
+
+If you see an error like this when you try to install Apigee-127:
+
+	````
+	46 error Error: shasum check failed for /tmp/npm-9458-zywjMau6/registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
+	46 error Expected: 2c3bd0b773d5889886d561ec84ff97b23f2a1b2b
+	46 error Actual:   7e5e107ea02823774272641a2b50ee70e17eccf3
+	46 error From:     https://registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
+	46 error     at /usr/lib/node_modules/npm/node_modules/sha/index.js:38:8
+	46 error     at ReadStream.<anonymous> (/usr/lib/node_modules/npm/node_modules/sha/index.js:85:7)
+	46 error     at ReadStream.emit (events.js:117:20)
+	46 error     at _stream_readable.js:943:16
+	46 error     at process._tickCallback (node.js:419:13)
+	````
+
+You may be able to resolve it by executing `sudo npm cache clear`. Then, try re-installing. 
