@@ -143,6 +143,8 @@ x-volos-resources:
 
 * [Hands-on Apigee-127 demo](https://www.youtube.com/watch?v=So91lkdzDyU) -- See how easy it is to create, edit, run, and deploy a new Apigee-127 project.
 
+* [Basic weather API demo](http://vimeo.com/105493716)
+
 ## <a name="gethelp"></a>Get help
 
 Need help using Apigee-127? Have an issue to report? See the [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues).
