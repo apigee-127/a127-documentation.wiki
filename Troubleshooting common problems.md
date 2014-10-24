@@ -8,6 +8,7 @@ This topic lists common problems that you may encounter when using Apigee-127 an
 * Problem running npm on Windows
 * How to verify that Usergrid is running
 * Installation errors
+* Changing the Usergrid Cassandra port
 
 ###Incorrect or expired keys
 
@@ -58,4 +59,8 @@ You can also try clearing the npm cache:
     
     $ rm -rf ~/.npm
     $ npm cache clear
+
+### Changing the Usergrid Cassandra port
+
+If necessary, you can change the default Cassandra port for Usergrid. The default is 7000. To change it, edit the file: ~/.a127/usergrid/tmp/cassandra.yaml
 
