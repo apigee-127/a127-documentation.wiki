@@ -131,6 +131,8 @@ Manage an [Apache Usergrid](http://usergrid.incubator.apache.org/) service on yo
 
 `$ a127 usergrid [options]  [command]`
 
+Note: You can change the default Cassandra port for Usergrid. The default is 7000. To change it, edit the file: `~/.a127/usergrid/tmp/cassandra.yaml`
+
 Examples:
 
 `$ a127 usergrid start`
