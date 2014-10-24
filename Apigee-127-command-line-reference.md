@@ -62,7 +62,7 @@ To print a list of valid options for a command:
 
 Create and manage deployment provider accounts. Deployment providers are cloud-based platforms where you can deploy your Apigee 127 project. 
 
-**Note:** Currently, the only option is deploying to Apigee Edge. Other providers will be added in the future. 
+>**Note:** Currently, the only option is deploying to Apigee Edge. Other providers will be added in the future. 
 
 `$ a127 account [-options]  [command]  {account_name}`
 
@@ -88,7 +88,7 @@ To print a list of valid options for a command:
     -e, --environment [environment]    environment
     -v, --virtualhosts [virtualhosts]  virtual hosts -- by default "default,secure" is set, giving both http and https support. For http only, set this to default. For https only, set to https. 
 ```
-Example:
+**Example:**
 
 ```bash
         $ a127 account create myaccount
@@ -131,7 +131,7 @@ Manage an [Apache Usergrid](http://usergrid.incubator.apache.org/) service on yo
 
 `$ a127 usergrid [options]  [command]`
 
-Note: You can change the default Cassandra port for Usergrid. The default is 7000. To change it, edit the file: `~/.a127/usergrid/tmp/cassandra.yaml`
+>Note: You can change the default Cassandra port for Usergrid. The default is 7000. To change it, edit the file: `~/.a127/usergrid/tmp/cassandra.yaml`
 
 Examples:
 
