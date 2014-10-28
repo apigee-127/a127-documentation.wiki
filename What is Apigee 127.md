@@ -139,6 +139,8 @@ x-volos-resources:
 
 ## <a name="videos"></a>Watch Apigee-127 videos
 
+* NEW WEBCAST! [Build APIs in Node.js & Swagger 2.0 with Apigee-127](http://youtu.be/Fw43z14Y1Xw)
+
 * [Introduction to Apigee-127](http://www.youtube.com/watch?v=JD4YFacOF8o) -- A short video overview of Apigee-127. 
 
 * [Hands-on Apigee-127 demo](https://www.youtube.com/watch?v=So91lkdzDyU) -- See how easy it is to create, edit, run, and deploy a new Apigee-127 project.
