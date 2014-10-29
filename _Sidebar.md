@@ -24,6 +24,7 @@
     * [Anatomy of a Path] [quickstart-add-path]
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
+    * [Leverage Usergrid BaaS] [quickstart-usergrid-baas]
 
 * [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
 
@@ -52,3 +53,4 @@
 [quickstart-deploy-beanstalk]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-EB
 [quickstart-add-oauth-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth
 [quickstart-add-analytics-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics
+[quickstart-usergrid-baas]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Download-and-Start-Usergrid
