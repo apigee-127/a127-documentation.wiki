@@ -1,6 +1,6 @@
 # Quick start: Download and Start Usergrid
 
-Usergrid is an Open Source project which is a Backend as a Service or (http://en.wikipedia.org/wiki/Mobile_Backend_as_a_service)[BaaS].  Usergrid is well suited to serve the needs of Mobile applications.  For more information about Usergrid please refer here: (http://usergrid.incubator.apache.org/)
+Usergrid is an Open Source project which is a Backend as a Service [(BaaS)](http://en.wikipedia.org/wiki/Mobile_Backend_as_a_service).  Usergrid is well suited to serve the needs of Mobile applications.  For more information about Usergrid please refer here: (http://usergrid.incubator.apache.org/)
 
 This topic explains how to get started using Usergrid through a127.  With three short commands you can be up and running with Usergrid in your local environment:
 
