@@ -66,8 +66,10 @@ Opening browser to: /Users/ApigeeCorporation/.a127/usergrid/usergrid-portal-2.0.
 ```
 
 This will open your default browser and you should see a page like this:
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/usergrid_portal_login.png)
+
 
 You should be able to log in with test/test or superuser/superuse, after which you will see a page like this:
-
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/usergrid_portal.png)
 
 > Note: This requires the 'default' browser on your machine to be set.  This is typically done on Mac and Windows platforms for you.  If, however you are using Ubuntu then you will need to set your default browser manually.
