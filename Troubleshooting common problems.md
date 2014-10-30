@@ -68,6 +68,6 @@ If necessary, you can change the default Cassandra port for Usergrid. The defaul
 
 If you see this error when you install Apigee-127 on Linux or Mac OS X based systems, you may need to use the --unsafe-perm option with npm. For details, see the [Installation instruction page](https://github.com/apigee-127/a127-documentation/wiki/Installation). 
 
-    ````Tell the author that this fails on your system:
+    Tell the author that this fails on your system:
     npm ERR!     node lib/commands/project/download_skeleton.js
-    ````
+     
