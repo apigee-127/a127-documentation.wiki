@@ -29,7 +29,7 @@ Adding a spike arrest policy using Volos.js is as simple as adding a few lines o
 
   ```yaml
     x-volos-resources:
-      spikeArrest:
+      spikearrest:
         provider: "volos-spikearrest-memory"
         options:
           timeUnit: "minute"
