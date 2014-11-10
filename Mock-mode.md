@@ -28,7 +28,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
 
 
 ```yaml 
-        swagger: 2.0
+        swagger: '2.0'
         info:
           version: "0.0.1"
           title: Mock mode test
