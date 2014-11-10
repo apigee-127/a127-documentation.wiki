@@ -26,7 +26,10 @@
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Leverage Usergrid BaaS] [quickstart-usergrid-baas]
 
-* [Quick start deep dive](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+* Deep dives
+
+    * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+    * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
 * [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
 
