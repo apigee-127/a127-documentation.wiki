@@ -1,6 +1,7 @@
 * [How does spike arrest work?](#howdoes)
 * [What's the difference between spike arrest and quota](#difference)
 * [Advanced configuration](#advanced)
+* [Using a helper function for customized spike arrests](#spikearrest-helper)
 
 ## <a name="howdoes"></a>How does spike arrest work?
 
@@ -124,3 +125,7 @@ paths:
 * **key** - (optional, default = '_default') Identifies the spike arrest "bucket". This is a string that may be set to any value. Each key locates a single bucket, which maintains separate execution windows from other buckets.
 
 * **weight** - (optional, default = 1) Specifies the weighting defined for each message. Message weight is used to modify the impact of a single request on the calculation of the spike arrest limit. For example, if the Spike Arrest Rate is 10 calls per minute, and a path or operation with weight 2 is called, then only 5 messages per minute are permitted from that path or operation. In some advanced cases, API providers may want to assign different weights to different API calls.
+
+## <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
+
+Coming soon.
