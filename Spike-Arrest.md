@@ -56,11 +56,9 @@ You set up your spike arrest to allow 10 API calls per minute. When this limit i
 2. Call the API several times in quick succession:
   ```bash
           $ curl http://localhost:10010/hello\?name\=Me 
-           ... 
-            Error: Error: SpikeArrest engaged<br> &nbsp; &nbsp;at...
   ```
 
-The spike arrest policy is enforced if the number of calls violates the specified rule. 
+The spike arrest policy is enforced if the number of calls violates the specified rule. In that case, the API returns a 503 error with the message `Error: Spike arrest engaged`.
 
 ## <a name='options'></a>Spike arrest options
 
@@ -71,7 +69,7 @@ The spike arrest policy is enforced if the number of calls violates the specifie
       allow: 10
 ```
 
-* **timeUnit:** How often the SpikeArrest resets - may be in seconds or minutes.
+* **timeUnit:** How often the spike arrest execution window resets - may be in seconds or minutes.
 
 * **allow:** The maximum number of requests to allow during the timeUnit.
 
