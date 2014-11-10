@@ -79,7 +79,7 @@ The spike arrest policy is enforced if the number of calls violates the specifie
 
 ## <a name='deepdive'></a>Deep dive
 
-For a more detailed description of spike arrest, including advanced configuration options, see "[Spike arrest deep dive]"(https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive).
+For a more detailed description of spike arrest, including advanced configuration options, see [Spike arrest deep dive](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive).
 
 ## <a name='codesample'></a>Code sample
 
