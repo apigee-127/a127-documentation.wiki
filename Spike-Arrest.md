@@ -83,10 +83,6 @@ For a more detailed description of spike arrest, including advanced configuratio
 
 For a working spike arrest example, see [Apigee-127 samples](https://github.com/apigee-127/a127-samples) on GitHub. 
 
-## <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
-
-Coming soon.
-
 ## <a name='related'></a>Related information
 
 See the [volos-spikearrest-common](https://github.com/apigee-127/volos/tree/master/spikearrest/common) description on GitHub for details on the underlying Volos.js module. 
