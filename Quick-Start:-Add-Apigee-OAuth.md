@@ -1,19 +1,32 @@
 # Quick Start: Add Apigee OAuth 2.0 to the API
 
-This topic explains how to add OAuth 2.0 support to the "quick start" example API. In this example, we'll configure the API to use the Apigee Edge OAuth 2.0 token manager to obtain access tokens. 
+This topic shows you how to add basic OAuth 2.0 security to the "quick start" example API. 
 
->Note: For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
 
+* [What you need to know about this example](#whatyouneed)
 * [Before you begin](#beforeyoubegin)
 * [Configuring OAuth 2.0 for your project](#configuring)
 * [Verifying the configuration](#verifyconfig)
-* [Obtaining an access token](obtainaccesstoken)
-* [Calling the secure API](callapi)
-* [Summary](summary)
+* [Obtaining an access token](#obtainaccesstoken)
+* [Calling the secure API](#callapi)
+* [Summary](#summary)
+* [Related topics](#related)
+
+## <a name="whatyouneed"></a>What you need to know about this example
+
+There are really three parts to this example: 
+
+* The first is adding OAuth 2.0 security to an API. You do this by configuing custom resources in the Swagger file. 
+
+* The second part is calling an OAuth endpoint to retrieve an access token. In this example, the endpoint is deployed on Apigee Edge. However, you could also use a local Redis implementation. 
+
+* The third is using the access token to call the secure API. 
+
+In this scenario, Apigee Edge is the authorization server (as defined in the [IETF OAuth 2.0 Authorization Framework](https://tools.ietf.org/html/draft-ietf-oauth-v2-31) spec.) This means that Apigee-127 will call endpoints on Apigee Edge to obtain access tokens, authorization tokens, and refresh tokens. 
 
 ## <a name="beforeyoubegin"></a>Before you begin
 
-To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-127 account with your Apigee account information. If you already created an Apigee-127 account, you can skip these steps. To verify that you have an active account, execute `a127 account list`. 
+To use Apigee Edge as the OAuth 2.0 authorization server, you need to create an Apigee-127 account with your Apigee account information. If you already created an Apigee-127 account, you can skip these steps. To verify that you have an active account, execute `a127 account list`. 
 
 1. Execute `a127 account create <account-name>`.
 2. Follow the prompts to create an Apigee-127 account using Apigee as the account provider. 
@@ -33,7 +46,7 @@ To use Apigee Edge as the OAuth 2.0 token manager, you need to create an Apigee-
 
 For more details on account creation, see the [Apigee-127 Command-Line Reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
 
-## <a name="configuring"></a>Configuring OAuth 2.0 for your project
+## <a name="configuring"></a>Adding OAuth 2.0 security to the API
 
 Now, let's add OAuth security to the API. Most of the configuration work is done right in the Swagger editor with [Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js) extensions. 
 
@@ -53,29 +66,30 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
 5. Replace those lines with the following stanzas. 
 
-    **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be intented all the way to the left.
+    **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be indented all the way to the left.
 
-  ```yaml
-  x-a127-config:
-    apigeeProxyKey: &apigeeProxyKey CONFIGURED
-    apigeeProxyUri: &apigeeProxyUri CONFIGURED
-  x-volos-resources:
-    oauth2:
-      provider: volos-oauth-apigee
-      options:
-        key: *apigeeProxyKey
-        uri: *apigeeProxyUri
-        validGrantTypes:
-          - client_credentials
-          - authorization_code
-          - implicit_grant
-          - password
-        tokenPaths:
-          authorize: /authorize
-          token: /accessToken
-          invalidate: /invalidate
-          refresh: /refresh
-  ```
+```yaml
+x-a127-config:
+  apigeeProxyKey: &apigeeProxyKey CONFIGURED
+  apigeeProxyUri: &apigeeProxyUri CONFIGURED
+x-volos-resources:
+  oauth2:
+    provider: volos-oauth-apigee
+    options:
+      tokenLifetime: 300000
+      key: *apigeeProxyKey
+      uri: *apigeeProxyUri
+      validGrantTypes:
+        - client_credentials
+        - authorization_code
+        - implicit_grant
+        - password
+      tokenPaths:  # These will be added to your paths section for you
+        authorize: /authorize
+        token: /accesstoken
+        invalidate: /invalidate
+        refresh: /refresh
+```
 6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
 
   ```yaml
@@ -94,11 +108,11 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
   ```
 
 
-That's it! You've added OAuth 2.0 security to the API. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through these steps next. 
+That's it! You've secured your API. Without a valid access token, any request to the API will fail. Now, you need to go through a few steps to obtain an access token and test your API. We'll walk through these steps next. 
 
 ## <a name="verifyconfig"></a>Verifying the configuration
 
-To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager.
+To test the OAuth configuration, you need to obtain an access token (also called a bearer token) from the Apigee Edge OAuth manager. We'll walk through the steps.
 
 First, verify that the security mechanism is working. Start up the app and try calling it. For example,
 
@@ -110,31 +124,20 @@ First, verify that the security mechanism is working. Start up the app and try c
         {"error_description":"Missing Authorization header","error":"missing_authorization"}
     ```
 
-If you added OAuth correctly, the request is rejected because you need to obtain and present an access token. 
+If you added OAuth correctly, the request is rejected because you need to obtain and present an access token in the request header. 
 
 >Tip: If you get a message like Cannot POST /accesstoken, be sure that you uncommented app.use(express.bodyParser()) in app.js.
 
-## <a name="obtainaccesstoken"></a>Obtaining an access token
+## <a name="callapi"></a>Obtaining the client credentials
 
-Let's get an access token using the OAuth 2.0 Client Credentials grant type. 
+The simplest way to get a usable set of client credentials is from the default developer app that is provisioned with each new Apigee Edge organization:
 
->Note: OAuth 2.0 is a fairly complex topic. You can find many articles on the web. If you're new to OAuth 2.0, we recommend that you familiarize yourself with concepts like the client credentials grant type. 
+1. Log in to your Apigee Edge account. 
+2. From the main menu, select **Publish > Developer** apps.
+3. In the list of apps, locate the one called **Weather App**. 
+4. In the Weather App page, locate the Premium API Product and click **Show** next to the Consumer Key and Consumer Secret fields. 
 
-You can request an access token by calling this API. 
-
->Note: The route for this API is `/accesstoken`, which you added as one of the `tokenPaths` in the Swagger file. 
-
-`curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=<my-client-id>&client_secret=<my-client-secret"`
-
-Obviously, there's a missing step here. Before you can call this API, you need to obtain values for the `client_id` and `client_secret` parameters. 
-
-For this example, we'll show you how to obtain those values directly from Apigee Edge through the Edge management UI. 
-
->Note: You can also obtain the values programmatically. For details, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth). 
-
-Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need to create a Developer App on Edge -- that App will include the keys you need.
-
->Note: If you already have a Developer App on Edge that you can use, then you can skip these the first three steps below. 
+If you can't find the Weather App, follow these steps to create a new developer app manually:
 
 1. Sign in to your [Apigee account](http://www.apigee.com).
 1. Create a new Product. (**Publish > Product** and fill in the form. You can leave the API Proxy field blank -- it isn't necessary to select an API proxy for this exercise.)
@@ -144,11 +147,11 @@ Here is the procedure for obtaining the keys from Apigee Edge. Briefly, you need
 
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/dev-app.png)
 
-## <a name="callapi"></a>Call the secure API
+## <a name="obtainaccesstoken"></a>Obtaining an access token
 
-To call your secure API, substitute the Consumer Key and Consumer Secret values for the `client_id` and `client_secret` attributes in the `/accesstoken` API call, as follows: 
+Now, with valid client credentials in hand, you can request an access token from the token endpoint (on Apigee Edge) as follows (substitute your client ID and secret for the ones shown):
 
->Note: Here, we pipe the output to a Python utility that prints JSON in a nice, indented format. You can freely obtain this utility if you wish. 
+>Note: We're going to specify that we are using the client credentials grant type. This simply means that to obtain an access token, the client has to provide two key pieces of information: the client ID and client secret.
 
   ```bash
     curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymziDkjXNgGtb9&client_secret=S9vUARV" | python -m json.tool
@@ -174,9 +177,14 @@ To call your secure API, substitute the Consumer Key and Consumer Secret values 
     }
   ```
 
-Now, you have an access token and you can execute the `/hello` API by calling it like this:
 
->Note: Be sure to start the project before calling the API: `a127 project start`):
+If everything succeeded, you'll find the access token in the response (sample shown above). 
+
+>Note: The route for the token endpoint is `/accesstoken`, which you added as one of the `tokenPaths` in the Swagger file.  
+
+## <a name="callapi"></a>Call the secure API
+
+Now, with an access token, you can call the secured `/hello` API. Be sure to start the project before executing the call: `a127 project start`. 
 
 `curl -i "http://localhost:10010/hello?name=Scott" -H "Authorization: Bearer 7zSVVqNCsGYQKWDKyXGOTUBA"`
 
@@ -184,10 +192,8 @@ And it returns:
 
 `Hello, Scott`
 
-If this succeeds, it shows that the access token was accepted, and you've successfully completed the OAuth 2.0 config. 
+If this succeeds, it shows that the access token was accepted, and you've successfully completed the steps for obtaining an access token and securing an API with OAuth 2.0. All through Apigee-127!
 
-## <a name="summary"></a>Summary
+## <a name="related"></a>Related topics
 
-If you've followed these steps, you have added OAuth 2.0 security to the "quick start" API. With this security in place, no one can call the API without a valid access token. 
-
-Follow the same pattern to add OAuth support (with Apigee as the manager) for any other API. For a more detailed dive into OAuth support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth). In that topic, you'll learn how to add OAuth support that does not rely on Apigee (it uses Redis as the token manager) and how to implement the password grant type.  
+For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
