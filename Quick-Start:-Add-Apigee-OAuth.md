@@ -149,9 +149,9 @@ If you can't find the Weather App, follow these steps to create a new developer 
 
 ## <a name="obtainaccesstoken"></a>Obtaining an access token
 
-Now, with valid client credentials in hand, you can request an access token from the token endpoint (on Apigee Edge) as follows (substitute your client ID and secret for the ones shown):
+Now, with valid client credentials in hand, you can request an access token from the token endpoint (on Apigee Edge) as follows (substitute the Consumer ID and Consumer secret values you just obtained for the `client_id` and `client_secret` parameters):
 
->Note: We're going to specify that we are using the client credentials grant type. This simply means that to obtain an access token, the client has to provide two key pieces of information: the client ID and client secret.
+>Note: We're going to specify that we are using the client credentials grant type. This simply means that to obtain an access token, the client has to provide two key pieces of information: the client ID and client secret. 
 
   ```bash
     curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymziDkjXNgGtb9&client_secret=S9vUARV" | python -m json.tool
