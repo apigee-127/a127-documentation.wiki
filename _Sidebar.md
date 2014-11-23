@@ -29,6 +29,7 @@
 * Deep dives
 
     * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+    * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
     * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
 * [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
