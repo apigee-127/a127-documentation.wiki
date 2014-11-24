@@ -42,7 +42,7 @@ Quotas are typically used to enforce business contracts or SLAs with developers 
 
 **Spike arrest** -- No
 
-**Quota** -- Yes
+**Quota** -- Yes (Apigee provider only)
 
 ##Related information
 
