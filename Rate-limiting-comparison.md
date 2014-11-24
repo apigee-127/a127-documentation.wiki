@@ -1,4 +1,4 @@
-#Comparing spike arrest and quota
+#Rate limiting
 
 This topic helps you understand which rate limiting policies to use for your API. 
 
