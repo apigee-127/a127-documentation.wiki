@@ -8,15 +8,7 @@
 
 ## <a name="videos"></a>Watch Apigee-127 videos
 
-* [The Apigee-127 playlist on YouTube](https://www.youtube.com/playlist?list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- You'll find videos covering how to get started through more advanced topics. 
-
-* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) -- Read or work through a basic end-to-end "hello world" example. Build up the basic project by adding caching, analytics, OAuth 2.0 security, and quota enforcement to the API. 
-
-* [Twitter search example with Apigee-127](https://github.com/apigee-127/example-project/blob/master/README.md) -- Learn from a working reference implementation: an Apigee-127 API that calls the Twitter Search service on the back-end. 
-
-* [Sample applications](https://github.com/apigee-127/a127-samples) -- Learn from working samples including basic and advanced weather APIs built with Apigee-127.
-
-## <a name="videos"></a>Watch Apigee-127 videos
+* [The Apigee-127 playlist on YouTube](https://www.youtube.com/playlist?list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Check out the playlist for a range of videos from how to get started through more advanced topics. 
 
 * NEW ONLINE COURSE! [The ABCs of APIs with Node.js and Apigee-127](https://academy.apigee.com/learn/abcs-apis-nodejs-and-apigee-127) -- From Apigee Academy: This course is designed for the web designer/developer interested in API development, or enterprise developer looking to expand their skill set around APIs using Node.js, or anyone who has data or services they want to expose via an API.
 
