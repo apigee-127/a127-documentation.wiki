@@ -2,7 +2,7 @@
 
 * [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
-* [https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
+* [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
 
 * [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
