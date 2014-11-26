@@ -1,3 +1,14 @@
+## Blogs and tutorials
+
+You can find these tutorials and more on the [Apigee blog site](https://blog.apigee.com/)
+
+* [Tutorial: Adding Caching to your Apigee-127 API](https://blog.apigee.com/detail/tutorial_adding_caching_to_your_apigee_127_api)
+
+* [Apigee-127 Tutorial: Implementing API Controllers](https://blog.apigee.com/detail/apigee_127_tutorial_implementing_api_controllers)
+
+* [Tutorial: Apigee-127, Node.js, and Npm - Setting up Your Environment](https://blog.apigee.com/detail/tutorial_apigee_127_nodejs_and_npm_setting_up_your_environment)
+
+
 ## <a name="samplescode"></a>Learn from working code samples
 
 * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) -- Read or work through a basic end-to-end "hello world" example. Build up the basic project by adding caching, analytics, OAuth 2.0 security, and quota enforcement to the API. 
