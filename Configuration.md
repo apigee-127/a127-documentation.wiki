@@ -139,7 +139,7 @@ The Volos.js provider is replaced by the "cacheProvider" key in the config file 
 
     x-a127-config:
       cacheProvider: &cacheProvider volos-cache-memory  # replaced by "cacheProvider" key in config
-    x-volos-resources:
+    x-a127-services:
       cache:
         provider: *cacheProvider
 
@@ -176,12 +176,12 @@ Then, you can reference this complex declaration in the Swagger file, in the sam
         options:
           key: VNE6pxpoHxR3PeGCAb8tUk05TTg5R
           uri: 'http://my-test.apigee.net/apigee-remote-proxy'
-    x-volos-resources:
+    x-a127-services:
       oauth: *oauth
 
 In this case, the entire "oauth" object from the config file is substituted into the Swagger. After resolution, you'd effectively have this configuration:
 
-      x-volos-resources:
+      x-a127-services:
         oauth:
             provider: volos-oauth-apigee
             options:

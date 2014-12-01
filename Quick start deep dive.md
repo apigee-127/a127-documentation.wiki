@@ -52,12 +52,12 @@ Here is the entire hello-world app Swagger model. It conforms to the Swagger 2.0
       - application/json
     produces:
       - application/json
-    x-volos-resources: {}
+    x-a127-services: {}
     paths:
       /hello:
         x-swagger-router-controller: hello_world
-        x-volos-authorizations: {}
-        x-volos-apply: {}
+        x-a127-authorizations: {}
+        x-a127-apply: {}
         get:
           description: "Returns 'Hello' to the caller"
           operationId: hello
@@ -103,8 +103,8 @@ The `x-swagger-router-controller` extension maps a path to a controller file, wh
     paths:
       /hello:
         x-swagger-router-controller: hello_world
-        x-volos-authorizations: {}
-        x-volos-apply: {}
+        x-a127-authorizations: {}
+        x-a127-apply: {}
         get:
           description: "Returns 'Hello' to the caller"
           operationId: hello
@@ -160,7 +160,7 @@ Provides middleware functions for:
 * [volos-swagger](https://github.com/apigee-127/volos/tree/master/swagger)
 Lets you configure volos features like caching and OAuth directly in the Swagger model file. For example, this stanza configures the volos "in memory" caching feature for your API. 
 ```yaml 
-        x-volos-resources:
+        x-a127-services:
             cache:
             provider: "volos-cache-memory"
             options:

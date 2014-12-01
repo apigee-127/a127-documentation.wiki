@@ -21,10 +21,10 @@ For information on the `volos-cache-*` modules, see [the Volos.js page on GitHub
 Adding a cache using Volos.js is as simple as adding a few lines of YAML in your API's Swagger specification file. 
 
 1. Execute `$ a127 project edit` to open up the Swagger editor.
-2. In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory cache provider named `cache`. In this case, the cache is set with a TTL (time to live) of 60000 milliseconds.
+2. In the Swagger configuration file, under `x-a127-services`, add the following to enable an in-memory cache provider named `cache`. In this case, the cache is set with a TTL (time to live) of 60000 milliseconds.
 
   ```yaml
-    x-volos-resources
+    x-a127-services
       cache:     
         provider: volos-cache-memory
         options:
@@ -32,13 +32,13 @@ Adding a cache using Volos.js is as simple as adding a few lines of YAML in your
           ttl: 60000 
   ```
 
-3. Finally, use the `x-volos-apply` extension to apply this policy to the paths you want to enforce caching on:
+3. Finally, use the `x-a127-apply` extension to apply this policy to the paths you want to enforce caching on:
 ```yaml
      paths:     
        /hello:
           x-swagger-router-controller: hello_world
-          x-volos-authorizations: {}
-          x-volos-apply:
+          x-a127-authorizations: {}
+          x-a127-apply:
             cache: {}
             quota: {}
 ```
@@ -67,7 +67,7 @@ The example above shows how you can use a single query parameter, `city` in this
 paths:
     /hello_cached:
         x-swagger-router-controller: hello_world
-        x-volos-apply:
+        x-a127-apply:
           cache: 
             key:
               helper: volos
@@ -76,7 +76,7 @@ paths:
           ...
 ```
 
-Using this annotation instructs Volos.js to call the function `cacheKey` in the helper module `volos` which it will look for in `api/helpers` by default.  Here is an example implementation that uses the `name` query parameter to evaluate the Cache key:
+Using this annotation instructs Apigee-127 to call the function `cacheKey` in the helper module `volos` which it will look for in `api/helpers` by default.  Here is an example implementation that uses the `name` query parameter to evaluate the Cache key:
 
 ```javascript
 module.exports = {

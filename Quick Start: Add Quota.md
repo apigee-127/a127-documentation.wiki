@@ -20,7 +20,7 @@ For information on the `volos-quota-*` modules, see [the Volos.js page on GitHub
 Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your API's Swagger specification file. 
 
 1. Execute `$ a127 project edit` to open up the Swagger editor.
-2. In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory quota provider named `quota`. In this case, the quota limit is set to allow no more than 2 API calls per minute. 
+2. In the Swagger configuration file, under `x-a127-services`, add the following to enable an in-memory quota provider named `quota`. In this case, the quota limit is set to allow no more than 2 API calls per minute. 
 
   ```yaml
     quota:     
@@ -31,13 +31,13 @@ Adding a Quota using Volos.js is as simple as adding a few lines of YAML in your
         allow: 2 
   ```
 
-3. Finally, use the `x-volos-apply` extension to apply this policy to the paths you want to enforce quotas on:
+3. Finally, use the `x-a127-apply` extension to apply this policy to the paths you want to enforce quotas on:
 ```yaml
      paths:     
        /hello:
           x-swagger-router-controller: hello_world
-          x-volos-authorizations: {}
-          x-volos-apply:
+          x-a127-authorizations: {}
+          x-a127-apply:
             quota: {}
 ```
 
@@ -66,7 +66,7 @@ Here is an example:
 paths:
     /weather_quota:
         x-swagger-router-controller: weather
-        x-volos-apply:
+        x-a127-apply:
           quota: 
             key:
               helper: volos
@@ -75,7 +75,7 @@ paths:
           ...
 ```
 
-This annotation instructs Volos.js to call the `quotaHelper` function of the helper module `volos`, which it will look for in `api/helpers` by default.  Here is an example implementation that grabs and returns the `name` query parameter. You could implement custom logic here that manages and enforces the quota. 
+This annotation instructs Apigee-127 to call the `quotaHelper` function of the helper module `volos`, which it will look for in `api/helpers` by default.  Here is an example implementation that grabs and returns the `name` query parameter. You could implement custom logic here that manages and enforces the quota. 
 
 ```javascript
 module.exports = {

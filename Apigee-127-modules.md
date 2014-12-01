@@ -166,7 +166,7 @@ See the [README](https://www.npmjs.org/package/a127-magic) file on npmjs.org.
 
 ## <a ref='volosswagger'></a>volos-swagger
 
-Provides Swagger vendor extenstions that let you configure Volos.js features (like caching and OAuth) in your project's `swagger.yaml` API specification file.  
+Provides Swagger vendor extensions that let you configure Volos.js-based Apigee-127 features (like caching and OAuth) in your project's `swagger.yaml` API specification file.  
 
 ##Installation
 

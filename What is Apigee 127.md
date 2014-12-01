@@ -25,7 +25,7 @@ These are the main parts of Apigee-127.
 * [Volos.js] [volos-github] middleware adds value to your API with features such as Caching, Quota and OAuth 2.0. You can add Volos.js features directly in Node.js code, or, with Swagger Tools extensions, configure them directly in YAML in the Swagger editor. For example:
 
     ```yaml
-      x-volos-resources:
+      x-a127-services:
         cache:     
               provider: volos-cache-memory
               options:
@@ -71,9 +71,9 @@ paths:
       operationId: "hello"
 ```
 
-* Optionally use the Volos.js Swagger Extensions to define Caching, Quota and OAuth configuration:
+* Optionally use the Apigee-127 Swagger Extensions to define Caching, Quota and OAuth configuration:
 ```yaml
-x-volos-resources:
+x-a127-services:
   cache:
     provider: volos-cache-memory
     options:
@@ -98,13 +98,13 @@ x-volos-resources:
       passwordCheck: passwordCheck
 ```
 
-* Optionally apply Volos.js functions to individual operations to add caching, quota and OAuth security to your API. You can integrate `volos` features directly into your Swagger model using the Volos.js Swagger Extensions or implement them programmatically in the Node.js app.  Example:
+* Optionally apply Volos.js functions to individual operations to add caching, quota and OAuth security to your API. You can integrate `volos` features directly into your Swagger model using the Apigee-127 Swagger Extensions or implement them programmatically in the Node.js app.  Example:
 ```yaml
   /twitter:
     x-swagger-router-controller: twitter
-    x-volos-authorizations:
+    x-a127-authorizations:
       oauth2: {}
-    x-volos-apply:
+    x-a127-apply:
       cache: {}
       quota: {}
     get:

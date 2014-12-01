@@ -40,7 +40,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
           - application/json
         produces:
           - application/json
-        x-volos-resources: {}
+        x-a127-services: {}
         paths:
           /weather:
             get:

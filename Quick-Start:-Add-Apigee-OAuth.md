@@ -61,7 +61,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
   ```yaml
     x-a127-config: {}
-    x-volos-resources: {}
+    x-a127-services: {}
   ```
 
 5. Replace those lines with the following stanzas. 
@@ -72,7 +72,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 x-a127-config:
   apigeeProxyKey: &apigeeProxyKey CONFIGURED
   apigeeProxyUri: &apigeeProxyUri CONFIGURED
-x-volos-resources:
+x-a127-services:
   oauth2:
     provider: volos-oauth-apigee
     options:
@@ -103,7 +103,7 @@ x-volos-resources:
   ```yaml
     /hello:
       x-swagger-router-controller: hello
-      x-volos-authorizations:
+      x-a127-authorizations:
         oauth2: {}
   ```
 

@@ -2,7 +2,7 @@
 
 * Add `volos-analytics-apigee` to your dependencies:
 * Execute: `$ npm install `
-* Open up the swagger editor by running `a127 project edit`  and add analytics to `x-volos-resources`:
+* Open up the swagger editor by running `a127 project edit`  and add analytics to `x-a127-services`:
   
   ```yaml
   analytics:
@@ -25,9 +25,9 @@
   ```yaml
   /weather:
     x-swagger-router-controller: weather
-    x-volos-authorizations:
+    x-a127-authorizations:
       oauth2: {}
-    x-volos-apply:
+    x-a127-apply:
       analytics: {}
   ```
 * Run the application as before, by executing `a127 project start`. Test the program using `curl`:

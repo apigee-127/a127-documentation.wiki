@@ -12,7 +12,7 @@ The runtime spike arrest behavior differs from what you might expect to see from
 For example, say you specify a rate of 30 requests per minute, like this:
 
 ````bash
-    x-volos-resources:
+    x-a127-services:
       ## Add the spike arrest module
       spikearrest:
         provider: "volos-spikearrest-memory"
@@ -34,7 +34,7 @@ Per-minute rates get smoothed into requests allowed intervals of seconds. For ex
 The configuration looks like this:
 
 ````bash
-    x-volos-resources:
+    x-a127-services:
       ## Add the spike arrest module
       spikearrest:
         provider: "volos-spikearrest-memory"
@@ -52,7 +52,7 @@ Per-second rates get smoothed into requests allowed in intervals of milliseconds
 The configuration looks like this:
 
 ````bash
-    x-volos-resources:
+    x-a127-services:
       ## Add the spike arrest module
       spikearrest:
         provider: "volos-spikearrest-memory"
@@ -73,7 +73,7 @@ If the number of requests exceeds the limit within the specified time interval, 
 You have an option of adding a buffer to the policy. In the example's `/api/swagger/swagger.yaml` file, uncomment the line `bufferSize: 10`, and re-run the example. You'll see that the API does not return an error immediately when you exceed the spike arrest limit. Instead, requests are buffered (up to the number specified), and the buffered requests are processed as soon as the next appropriate execution window is available. The default bufferSize is 0.
 
 ````bash
-    x-volos-resources:
+    x-a127-services:
       ## Add the spike arrest module
       spikearrest:
         provider: "volos-spikearrest-memory"
@@ -90,11 +90,11 @@ You can apply spike arrest to paths or operations:
 ````yaml
 paths:
   /weather:
-    x-volos-apply:
+    x-a127-apply:
       spikearrest: {}
     x-swagger-router-controller: weather
     get:
-      #x-volos-apply:
+      #x-a127-apply:
         #spikearrest: {}
       description: "Returns current weather in the specified city to the caller"
 ````
@@ -112,11 +112,11 @@ You can add two optional configurations (key and weight) to spike arrest when yo
 ````yaml
 paths:
   /weather:
-    x-volos-apply:
+    x-a127-apply:
       spikearrest: {key: "foo", weight: 2}
     x-swagger-router-controller: weather
     get:
-      #x-volos-apply:
+      #x-a127-apply:
         #spikearrest: {key: "foo", weight: 2}
       description: "Returns current weather in the specified city to the caller"
 ````

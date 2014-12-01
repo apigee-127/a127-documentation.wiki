@@ -38,12 +38,12 @@ For another example, see the [weather-advanced](https://github.com/apigee-127/a1
 
 If you want to use password credentials, you need a way to validate user credentials before retrieving an access token from Apigee. Here's how:
 
-1. Add the `passwordCheck` stanza in the Swagger spec in the oauth2 section of the `x-volos-resources` extension. 
+1. Add the `passwordCheck` stanza in the Swagger spec in the oauth2 section of the `x-a127-services` extension. 
 
 >Note: The `passwordCheck` stanza specifies in which "helper" file the app can find the passwordCheck() method. In this case, it looks in `api/helpers/volos.js`. The uncommented stanza should look like this:
 
   ```yaml
-      x-volos-resources:
+      x-a127-services:
        oauth2:
         provider: volos-oauth-apigee
         options:

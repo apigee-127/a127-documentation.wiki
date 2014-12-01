@@ -25,10 +25,10 @@ For information on the `volos-spikearrest-*` modules, see [the Volos.js page on 
 Adding a spike arrest policy using Volos.js is as simple as adding a few lines of YAML in your API's Swagger specification file. 
 
 1. Execute `$ a127 project edit` to open up the Swagger editor.
-2. In the Swagger configuration file, under `x-volos-resources`, add the following to enable an in-memory spike arrest provider. In this case, the spike arrest limit is set to allow no more than 10 API calls per minute. See the section "[How it works](#howitworks)" for more details. 
+2. In the Swagger configuration file, under `x-a127-services`, add the following to enable an in-memory spike arrest provider. In this case, the spike arrest limit is set to allow no more than 10 API calls per minute. See the section "[How it works](#howitworks)" for more details. 
 
   ```yaml
-    x-volos-resources:
+    x-a127-services:
       spikearrest:
         provider: "volos-spikearrest-memory"
         options:
@@ -37,14 +37,14 @@ Adding a spike arrest policy using Volos.js is as simple as adding a few lines o
           allow: 10
   ```
 
-3. Finally, use the `x-volos-apply` extension to apply this policy to the paths you want to enforce spike arrest on:
+3. Finally, use the `x-a127-apply` extension to apply this policy to the paths you want to enforce spike arrest on:
 
   ```yaml
        paths:     
          /hello:
             x-swagger-router-controller: hello_world
-            x-volos-authorizations: {}
-            x-volos-apply:
+            x-a127-authorizations: {}
+            x-a127-apply:
               spikearrest: {}
   ```
 

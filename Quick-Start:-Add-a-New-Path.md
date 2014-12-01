@@ -15,8 +15,8 @@ You've seen paths in previous Quick Start topics. The `/hello` path in the origi
     /hello:
       # binds a127 app logic to a route
       x-swagger-router-controller: hello_world
-      x-volos-authorizations: {}
-      x-volos-apply: {}
+      x-a127-authorizations: {}
+      x-a127-apply: {}
       get:
         description: Returns 'Hello' to the caller
         # used as the method name of the controller
@@ -44,9 +44,9 @@ The parts of the path definition include:
 
 * `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`. See [More about route handling]() below. 
 
-* `x-volos-authorizations` can be used to apply schemes such as OAuth2. 
+* `x-a127-authorizations` can be used to apply schemes such as OAuth2. 
 
-* `x-volos-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
+* `x-a127-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
 * The other keys conform to the Swagger 2.0 [specifications](https://github.com/reverb/swagger-spec/blob/master/versions/2.0.md). The parameters is a YAML array that defines all the parameters required for the call. The responses object defines the response specifications for response codes.
 
@@ -58,8 +58,8 @@ As noted previously, `the x-swagger-router-controller` maps a path to a controll
 paths:
   /hello:
     x-swagger-router-controller: hello_world
-    x-volos-authorizations: {}
-    x-volos-apply: {}
+    x-a127-authorizations: {}
+    x-a127-apply: {}
     get:
       description: Returns 'Hello' to the caller
       # used as the method name of the controller
@@ -71,8 +71,8 @@ or at the operation level, like this:
 ```yaml
 paths:
   /hello:
-    x-volos-authorizations: {}
-    x-volos-apply: {}
+    x-a127-authorizations: {}
+    x-a127-apply: {}
     get:
       x-swagger-router-controller: hello_world
       description: Returns 'Hello' to the caller
