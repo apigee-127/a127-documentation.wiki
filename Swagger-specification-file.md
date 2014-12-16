@@ -49,11 +49,11 @@ paths:
         200:
           description: "Success"
           schema:
-            $ref: HelloWorldResponse
+            $ref: #/definitions/HelloWorldResponse
         default:
           description: "Error"
           schema:
-            $ref: ErrorResponse
+            $ref: #/definitions/ErrorResponse
 definitions:
   HelloWorldResponse:
     required:
