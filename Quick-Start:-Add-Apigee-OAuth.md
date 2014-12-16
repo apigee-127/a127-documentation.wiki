@@ -68,37 +68,68 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
     **Important:** Add these stanzas exactly as shown. These are top-level tags -- the extension names should be indented all the way to the left.
 
-```yaml
-x-a127-config:
-  apigeeProxyKey: &apigeeProxyKey CONFIGURED
-  apigeeProxyUri: &apigeeProxyUri CONFIGURED
-x-a127-services:
-  oauth2:
-    provider: volos-oauth-apigee
-    options:
-      tokenLifetime: 300000
-      key: *apigeeProxyKey
-      uri: *apigeeProxyUri
-      validGrantTypes:
-        - client_credentials
-        - authorization_code
-        - implicit_grant
-        - password
-      tokenPaths:  # These will be added to your paths section for you
-        authorize: /authorize
-        token: /accesstoken
-        invalidate: /invalidate
-        refresh: /refresh
-```
-6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
-
   ```yaml
-    consumes:
-      - application/json
-      - application/x-www-form-urlencoded
+  x-a127-config:
+    apigeeProxyKey: &apigeeProxyKey CONFIGURED
+    apigeeProxyUri: &apigeeProxyUri CONFIGURED
+  x-a127-services:
+    oauth2:
+      provider: volos-oauth-apigee
+      options:
+        tokenLifetime: 300000
+        key: *apigeeProxyKey
+        uri: *apigeeProxyUri
+        validGrantTypes:
+          - client_credentials
+          - authorization_code
+          - implicit_grant
+          - password
+        tokenPaths:  # These will be added to your paths section for you
+          authorize: /authorize
+          token: /accesstoken
+          invalidate: /invalidate
+          refresh: /refresh
   ```
 
-7. Apply an `oauth2` authorization to the `/hello` path as follows:
+6. Add `x-www-form-urlencoded` to the "consumes" part of the spec, like this:
+
+    ```yaml
+      consumes:
+        - application/json
+        - application/x-www-form-urlencoded
+    ```
+
+7. Add the Swagger security schema definition to the YAML, as follows. You can add it to the end of the file, after the `definitions` section. For details on the security schema settings, see [Security scheme settings](#securitydefs).
+
+    ```yaml
+    securityDefinitions:
+      oauth2:
+        type: oauth2
+        scopes:
+          read: "allow read"
+        flow: application
+        tokenUrl: https://example.com/accessToken
+    ```
+
+7. Apply the `oauth2` security key to the `get` operation of the `/hello` path, as follows:
+
+   ```yaml
+   paths:
+     /hello:
+        # binds a127 app logic to a route
+        x-swagger-router-controller: hello_world
+        x-a127-authorizations: {}
+        x-a127-apply: {}
+        get:
+          description: Returns 'Hello' to the caller
+          # used as the method name of the controller
+          operationId: hello
+          security:
+          - oauth2: []
+
+   ```
+
+>**Deprecation notice:** You can also apply an `oauth2` authorization using the `x-a127-authorizations` extension, as shown below. However, note that this extension is deprecated. Please apply OAuth security using the `security` element, as shown in the previous step. 
 
   ```yaml
     /hello:
@@ -133,11 +164,11 @@ If you added OAuth correctly, the request is rejected because you need to obtain
 The simplest way to get a usable set of client credentials is from the default developer app that is provisioned with each new Apigee Edge organization:
 
 1. Log in to your Apigee Edge account. 
-2. From the main menu, select **Publish > Developer** apps.
-3. In the list of apps, locate the one called **Weather App**. 
-4. In the Weather App page, locate the Premium API Product and click **Show** next to the Consumer Key and Consumer Secret fields. 
+2. From the main menu, select **Publish > Developer Apps**.
+3. In the list of apps, locate the one called **Test App**. 
+4. In the Test App page, locate the Test App Product and click **Show** next to the Consumer Key and Consumer Secret fields. 
 
-If you can't find the Weather App, follow these steps to create a new developer app manually:
+You can also follow these steps to create a new developer app manually, if you do not wish to use Test App:
 
 1. Sign in to your [Apigee account](http://www.apigee.com).
 1. Create a new Product. (**Publish > Product** and fill in the form. You can leave the API Proxy field blank -- it isn't necessary to select an API proxy for this exercise.)
@@ -193,6 +224,32 @@ And it returns:
 `Hello, Scott`
 
 If this succeeds, it shows that the access token was accepted, and you've successfully completed the steps for obtaining an access token and securing an API with OAuth 2.0. All through Apigee-127!
+
+## <a name="securitydefs"></a>Security scheme settings
+
+You configure the [Swagger 2.0](https://github.com/swagger-api/swagger-spec/blob/master/versions/2.0.md) security scheme in the securityDefinitions section. 
+
+  ```yaml
+    securityDefinitions:
+      oauth2:
+        type: oauth2
+        scopes:
+          read: "allow read"
+        flow: application
+        tokenUrl: https://example.com/accessToken
+  ```
+
+The security scheme in this example uses these fields:
+
+* type - Valid value is `oauth2`. 
+* scopes - The available scopes for the OAuth 2.0 security scheme. The value is the name of the scope, followed by a colon, followed by a brief description. 
+* flow - Specifies which OAuth 2.0 grant type you are using. Possible values are:
+    * implicit -- Specifies the implicit grant type. 
+    * password -- Specifies the passwod grant type.
+    * application -- Specifies the client credentials grant type.
+    * accessCode -- Specifies the authorization code grant type.
+* tokenUrl - Used with the password, application, and accessCode flows. Just specify an arbitrary URL.
+
 
 ## <a name="related"></a>Related topics
 
