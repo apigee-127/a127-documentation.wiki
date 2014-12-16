@@ -118,7 +118,6 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
      /hello:
         # binds a127 app logic to a route
         x-swagger-router-controller: hello_world
-        x-a127-authorizations: {}
         x-a127-apply: {}
         get:
           description: Returns 'Hello' to the caller
