@@ -9,7 +9,7 @@ This topic shows you how to add basic OAuth 2.0 security to the "quick start" ex
 * [Verifying the configuration](#verifyconfig)
 * [Obtaining an access token](#obtainaccesstoken)
 * [Calling the secure API](#callapi)
-* [Summary](#summary)
+* [Security scheme settings](#securitydefs)
 * [Related topics](#related)
 
 ## <a name="whatyouneed"></a>What you need to know about this example
