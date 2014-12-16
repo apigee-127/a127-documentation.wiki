@@ -48,7 +48,7 @@ Here's a simple example where the API definition only has one path (`/weather`) 
                 "200":
                   description: Success
                   schema:
-                    $ref: WeatherResponse
+                    $ref: #/definitions/WeatherResponse
         definitions:
           WeatherResponse:
             required:
