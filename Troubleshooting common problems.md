@@ -22,9 +22,18 @@ If your app needs to parse a request body, be sure to place the bodyParser() bef
 var a127 = require('a127-magic');
 var express = require('express');
 var app = express();
-app.use(express.bodyParser()); // Call this before including the a127.middleware()
-app.use(a127.middleware());
-app.listen(process.env.PORT || 10010);
+
+// uncomment the following if you need to parse incoming form data
+app.use(express.bodyParser());
+
+a127.init(function(config) {
+
+  app.use(a127.middleware(config));
+
+  app.listen(process.env.PORT || 10010);
+
+  console.log('try this:\ncurl http://127.0.0.1:10010/hello?name=Scott');
+});
 ```
     
 ###Error stating that node_modules is too big when you deploy to Apigee Edge
