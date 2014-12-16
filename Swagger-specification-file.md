@@ -32,7 +32,6 @@ x-a127-services: {}
 paths:
   /hello:
     x-swagger-router-controller: "hello_world"
-    x-a127-authorizations: {}
     x-a127-apply: {}
     get:
       description: "Returns 'Hello' to the caller"
@@ -95,11 +94,15 @@ Here's a brief description of the elements in the Apigee-127 Swagger file:
 
 * **definitions:** - (Optional) These represent the structure of complex objects such as request and response bodies. For example, you might have a collection of `/users` that returns an array of `user` objects. You would describe these with two definitions: 1) to describe the `User` object, and 2) the definition of the `Users` array. Swagger uses [JSON-schema](http://json-schema.org/).
 
+* **securityDefinitions:** (Optional) Represent the structure of Swagger 2.0 security schemes, such as OAuth 2.0. Swagger uses [JSON-schema](http://json-schema.org/). For an example, see [Add Apigee Edge OAuth 2.0 Security to an API](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth).
+
 In the Apigee-127 Swagger file, the paths section also includes these custom extensions:
 
 * **x-swagger-router-controller:** - (Optional) This extension specifies the name of the controller file (hello_world.js) that will execute when this API operation is called. Controller files reside in `apis/controllers` in your Apigee-127 project. This extension is provided through the [`swagger-tools`](https://github.com/apigee-127/swagger-tools) middleware module, which is included when you require the `a127-magic` module in your main Node.js app.
 
 * **x-a127-authorizations:** - (Optional) This extension applies Volos.js authorization to the API operation. You can use this extension to add OAuth 2.0 security, for example. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
+
+>**Deprecation notice:** The x-a127-authorizations extension is deprecated. Instead, Apigee-127 uses the Swagger 2.0 security scheme. For details on configuring OAuth 2.0 security using this scheme, see [Add Apigee Edge OAuth 2.0 Security to an API](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth).
 
 * **x-a127-apply:** - (Optional) This extension applies specified volos modules, and they use the configurations specified in the x-a127-services extension, described previously. For more information, see the [volos-swagger README file](https://github.com/apigee-127/volos/tree/master/swagger).
 
