@@ -98,18 +98,45 @@ x-a127-services:
       passwordCheck: passwordCheck
 ```
 
-* Optionally apply Volos.js functions to individual operations to add caching, quota and OAuth security to your API. You can integrate `volos` features directly into your Swagger model using the Apigee-127 Swagger Extensions or implement them programmatically in the Node.js app.  Example:
+* Optionally apply Volos.js functions to individual operations to add caching, quota, and spike arrest to your API. You can integrate `volos` features directly into your Swagger model using the Apigee-127 Swagger Extensions or implement them programmatically in the Node.js app.  Example:
 ```yaml
   /twitter:
     x-swagger-router-controller: twitter
-    x-a127-authorizations:
-      oauth2: {}
     x-a127-apply:
       cache: {}
       quota: {}
     get:
        ...
 ```
+
+* Add a Swagger 2.0 security scheme to your api. For example, to add OAuth 2.0 security, configure `securityDefinitions`:
+
+   ```yaml
+    securityDefinitions:
+      oauth2:
+        type: oauth2
+        scopes:
+          read: "allow read"
+        flow: application
+        tokenUrl: https://example.com/accessToken
+   ```
+
+and add OAuth 2.0 security to individual paths:
+
+   ```yaml
+      paths:
+           /hello:
+              # binds a127 app logic to a route
+              x-swagger-router-controller: hello_world
+              x-a127-apply: {}
+              get:
+                description: Returns 'Hello' to the caller
+                # used as the method name of the controller
+                operationId: hello
+                security:
+                - oauth2: []
+
+   ```
 
 * Behind the scenes, Apigee 127 wires up your app, routing HTTP requests to specific Node.js controller files. 
 
