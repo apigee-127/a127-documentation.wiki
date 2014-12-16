@@ -32,12 +32,12 @@ You've seen paths in previous Quick Start topics. The `/hello` path in the origi
             description: Success
             schema:
               # a pointer to a definition
-              $ref: HelloWorldResponse
+              $ref: #/definitions/HelloWorldResponse
           # responses may fall through to errors
           default:
             description: Error
             schema:
-              $ref: ErrorResponse
+              $ref: #/definitions/ErrorResponse
 ```
 
 The parts of the path definition include:
@@ -153,6 +153,8 @@ The Open Weather API returns an object that looks like the following:
 
 To wire the path to the schema, you use the `responses` element to refer to the schema definition. In this example, we specify two responses, a 200 and an Error response. Note that you use `$ref` syntax to refer to each specific schema definition, listed in the `#/definitions` section (which we describe below). 
 
+>Note: You must use explicit references of the form $ref: #/definitions/<DefName>. For example: $ref: #/definitions/WeatherResponse. 
+
 >Note: In this case, all other responses that are not 200 will be referred to the Error response schema.
 
 ```yaml    
@@ -163,14 +165,14 @@ To wire the path to the schema, you use the `responses` element to refer to the 
           "200":
             description: Success
             schema:
-              $ref: WeatherResponse
+              $ref: #/definitions/WeatherResponse
           default:
             description: Error
             schema:
-              $ref: ErrorResponse
+              $ref: #/definitions/ErrorResponse
 ```
 
-Then in the `#/definitions` section of the Swagger document we define the `WeatherResponse` schemas that we referenced from the `/paths` section. Here is the schema that represents the JSON returned by the weather API (shown previously):
+Then in the `#/definitions` section of the Swagger document we define the `WeatherResponse` schemas that we referenced from the `/paths` section. Here is the schema that represents the JSON returned by the weather API (shown previously). These schemas are primarily used to provide response objects for mock mode:
 
 ```yaml
 definitions:
