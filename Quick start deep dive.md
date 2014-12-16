@@ -100,15 +100,14 @@ The `paths:`  object specifies the API's resource paths, HTTP verb, query parame
 The `x-swagger-router-controller` extension maps a path to a controller file, where the HTTP operation's logic is implemented. For example, in the hello world app, the path `/hello` maps to a controller file `controller/hello_world.js`:
 
 ```yaml    
-    paths:
-      /hello:
-        x-swagger-router-controller: hello_world
-        x-a127-authorizations: {}
-        x-a127-apply: {}
-        get:
-          description: "Returns 'Hello' to the caller"
-          operationId: hello
-```    
+      paths:
+        /hello:
+          x-swagger-router-controller: hello_world
+          x-a127-apply: {}
+          get:
+            description: "Returns 'Hello' to the caller"
+            operationId: hello
+```
 
 **Note:** The extension `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model. 
 
@@ -116,25 +115,34 @@ The `x-swagger-router-controller` extension maps a path to a controller file, wh
 
 When a request is received, Apigee-127 looks at the endpoint (`/hello`) and routes the request to a controller file. In this example, the `controller/hello_world.js` implementation retrieves a query parameter sends back a "hello world" response to the caller:
 
-```javascript    
-    function hello(req, res) {
-      var name = req.swagger.params.name.value;
-      var hello = name ? util.format('Hello, %s', name) : 'Hello, stranger!';
-      res.json(hello);
-    }
-```  
+  ```javascript    
+      function hello(req, res) {
+        var name = req.swagger.params.name.value;
+        var hello = name ? util.format('Hello, %s', name) : 'Hello, stranger!';
+        res.json(hello);
+      }
+  ```
 
 ### The main Node.js app and Apigee-127 middleware
 
-The main `app.js` is a simple Express app consisting of these six lines:
-```javascript
-    'use strict';
-    var a127 = require('a127-magic');
-    var express = require('express');
-    var app = express();
-    app.use(a127.middleware());
-    app.listen(process.env.PORT || 10010);
-```
+The main `app.js` is a simple Express app consisting of these  lines:
+
+  ```javascript
+       'use strict';
+       var a127 = require('a127-magic');
+       var express = require('express');
+       var app = express();
+
+       // uncomment the following if you need to parse incoming form data
+       app.use(express.bodyParser());
+       a127.init(function(config) {
+           app.use(a127.middleware(config));
+           app.listen(process.env.PORT || 10010);
+           console.log('try this:\ncurl http://127.0.0.1:10010/hello?name=Scott');
+       });
+  ```
+
+
 The `a127-magic` module loads several Apigee-127 middleware modules. These modules perform tasks like Swagger specification validation, endpoint routing, and volos configuration:
 
    * a127-magic
@@ -149,7 +157,7 @@ The `a127-magic` module loads several Apigee-127 middleware modules. These modul
       * js-yaml
       * underscore
 
-Let's look at the middleware components:
+Lets look at the middleware components:
 
 * [swagger-tools](https://www.npmjs.org/package/swagger-tools) 
 Provides middleware functions for:
