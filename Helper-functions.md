@@ -6,6 +6,7 @@ Helper functions let you programmatically set certain option values for the cach
 * [What can I set with helper functions?](#whatset)
 * [How to configure a helper function](#howto)
 * [Sample helper implementation](#sample)
+* [More about programmatic access to Apigee-127 services](#programmatic)
 * [More examples](#code)
 
 ## <a name="whatused"></a>What are helper functions used for?
@@ -91,7 +92,7 @@ This approach is useful where you want to selectively cache data. For example, y
 
 >By default, helper files must be located in the `./api/helpers` directory of your Apigee-127 project.
 
-## <a name="code"></a>More about programmatic access to Apigee-127 services
+## <a name="programmatic"></a>More about programmatic access to Apigee-127 services
 
 To learn about additional techniques for programmatically accessing Apigee-127 services, see this interesting blog:  
 
