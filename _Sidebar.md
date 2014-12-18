@@ -34,7 +34,7 @@
     * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
     * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
-* [Using helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
+* [Understanding helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
 
 * [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
 
