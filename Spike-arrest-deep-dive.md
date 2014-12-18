@@ -128,4 +128,34 @@ paths:
 
 # <a name='spikearrest-helper'></a>Using a helper function for customized spike arrests
 
-Coming soon.
+Helpers let you add additional functionality to your API. You place helper functions in Node.js files in the `/helpers` directory. 
+
+For example, yu can use a helper function to retrieve the client IP address (IP where the API call originated). The result of the function (the IP address) is then used as the spikearrest "key". 
+
+Here's our function. We place it in a file called `./helpers/volos.js`. 
+
+```javascript
+    module.exports = {
+      clientIp: clientIp
+    };
+
+    function clientIp(req) {
+      var key = req.connection.remoteAddress;
+      console.log('clientIp Key: ' + key);
+      return key;
+    }
+```
+
+Think of the key as representing a bucket of spike arrest counts. In this example, a request from a client IP will go in its own separate bucket. Other IP addresses will be assigned to their own buckets.
+
+We apply the helper function in the `swagger.yaml` file when we apply the spike arrest, as follows. Note how the helper function's file (volos) is specified, as well as the function that is executed:
+
+``` yaml
+    x-volos-apply:
+        spikearrest:
+          key:
+            helper: volos
+            function: clientIp
+```
+
+Now, spike arrest counts will be maintained separately for each incoming client IP.
