@@ -93,7 +93,9 @@ This approach is useful where you want to selectively cache data. For example, y
 
 ## <a name="code"></a>More about programmatic access to Apigee-127 services
 
-In addition to using helper functions, you can 
+To learn about additional techniques for programmatically accessing Apigee-127 services, see this interesting blog:  
+
+* [Tutorial: Programmatic Access to Apigee-127 Services](https://blog.apigee.com/detail/tutorial_programmatic_access_to_apigee_127_services)
 
 ## <a name="code"></a>More examples
 
