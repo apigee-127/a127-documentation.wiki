@@ -10,6 +10,7 @@ This topic shows you how to add basic OAuth 2.0 security to the "quick start" ex
 * [Obtaining an access token](#obtainaccesstoken)
 * [Calling the secure API](#callapi)
 * [Security scheme settings](#securitydefs)
+* [OAuth 2.0 service options](#options)
 * [Related topics](#related)
 
 ## <a name="whatyouneed"></a>What you need to know about this example
@@ -79,6 +80,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
         tokenLifetime: 300000
         key: *apigeeProxyKey
         uri: *apigeeProxyUri
+        #cache: mycache (See Oauth options section below.)
         validGrantTypes:
           - client_credentials
           - authorization_code
@@ -248,6 +250,25 @@ The security scheme in this example uses these fields:
     * application -- Specifies the client credentials grant type.
     * accessCode -- Specifies the authorization code grant type.
 * tokenUrl - Used with the password, application, and accessCode flows. Just specify an arbitrary URL.
+
+##<a name="options"></a>OAuth 2.0 service options
+
+* tokenLifetime -- Specify the expiration for a token, in milliseconds.
+* key -- A reference to the API key for the remote proxy on Apigee Edge used to create and validate tokens, and perform other functions. This key is set for you automatically when you create a new Apigee-127 account and specify "apigee" as the provider.
+* uri -- The base path to the remote proxy deployed to Apigee Edge. Like with "key", this is set when you create a new Apigee-127 account.
+* cache -- Specifies the name of a cache defined in the `x-a127-services` section of the Swagger file. This cache is used to cache the validation of an access token. This avoids the need to make a call on every API call to validate the token. For example, to define a cache, you do this:
+
+  ```yaml
+    x-a127-services
+      mycache:     
+        provider: volos-cache-memory
+        options:
+          name: hello-cache
+          ttl: 60000 
+  ```
+
+* validGrantTypes - The OAuth 2.0 grant types that are valid for this API. They include `client_credentials`, `authorization_code`, `implicit_grant`, and `password`. This setting lets you limit the grant type implementations that the API can use. 
+* tokenPaths - The paths used to interact with the authorization server, to request access tokens and authorization tokens, invalidate tokens, and handle refresh tokens.
 
 
 ## <a name="related"></a>Related topics
