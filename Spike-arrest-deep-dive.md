@@ -130,7 +130,7 @@ paths:
 
 Helpers let you add additional functionality to your API. You place helper functions in Node.js files in the `/helpers` directory. 
 
-For example, yu can use a helper function to retrieve the client IP address (IP where the API call originated). The result of the function (the IP address) is then used as the spikearrest "key". 
+For example, you can use a helper function to retrieve the client IP address (IP where the API call originated). The result of the function (the IP address) is then used as the spikearrest "key". 
 
 Here's our function. We place it in a file called `./helpers/volos.js`. 
 
