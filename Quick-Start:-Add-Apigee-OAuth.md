@@ -17,7 +17,7 @@ This topic shows you how to add basic OAuth 2.0 security to the "quick start" ex
 
 There are really three parts to this example: 
 
-* The first is adding OAuth 2.0 security to an API. You do this by configuing custom resources in the Swagger file. 
+* The first is adding OAuth 2.0 security to an API. You do this by configuring custom resources in the Swagger file. 
 
 * The second part is calling an OAuth endpoint to retrieve an access token. In this example, the endpoint is deployed on Apigee Edge. However, you could also use a local Redis implementation. 
 
