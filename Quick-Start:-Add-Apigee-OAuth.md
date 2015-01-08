@@ -298,8 +298,3 @@ This section describes the options you can set when you configure an `oauth2` pr
 * validGrantTypes - The OAuth 2.0 grant types that are valid for this API. They include `client_credentials`, `authorization_code`, `implicit_grant`, and `password`. This setting lets you limit the grant type implementations that the API can use. 
 
 * tokenPaths - The paths used to interact with the authorization server, to request access tokens and authorization tokens, invalidate tokens, and handle refresh tokens.
-
-
-## <a name="related"></a>Related topics
-
-For a more detailed discussion of adding OAuth 2.0 support, see [Adding OAuth 2.0](https://github.com/apigee-127/a127-documentation/wiki/Adding-OAuth).
