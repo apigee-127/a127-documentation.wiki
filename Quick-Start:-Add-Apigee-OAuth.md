@@ -56,7 +56,6 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
    Note: Make sure that your project's `package.json` file includes `volos-oauth-apigee` module in the dependencies list. If you're using the default skeleton project, you don't need to do anything -- the module is already included in `package.json`. 
 
-2. Open `app.js` and uncomment `app.use(express.bodyParser());`.
 3. Open the Swagger editor: `a127 project edit`.
 4. Look for these lines:
 
@@ -110,7 +109,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
         scopes:
           read: "allow read"
         flow: application
-        tokenUrl: https://example.com/accessToken
+        tokenUrl: ignored
     ```
 
 7. Apply the `oauth2` security key to the `get` operation of the `/hello` path, as follows:
@@ -157,8 +156,6 @@ First, verify that the security mechanism is working. Start up the app and try c
     ```
 
 If you added OAuth correctly, the request is rejected because you need to obtain and present an access token in the request header. 
-
->Tip: If you get a message like Cannot POST /accesstoken, be sure that you uncommented app.use(express.bodyParser()) in app.js.
 
 ## <a name="callapi"></a>Obtaining the client credentials
 
@@ -212,7 +209,7 @@ Now, with valid client credentials in hand, you can request an access token from
 
 If everything succeeded, you'll find the access token in the response (sample shown above). 
 
->Note: The route for the token endpoint is `/accesstoken`, which you added as one of the `tokenPaths` in the Swagger file.  
+>Note: The route for the token endpoint is `/accesstoken`, which is added by default as one of the `tokenPaths` in the Swagger file.  
 
 ## <a name="callapi"></a>Call the secure API
 
@@ -249,7 +246,7 @@ The security scheme in this example uses these fields:
     * password -- Specifies the passwod grant type.
     * application -- Specifies the client credentials grant type.
     * accessCode -- Specifies the authorization code grant type.
-* tokenUrl - Used with the password, application, and accessCode flows. Just specify an arbitrary URL.
+* tokenUrl - Used with the password, application, and accessCode flows. Just specify an arbitrary URL. This value is ignored. 
 
 ##<a name="options"></a>OAuth 2.0 service options
 
