@@ -7,6 +7,7 @@ This topic shows you how to add basic OAuth 2.0 security to the "quick start" ex
 * [Before you begin](#beforeyoubegin)
 * [Configuring OAuth 2.0 for your project](#configuring)
 * [Verifying the configuration](#verifyconfig)
+* [Configuring the product for your developer app](#oauth)
 * [Obtaining an access token](#obtainaccesstoken)
 * [Calling the secure API](#callapi)
 * [Security scheme settings](#securitydefs)
@@ -176,7 +177,24 @@ You can also follow these steps to create a new developer app manually, if you d
 
 ![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/dev-app.png)
 
+## <a ref="oauth"></a>Configuring the product for your developer app
+
+**Important:** You must follow the steps described here before you generate an access token. You need to add a "/" resource to the product associated with the developer app where you will obtain the keys to generate an access token.
+
+1. Log on to the Apigee Edge management UI.
+2. Select **Publish > Developer Apps** and open the developer app that contains the Consumer Key and Consumer Secret that you intend to use to generate an access token. 
+3. Click the link to the product that's associated with the app. 
+4. In the Product page, add a "/" resource. 
+    a. Click Edit.
+    b. In the Paths section under Resources, click **+ Custom Resource**.
+    c. Enter "/" as the custom resource (without quotes). 
+    d. Click Save. 
+
+5. Now you can generate an access token. 
+
 ## <a name="obtainaccesstoken"></a>Obtaining an access token
+
+**Important:** See "[If you are using OAuth](#oauth)" for steps you must follow before you generate an access token for your API. 
 
 Now, with valid client credentials in hand, you can request an access token from the token endpoint (on Apigee Edge) as follows (substitute the Consumer ID and Consumer secret values you just obtained for the `client_id` and `client_secret` parameters):
 
@@ -222,6 +240,7 @@ And it returns:
 `Hello, Scott`
 
 If this succeeds, it shows that the access token was accepted, and you've successfully completed the steps for obtaining an access token and securing an API with OAuth 2.0. All through Apigee-127!
+
 
 ## <a name="securitydefs"></a>Security scheme settings
 
