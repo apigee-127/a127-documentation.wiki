@@ -87,11 +87,9 @@ If you apply OAuth security to any of your API endpoints, you must follow the st
 1. Log on to the Apigee Edge management UI.
 2. Select **Publish > Developer Apps** and open the developer app that contains the Consumer Key and Consumer Secret that you intend to use to generate an access token. 
 3. Click the link to the product that's associated with the app. 
-4. In the Product page, add a "/" resource. 
-    a. Click Edit.
-    b. In the Paths section under Resources, click **+ Custom Resource**.
-    c. Enter "/" as the custom resource (without quotes). 
-    d. Click Save. 
-
-5. Now you can generate an access token. 
+4. In the Product page, click **Edit**.
+5. In the Paths section under Resources, click **+ Custom Resource**.
+6. Enter "/" as the custom resource (without quotes). 
+7. Click **Save**. 
+8. Now you can generate an access token. 
 
