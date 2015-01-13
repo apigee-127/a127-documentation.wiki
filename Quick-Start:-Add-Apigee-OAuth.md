@@ -192,7 +192,7 @@ You can also follow these steps to create a new developer app manually, if you d
 
 ## <a name="obtainaccesstoken"></a>Obtaining an access token
 
-**Important:** See "[If you are using OAuth](#oauth)" for steps you must follow before you generate an access token for your API. 
+**Important:** Be sure to follow the steps in "[Configuring the product for your developer app](#oauth)" before you generate an access token for your API. 
 
 Now, with valid client credentials in hand, you can request an access token from the token endpoint (on Apigee Edge) as follows (substitute the Consumer ID and Consumer secret values you just obtained for the `client_id` and `client_secret` parameters):
 
