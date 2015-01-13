@@ -6,6 +6,7 @@
 * [Detailed description](#description)
 * [Test your app on Edge](#test)
 * [Examples](#examples)
+* [If you are using OAuth](#oauth)
 
 ## <a ref="why"></a>Why deploy to Apigee Edge?
 
@@ -22,6 +23,8 @@ To deploy your Apigee-127 project to Apigee Edge you'll need:
 >Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
 
 ## <a ref="basic"></a>Basic steps
+
+**Important:** If you are using OAuth in your API, see "[If you are using OAuth](#oauth)" for steps you must follow before you generate an access token for your API. 
 
 If you do not have one, you must create an Apigee-127 account with your Apigee Edge account information. Enter this command and follow the prompts:
 
@@ -76,4 +79,19 @@ Substitute the name of your organization on Apigee Edge, the name of the environ
 `$ a127 project deploy -m myfile.js`
 
 >Deploys the project to Apigee Edge and configures the main Node.js file to be `myfile.js`.
+
+## <a ref="oauth"></a>If you're using OAuth
+
+If you apply OAuth security to any of your API endpoints, you must follow the steps described here before you generate an access token. You need to add a "/" resource to the product associated with the developer app where you will obtain the keys to generate an access token.
+
+1. Log on to the Apigee Edge management UI.
+2. Select **Publish > Developer Apps** and open the developer app that contains the Consumer Key and Consumer Secret that you intend to use to generate an access token. 
+3. Click the link to the product that's associated with the app. 
+4. In the Product page, add a "/" resource. 
+    a. Click Edit.
+    b. In the Paths section under Resources, click **+ Custom Resource**.
+    c. Enter "/" as the custom resource (without quotes). 
+    d. Click Save. 
+
+5. Now you can generate an access token. 
 
