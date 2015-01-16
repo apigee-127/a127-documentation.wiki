@@ -74,6 +74,28 @@
 * update swagger-tools dep to 0.7.1
 * 0.7.0
 
+### Breaking change
+
+Unfortunately, a breaking change had to be made in version 0.7.0 of this module. The new version requires the configuration to be initialized asynchronously. If you have been using the old version, you may address this is one of two ways:
+
+1) You could pin the version of a127-magic in your package.json to "0.6.x".
+
+But a better solution is...
+
+2) Update to the new initialization recipe in your app.js. It's a simple change that will basically look like this:
+
+```javascript
+    var a127 = require('a127-magic');
+    var app = require('express')();
+
+    a127.init(function(config) {
+      app.use(a127.middleware(config));
+      app.listen(process.env.PORT || 10010);
+    });
+```
+
+(See also: https://github.com/apigee-127/a127/blob/master/project-skeleton/app.js)
+
 
 #### Apigee-127 Dependencies
 
