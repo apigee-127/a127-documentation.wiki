@@ -1,8 +1,8 @@
 ## Release Notes: apigee-127/swagger-converter
 
-### v0.1.0 - 2014-12-15
+ *****## v0.1.0 - 2014-12-15
 
-##### Commits
+#### Commits
 
 * Adjustments to buildParameter function + tests
     >Related to #7
@@ -16,7 +16,7 @@
 * 0.1.0
 
 
-##### Apigee-127 Dependencies
+#### Apigee-127 Dependencies
 
 None
 
