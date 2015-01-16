@@ -74,7 +74,7 @@
 * update swagger-tools dep to 0.7.1
 * 0.7.0
 
-### Breaking change
+#### Breaking change
 
 Unfortunately, a breaking change had to be made in version 0.7.0 of this module. The new version requires the configuration to be initialized asynchronously. If you have been using the old version, you may address this is one of two ways:
 
