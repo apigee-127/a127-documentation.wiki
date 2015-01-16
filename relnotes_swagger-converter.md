@@ -1,8 +1,9 @@
 ## Release Notes: apigee-127/swagger-converter
+ ______
 
- *****## v0.1.0 - 2014-12-15
+### v0.1.0 - 2014-12-15
 
-#### Commits
+##### Commits
 
 * Adjustments to buildParameter function + tests
     >Related to #7
@@ -16,27 +17,27 @@
 * 0.1.0
 
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
 
-## v0.0.5 - 2014-12-11
+### v0.0.5 - 2014-12-11
 
-#### Commits
+##### Commits
 
 * Browserify browser.js
 * 0.0.5
 
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
 
-## v0.0.4 - 2014-12-11
+### v0.0.4 - 2014-12-11
 
-#### Commits
+##### Commits
 
 * Fixed bug in authorization scope converstion
     > Was not carrying over the scope's description
@@ -53,14 +54,14 @@ reported here: https://github.com/apigee-127/swagger-converter/issues/6
 * 0.0.4
 
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
 
-## v0.0.3 - 2014-12-11
+### v0.0.3 - 2014-12-11
 
-#### Commits
+##### Commits
 
 * Make the API Sync
     >Do not resolve/walk/read files
@@ -70,14 +71,14 @@ Fixes #3
 * 0.0.3
 
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
 
-## v0.0.2 - 2014-12-11
+### v0.0.2 - 2014-12-11
 
-#### Commits
+##### Commits
 
 * Add README documents
 * Add License
@@ -99,18 +100,18 @@ Fixed #2
 * 0.0.2
 
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
 
-## v0.0.1 - 2014-12-10
+### v0.0.1 - 2014-12-10
 
-#### Commits
+##### Commits
 
 None
 
-#### Apigee-127 Dependencies
+##### Apigee-127 Dependencies
 
 None
 
