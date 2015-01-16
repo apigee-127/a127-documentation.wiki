@@ -1,6 +1,8 @@
 ## Release Notes: apigee-127/swagger-converter
 
- *****## v0.1.0 - 2014-12-15
+________
+
+## v0.1.0 - 2014-12-15
 
 #### Commits
 
