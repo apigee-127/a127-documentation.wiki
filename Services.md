@@ -37,6 +37,7 @@ The basic flow for using services is:
 
 1. Create an Apigee-127 account: `a127 account create`
 2. Create a service: `a127 service create` (required if you were not prompted to create a service during account creation)
+
 3.Create a project: `a127 project create`
 4. Bind the service to the project: `a127 project bind`
 5. Deploy the project: `a127 project deploy`
