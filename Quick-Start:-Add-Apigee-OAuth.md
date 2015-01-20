@@ -57,6 +57,7 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
    Note: Make sure that your project's `package.json` file includes `volos-oauth-apigee` module in the dependencies list. If you're using the default skeleton project, you don't need to do anything -- the module is already included in `package.json`. 
 
+3. Create a RemoteProxy service and bind it to your project, as explained in "[Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)". 
 3. Open the Swagger editor: `a127 project edit`.
 4. Look for these lines:
 
@@ -71,8 +72,9 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
   ```yaml
   x-a127-config:
-    apigeeProxyKey: &apigeeProxyKey CONFIGURED
-    apigeeProxyUri: &apigeeProxyUri CONFIGURED
+    ## Note: For <RemoteProxyName>, substitute the name of the remote proxy service you created previously. 
+    <RemoteProxyName>.key: &apigeeProxyKey CONFIGURED
+    <RemoteProxyName>.uri: &apigeeProxyUri CONFIGURED
   x-a127-services:
     oauth2:
       provider: volos-oauth-apigee
