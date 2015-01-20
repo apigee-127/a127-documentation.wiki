@@ -28,6 +28,8 @@
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Leverage Usergrid BaaS] [quickstart-usergrid-baas]
 
+* [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
 * Deep dives
 
     * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
