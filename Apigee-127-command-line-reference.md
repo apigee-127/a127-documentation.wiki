@@ -47,13 +47,13 @@ For a list of dependencies and Node.js modules that are relevant to an Apigee-12
 
 Create and manage Apigee 127 projects on your local machine. 
 
-`$ a127 project [options]  [command]`
+`$ a127 project [command]  [options]`
 
 **Examples:**
 
 `$ a127 project create`
 
-`$ a127 project start`
+`$ a127 project start -o`
 
 `$ a127 project deploy`
 
@@ -63,7 +63,7 @@ To print a list of valid options for a command:
 
 **Commands:**
 
-* **create** - Creates a new Apigee 127 skeleton project populated with files from GitHub. See also "New Apigee 127 project structure" below. 
+* **create** - Creates a new Apigee 127 skeleton project populated with files from GitHub. 
 
 * **start** - Runs the main Node.js project file, app.js. The server automatically restarts when you make changes to the project.
 ```bash
@@ -82,14 +82,14 @@ To print a list of valid options for a command:
     Options: 
         -h, --help               output usage information
         -a, --account [account]  use specified account
-        -i, --import-only        import project to provider, but don't deploy (Apigee only)
+        -i, --import-only        (Apigee only) import project to provider, but don't deploy
         -n, --name [name]        override deployment name
         -m, --main [main]        override deployment main file
         -b, --base [path]        override deployment base path (default is /projectName)
+        -u, --upload             (Apigee only) upload node_modules instead of resolving on the server
 ```
 
->Note: When you deploy your project to Apigee Edge, Node.js modules are installed or updated automatically for you on Edge. The command does not upload any files from your local `node_modules` directory. 
-
+>Note: When you deploy your project to Apigee Edge, Node.js modules are installed or updated automatically for you on Edge. The command does not upload any files from your local `node_modules` directory unless the -u option is specified.
 
 * **undeploy** - Undeploys the project from the currently configured cloud platform account.
 ```bash
@@ -99,11 +99,32 @@ To print a list of valid options for a command:
        -n, --name [name]        override deployment name
 ```
 
+* **verify** - Verify that the project configuration is correct with respect to Swagger and other configurations.
+```bash
+   Options: 
+       -h, --help  output usage information
+       -j, --json  output as JSON
+```
+* **open** - Opens the project in a browser. 
+* **logs** - Prints logs for a project.
+* **bind** Binds the project to a service.
+
+Example:
+
+    `a127 project bind RemoteProxy`
+
+* **unbind** Unbinds the project from a service.
+* **bindings** Lists all remote services that are bound to the project
+* **config** - Show all project configuration elements given the current account.
+
 # <a name="a127-account"></a>account
 
-Create and manage deployment provider accounts. Deployment providers are cloud-based platforms where you can deploy your Apigee 127 project. 
+Create and manage deployment provider accounts. If any services are exposed by the account provider, you can choose them during account creation. Deployment providers are:
 
->**Note:** Currently, the only option is deploying to Apigee Edge. Other providers will be added in the future. 
+* **apigee** -- Configured to deploy your project to Apigee Edge. You must have an Edge account, and provide account information when you create a new Apigee-127 account with the `apigee` provider. 
+* **amazon** -- Configured to create a zip file in the `deployments` folder of your Apigee-127 project. You can then upload that zip file to your Amazon account through the Elastic Beanstalk UI.
+* **local** -- Simply specifies that you do not intend to deploy to a cloud provider and that your project is intended to run locally. 
+
 
 `$ a127 account [-options]  [command]  {account_name}`
 
@@ -127,6 +148,7 @@ To print a list of valid options for a command:
     -u, --username [username]          username
     -w, --password [password]          password
     -e, --environment [environment]    environment
+    -n, --noservice                    no create service prompt
     -v, --virtualhosts [virtualhosts]  virtual hosts -- by default "default,secure" is set, giving both http and https support. For http only, set this to default. For https only, set to https. 
 ```
 **Example:**
@@ -140,7 +162,7 @@ To print a list of valid options for a command:
         [?] Password? *********
         [?] Environment? test
 ```
-* **delete** - Deletes the specified account. Information for the account is removed from `~/.a127/accounts`. 
+* **delete** - Deletes the specified account. Information for the account is removed from `~/.a127/accounts`. Warns if you have any services associated with the account that you might also want to delete. 
 ```bash
         $ a127 account delete myaccount
 ```
@@ -165,6 +187,48 @@ To print a list of valid options for a command:
 
 * **deleteValue** -- Deletes a value from the account.  
 
+# <a name="a127-service"></a>service
+
+Create and manage remote services. For an introduction to this feature, see "Understanding services". 
+
+`$ a127 service [-options]  [command]  {service_name}`
+
+**Example:**
+
+`$ a127 service create apigee-remote-service`
+
+To print a list of valid options for a command:
+
+`a127 service [command] -h`
+
+**Commands:**
+
+* **create** - Creates a remote service. 
+
+>Currently, the only available service is RemoteProxy. This service is exposed by accounts that use the `apigee` account provider. For information about this service, see "Understanding services". 
+
+```bash
+    -h, --help                         output usage information
+    -a, --account [account]            use the specified account
+    -t, --type [type]                  create specified service type
+```
+
+**Example:**
+
+```bash
+        $ a127 service create my-remote-proxy
+          [?] Service Type? RemoteProxy
+          Creating service my-remote-proxy from wwitman-1...
+          Service
+          =======
+          done
+```
+* **delete** - Deletes the specified service. Warns if you have any services associated with the account that you might also want to delete. 
+```bash
+        $ a127 account delete myaccount
+```
+* **types** - Lists the types of remote services available for the selected account. Currently, the only type available is RemoteProxy, which is used with `apigee` accounts.
+* **list|ls** - Lists the remote services and accounts with which they are associated.
 
 # <a name="a127-usergrid"></a>usergrid
 
