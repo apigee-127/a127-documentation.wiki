@@ -72,7 +72,11 @@ Now, let's add OAuth security to the API. Most of the configuration work is done
 
   ```yaml
   x-a127-config:
-    ## Note: For <RemoteProxyName>, substitute the name of the remote proxy service you created previously. 
+    ##
+    ## Note: For <RemoteProxyName> below, substitute the name of the 
+    ## remote proxy service you created previously. For example:
+    ## MyRemoteProxyService.key: &apigeeProxyKey CONFIGURED
+    ##
     <RemoteProxyName>.key: &apigeeProxyKey CONFIGURED
     <RemoteProxyName>.uri: &apigeeProxyUri CONFIGURED
   x-a127-services:
