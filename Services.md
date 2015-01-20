@@ -39,7 +39,7 @@ The basic flow for using services is:
 
 2. Create a service: `a127 service create` (required if you were not prompted to create a service during account creation)
 
-3.Create a project: `a127 project create`
+3. Create a project: `a127 project create`
 
 4. Bind the service to the project: `a127 project bind`
 
