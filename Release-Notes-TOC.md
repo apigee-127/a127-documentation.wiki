@@ -4,7 +4,7 @@
 
 On Tuesday, January 20, 2015, we released a new version of A-127.
 
-## New A-127 features
+## New features
 
 #### Remote services 
 
@@ -36,9 +36,9 @@ See the [a127 command-line reference](https://github.com/apigee-127/a127-documen
 * Fixed #289: Update versions of YAML processing libraries
 * Fixed #291: Clone deep path array of error object before sending it to AST Manager
 
-#### swagger-tools
+#### Recent swagger-tools releases
 
-A-127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases supported by a127 0.11
+A-127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases that are supported by a127 0.11
 
 #####v0.7.4
 
