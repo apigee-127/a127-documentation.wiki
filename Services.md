@@ -33,6 +33,8 @@ To see which services are available for the currently selected A-127 account:
 
     `a127 service types`
 
+> Use the a127 command-line tool to create, bind, list, and delete remotes services. For details, see [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
+
 The basic flow for using services is:
 
 1. Create an Apigee-127 account: `a127 account create`
