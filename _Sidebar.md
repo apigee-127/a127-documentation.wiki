@@ -1,5 +1,7 @@
 ###Contents
 
+* [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
+
 * [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
 * [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
@@ -52,7 +54,6 @@
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
 
-* [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
 [quickstart-add-spike-arrest]: https://github.com/apigee-127/a127-documentation/wiki/Spike-Arrest-Quick-Start
