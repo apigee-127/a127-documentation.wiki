@@ -18,6 +18,8 @@ Apigee-127 account providers can expose remote services. For instance, the apige
 
 * New flow for account creation. You are now prompted to create remote services if you wish. 
 
+See the [a127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference) for details. 
+
 #### Latest version of the Swagger Editor
 
 * New "Try this operation" feature lets you execute a request directly from the editor!
