@@ -16,7 +16,9 @@ Apigee-127 account providers can expose remote services. For instance, the apige
 
 * New `project` commands for binding and unbinding remote services to projects.
 
-* New flow for account creation. You are now prompted to create remote services if you wish. 
+* New flow for account creation. You are now prompted to create remote services if you wish. currently, the only available service is RemoteProxy. 
+
+> Note: The `apigee-remote-proxy` is no longer deployed by default. 
 
 See the [a127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference) for details. 
 
