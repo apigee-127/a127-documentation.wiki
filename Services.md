@@ -9,7 +9,7 @@ This topic introduces remote services and explains how to use them in your A-127
 * [Using remote services](#using)
 * [Referencing services in Swagger files](#referencing)
 
-## <a name="whatare"></a>What are remote services
+## <a name="whatare"></a>What are remote services?
 
 Apigee-127 account providers can expose remote services. For instance, the `apigee` account provider currently exposes a RemoteProxy service. This service allows apps to talk to a proxy that is deployed on Apigee Edge that provides OAuth 2.0 endpoints for generating tokens and authorization codes. If you want to use Apigee OAuth, simply bind the RemoteProxy service to your project. 
 
@@ -33,12 +33,18 @@ To see which services are available for the currently selected A-127 account:
 
     `a127 service types`
 
+> Use the a127 command-line tool to create, bind, list, and delete remotes services. For details, see [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
+
 The basic flow for using services is:
 
 1. Create an Apigee-127 account: `a127 account create`
+
 2. Create a service: `a127 service create` (required if you were not prompted to create a service during account creation)
-3.Create a project: `a127 project create`
+
+3. Create a project: `a127 project create`
+
 4. Bind the service to the project: `a127 project bind`
+
 5. Deploy the project: `a127 project deploy`
 
 For details on these a127 commands, see "a127 reference". Or, type `a127 [command] [option] -h` for help. For example, `a127 service create -h`

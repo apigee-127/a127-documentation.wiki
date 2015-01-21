@@ -33,6 +33,8 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
 
+* [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
 * Deep dives
 
     * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
