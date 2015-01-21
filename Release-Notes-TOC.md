@@ -38,7 +38,7 @@ See the [a127 command-line reference](https://github.com/apigee-127/a127-documen
 
 #### swagger-tools
 
-A-127 depends on swagger-tools. Here are release notes for recent swagger-tools releases supported by a127 0.11
+A-127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases supported by a127 0.11
 
 #####v0.7.4
 
