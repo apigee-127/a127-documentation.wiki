@@ -18,7 +18,9 @@ Apigee-127 includes a command-line interface that is most easily used when it is
     Then, before attempting to create a new project, do the following. This step is intended to avoid possible permission conflicts that may occur when you create a project:
 
      ```bash
-        $ sudo npm cache clear OR sudo chown -R $USER ~/.npm
+        $ sudo npm cache clear 
+           -- OR -- 
+        $ sudo chown -R $USER ~/.npm
      ```
 2. Recommended: Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
