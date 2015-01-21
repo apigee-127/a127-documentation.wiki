@@ -92,5 +92,4 @@ A-127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). H
 
 ## Getting help
 
-If you have questions about A127, you can ask them directly on the [Apigee-127 Community Forum]. Individual GitHub projects within A-127 include issue tracking. See the [A-127 help page](https://github.com/apigee-127/a127-documentation/wiki/Help) for details. 
-
+If you have questions about A127, you can ask them directly on the [Apigee-127 Community Forum](https://community.apigee.com). Individual GitHub projects within A-127 include issue tracking. See the [A-127 help page](https://github.com/apigee-127/a127-documentation/wiki/Help) for details. 
