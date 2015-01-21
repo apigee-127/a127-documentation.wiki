@@ -27,7 +27,7 @@ When you delete an account, Apigee-127 asks you if you wish to delete any servic
 
 ## <a name="using"></a>Using remote services
 
-Services are exposed through A-127 accounts. So, the first thing to do is create an account that has exposes one or more services. Then, you can create a new service instance and bind it to an existing A-127 project. 
+Services are exposed through A-127 accounts. So, the first thing to do is create an account that exposes one or more services. Then, you can create a new service instance and bind it to an existing A-127 project. 
 
 To see which services are available for the currently selected A-127 account:
 
