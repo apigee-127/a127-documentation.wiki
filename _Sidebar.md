@@ -52,6 +52,8 @@
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
 
+* [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
+
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
 [quickstart-add-spike-arrest]: https://github.com/apigee-127/a127-documentation/wiki/Spike-Arrest-Quick-Start
 [quickstart-add-path]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-a-New-Path
