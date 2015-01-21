@@ -13,7 +13,7 @@ This topic introduces remote services and explains how to use them in your A-127
 
 Apigee-127 account providers can expose remote services. For instance, the `apigee` account provider currently exposes a RemoteProxy service. This service allows apps to talk to a proxy that is deployed on Apigee Edge that provides OAuth 2.0 endpoints for generating tokens and authorization codes. If you want to use Apigee OAuth, simply bind the RemoteProxy service to your project. 
 
-Once a service is bound to a project, that service will be available no matter where you deploy it. For example, if you deploy your project to an Amazon or Heroku account, can access the service.
+Once a service is bound to a project, that service will be available no matter where you deploy it. For example, if you deploy your project to an Amazon or Heroku account, you can access the service.
 
 Service configuration information is stored in `~/.a127/services`. 
 
