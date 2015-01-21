@@ -1,6 +1,6 @@
 # a127 release notes
 
-## a127 version 0.11
+## v0.11
 
 On Tuesday, January 20, 2015, we released a new version of a127.
 
