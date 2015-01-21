@@ -12,14 +12,14 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 
 1. Use `sudo` to execute the npm command:
 
-	```bash
-    $ sudo npm install -g apigee-127
-	```
+    ```bash
+        $ sudo npm install -g apigee-127
+    ```
     Then, before attempting to create a new project, do the following. This step is intended to avoid possible permission conflicts that may occur when you create a project:
 
-        ```bash
-    $ sudo npm cache clear OR sudo chown -R $USER ~/.npm
-        ```
+     ```bash
+        $ sudo npm cache clear OR sudo chown -R $USER ~/.npm
+     ```
 2. Recommended: Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
 	Once you have configured npm in this manner, open a Terminal window and type the following command:
