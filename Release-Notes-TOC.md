@@ -24,6 +24,8 @@ See the [a127 command-line reference](https://github.com/apigee-127/a127-documen
 
 #### Latest version of the Swagger Editor
 
+The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your Apigee-127 API. This editor is installed with Apigee-127.
+
 * New "Try this operation" feature lets you execute a request directly from the editor!
 
 **Issues Fixed:**
