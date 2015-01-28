@@ -50,23 +50,23 @@ OR --
 
 5. Declare the `apiKeyQuery` service in `x-a127-services`. The `encryptionKey` option is required. This key is used to encrypt/decrypt the credentials.
 
-```yaml
-    x-a127-services:
-      apiKeyQuery:
-          provider: volos-oauth-redis
-          options:
-            encryptionKey: 123456
-```
-
-  OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
-
   ```yaml
-        x-a127-services:
-          apiKeyHeader:
+      x-a127-services:
+        apiKeyQuery:
             provider: volos-oauth-redis
             options:
               encryptionKey: 123456
   ```
+
+    OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
+
+    ```yaml
+          x-a127-services:
+            apiKeyHeader:
+              provider: volos-oauth-redis
+              options:
+                encryptionKey: 123456
+    ```
 
 6. Apply the API key security policy to an API path operation:
 
