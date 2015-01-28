@@ -53,13 +53,13 @@ OR --
 
     OR -- if you want to pass the API key in a header instead of a query param, declare the `in: header` option:
 
-        ```yaml
+    ```yaml
              securityDefinitions:
                apiKeyHeader:
                  type: apiKey
                  name: X-API-KEY
                  in: header
-        ```
+    ```
 
 5. Declare the `apiKeyQuery` service in `x-a127-services`. The `key` and `uri` options are required. The name of the service must match the name in specified in the `securityDefinitions` section (described in the previous step). In this case, it is `apiKeyQuery`:
 
