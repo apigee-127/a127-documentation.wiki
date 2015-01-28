@@ -117,7 +117,11 @@ OR --
 
 ## Call the API
 
-Using a valid client ID, call the API like this, passing the API key in a query parameter. 
+Start your a127 project:
+
+`a127 project start` 
+
+Then, using a valid client ID, call the API like this, passing the API key in a query parameter. 
 
 >Note: For testing purposes, any valid client ID obtained from a developer app on Apigee Edge will work. You can obtain a client ID from a developer app in the Apigee Edge UI or via an Edge API. Or you can use the client ID that was returned when you created the RemoteProxy service. 
 
