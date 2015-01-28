@@ -8,7 +8,7 @@ API keys are used to validate that an API call is being made from a registered c
 
 For API key security, a127 relies on either the `a127-oauth-apigee` or `a127-oauth-redis` provider. This topic explains how to use the Apigee provider. To read about the Redis provider, see [Using API key authentication with the Redis provider](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-redis).
 
-The Apigee provider is a good choice if you want to deploy your API to Apigee Edge. The Redis provider works for locally deployed projects, and require access to a Redis database instance. 
+The Apigee provider is a good choice if you want to deploy your API to Apigee Edge. With the Apigee provider, you can also run your API locally. The Redis provider works for locally deployed projects, and require access to a Redis database instance. 
 
 With API key security enabled, your API must be called with a valid API key. Depending on your configuration, it can be passed in a query param or a header. For example:
 
