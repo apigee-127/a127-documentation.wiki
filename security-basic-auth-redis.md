@@ -43,22 +43,22 @@ With basic auth enabled, your API must be called with a valid username/password 
 
 4. Implement the helper to validates the user credentials.
 
-Note that the service declaration includes the `passwordCheck` helper function. The function must be implemented in a file called `helper.js`, located in `./api/helpers/helper.js`. To learn more about helper functions, see [Understanding helper functions(https://github.com/apigee-127/a127-documentation/wiki/Helper-functions).
+  Note that the service declaration includes the `passwordCheck` helper function. The function must be implemented in a file called `helper.js`, located in `./api/helpers/helper.js`. To learn more about helper functions, see [Understanding helper functions(https://github.com/apigee-127/a127-documentation/wiki/Helper-functions).
 
-Here's a sample helper. A real implementation might call on an authentication service, like LDAP, to perform the validation. This function is obviously for demo purposes only. The key is that whenever a path that is protected with basic auth security is called, this function will be executed to check the credentials that are passed in the request, as we'll see shortly.
+  Here's a sample helper. A real implementation might call on an authentication service, like LDAP, to perform the validation. This function is obviously for demo purposes only. The key is that whenever a path that is protected with basic auth security is called, this function will be executed to check the credentials that are passed in the request, as we'll see shortly.
 
-```javascript
-       'use strict';
+  ```javascript
+         'use strict';
 
-        module.exports = {
-          passwordCheck: passwordCheck,
-        };
+          module.exports = {
+            passwordCheck: passwordCheck,
+          };
 
-        fuction passwordCheck(username, password, cb) {
-          var passwordOk = (username === 'scott' && password === 'apigee');
-          cb(null, passwordOk);
-        }
-```
+          fuction passwordCheck(username, password, cb) {
+            var passwordOk = (username === 'scott' && password === 'apigee');
+            cb(null, passwordOk);
+          }
+  ```
 
 5. Apply the `basic` security policy to an API path operation. You can apply the policy to one or more paths:
 
