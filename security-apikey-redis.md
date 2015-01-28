@@ -38,14 +38,14 @@ OR --
             in: query
     ```
 
-OR -- if you want to pass the API key in a header instead of a query param, declare the `in: header` option:
+    OR -- if you want to pass the API key in a header instead of a query param, declare the `in: header` option:
 
     ```yaml
-        securityDefinitions:
-          apiKeyHeader:
-            type: apiKey
-            name: X-API-KEY
-            in: header
+            securityDefinitions:
+              apiKeyHeader:
+                type: apiKey
+                name: X-API-KEY
+                in: header
     ```
 
 5. Declare the `apiKeyQuery` service in `x-a127-services`. The `encryptionKey` option is required. This key is used to encrypt/decrypt the credentials.
@@ -58,15 +58,15 @@ OR -- if you want to pass the API key in a header instead of a query param, decl
             encryptionKey: 123456
 ```
 
-OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
+  OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
 
-```yaml
-    x-a127-services:
-      apiKeyHeader:
-        provider: volos-oauth-redis
-        options:
-          encryptionKey: 123456
-```
+  ```yaml
+        x-a127-services:
+          apiKeyHeader:
+            provider: volos-oauth-redis
+            options:
+              encryptionKey: 123456
+  ```
 
 6. Apply the API key security policy to an API path operation:
 
@@ -84,21 +84,21 @@ OR -- if you are passing the key in a header, and you defined a service called `
                 - apiKeyQuery: []
    ```
 
-OR -- if you delcared an API key header service:
- 
-   ```yaml
-      paths:
-          /hello:
-            # binds a127 app logic to a route
-            x-swagger-router-controller: hello_world
-            x-a127-apply: {}
-            get:
-              description: Returns 'Hello' to the caller
-              # used as the method name of the controller
-              operationId: hello
-              security:
-                - apiKeyHeader: []
-   ```
+  OR -- if you delcared an API key header service:
+   
+     ```yaml
+        paths:
+            /hello:
+              # binds a127 app logic to a route
+              x-swagger-router-controller: hello_world
+              x-a127-apply: {}
+              get:
+                description: Returns 'Hello' to the caller
+                # used as the method name of the controller
+                operationId: hello
+                security:
+                  - apiKeyHeader: []
+     ```
 
 8. Start the Redis database. You can use a shell script like this to start Redis:
 
