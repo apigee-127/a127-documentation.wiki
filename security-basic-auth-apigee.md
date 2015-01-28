@@ -66,10 +66,10 @@ With basic auth enabled, your API must be called with a valid username/password 
          'use strict';
 
           module.exports = {
-            passwordCheck: passwordCheck,
+            passwordCheck: passwordCheck
           };
 
-          fuction passwordCheck(username, password, cb) {
+          function passwordCheck(username, password, cb) {
             var passwordOk = (username === 'scott' && password === 'apigee');
             cb(null, passwordOk);
           }
@@ -101,5 +101,5 @@ To try out this example, use a Base-64 encoder and encode the username:password 
 
 `curl 'http://127.0.0.1:10010/hello?name=Scott' -H 'Authorization: Basic c2NvdHQ6YXBpZ2Vl'`
 
-The call succeeds because the credentials passed in the header match the username/password checked in the helper function.  Substitute different credentials, and the API returns a security error. 
+The call succeeds because the credentials passed in the header match the username/password checked in the helper function.  Substitute different credentials, and the API returns an error. 
 
