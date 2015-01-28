@@ -120,7 +120,7 @@ The API key is a uniquely identifies a client app that is registered with an aut
 
 You can then use that `key` value for the API key in API calls. 
 
-For details on using the Volos.js API, see [](https://github.com/apigee-127/volos/tree/master/oauth/common).
+For details on using the Volos.js API, see [volos-oauth-common module](https://github.com/apigee-127/volos/tree/master/oauth/common).
 
 ## Call the API
 
