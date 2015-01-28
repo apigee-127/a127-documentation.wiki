@@ -41,7 +41,7 @@ With basic auth enabled, your API must be called with a valid username/password 
                 function: passwordCheck
    ```
 
-4. Implement the helper to validates the user credentials.
+4. Implement the helper to validate the user credentials.
 
   Note that the service declaration includes the `passwordCheck` helper function. The function must be implemented in a file called `helper.js`, located in `./api/helpers/helper.js`. To learn more about helper functions, see [Understanding helper functions(https://github.com/apigee-127/a127-documentation/wiki/Helper-functions).
 
@@ -76,7 +76,7 @@ With basic auth enabled, your API must be called with a valid username/password 
                 - basic: []
    ```
 
-6. Start the Redis database. You can use a shell script like this to start Redis:
+6. Start the Redis database. You can use a shell script like this to download and start Redis:
 
 ```sh
     #!/bin/bash  
