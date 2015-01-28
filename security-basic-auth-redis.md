@@ -54,7 +54,7 @@ With basic auth enabled, your API must be called with a valid username/password 
             passwordCheck: passwordCheck,
           };
 
-          fuction passwordCheck(username, password, cb) {
+          function passwordCheck(username, password, cb) {
             var passwordOk = (username === 'scott' && password === 'apigee');
             cb(null, passwordOk);
           }
