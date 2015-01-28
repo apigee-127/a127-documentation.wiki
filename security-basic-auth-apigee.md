@@ -4,7 +4,7 @@ This topic explains how to implement basic authentication in an a127 API using t
 
 ## About basic auth security
 
-For basic auth, a127 relies on either the `a127-oauth-apigee` or `a127-oauth-redis` provider. This topic explains how to use the Apigee provider. To read about the Redis provider, see [Using basic authentication with the Redis provider](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis)..
+For basic auth, a127 relies on either the `a127-oauth-apigee` or `a127-oauth-redis` provider. This topic explains how to use the Apigee provider. To read about the Redis provider, see [Using basic authentication with the Redis provider](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis).
 
 The Apigee provider is a good choice if you want to deploy your API to Apigee Edge. The Redis provider works for locally deployed projects, and require access to a Redis database instance. 
 
@@ -42,9 +42,7 @@ With basic auth enabled, your API must be called with a valid username/password 
             type: basic
     ```
 
-5. Declare a service called `basic` (or any other name you choose) in `x-a127-services`. The name of the service must match the name in specified in the `securityDefinitions` section (described in the previous step). 
-
-> Apigee provider only: The `key` and `uri` options are required. 
+5. Declare a service called `basic` (or any other name you choose) in `x-a127-services`. The name of the service must match the name in specified in the `securityDefinitions` section (described in the previous step). The `key` and `uri` options are required. 
 
     ```yaml
        x-a127-services:
@@ -60,22 +58,22 @@ With basic auth enabled, your API must be called with a valid username/password 
 
 6. Implement the helper to validate the user credentials.
 
-Note that the service declaration includes the `passwordCheck` helper function. The function must be implemented in a file called `helper.js`, located in `./api/helpers/helper.js`. To learn more about helper functions, see [Understanding helper functions(https://github.com/apigee-127/a127-documentation/wiki/Helper-functions).
+  Note that the service declaration includes the `passwordCheck` helper function. The function must be implemented in a file called `helper.js`, located in `./api/helpers/helper.js`. To learn more about helper functions, see [Understanding helper functions(https://github.com/apigee-127/a127-documentation/wiki/Helper-functions).
 
-Here's a sample helper. A real implementation might call on an authentication service, like LDAP, to perform the validation. This function is obviously for demo purposes only. The key is that whenever a path that is protected with basic auth security is called, this function will be executed to check the credentials that are passed in the request, as we'll see shortly.
+  Here's a sample helper. A real implementation might call on an authentication service, like LDAP, to perform the validation. This function is obviously for demo purposes only. The key is that whenever a path that is protected with basic auth security is called, this function will be executed to check the credentials that are passed in the request, as we'll see shortly.
 
-```javascript
-       'use strict';
+  ```javascript
+         'use strict';
 
-        module.exports = {
-          passwordCheck: passwordCheck,
-        };
+          module.exports = {
+            passwordCheck: passwordCheck,
+          };
 
-        fuction passwordCheck(username, password, cb) {
-          var passwordOk = (username === 'scott' && password === 'apigee');
-          cb(null, passwordOk);
-        }
-```
+          fuction passwordCheck(username, password, cb) {
+            var passwordOk = (username === 'scott' && password === 'apigee');
+            cb(null, passwordOk);
+          }
+  ```
 
 7. Apply the `basic` security policy to an API path operation. You can apply the policy to one or more paths:
 
