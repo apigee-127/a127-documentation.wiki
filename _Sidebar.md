@@ -22,15 +22,15 @@
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
 
-* [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+* [About Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
-* [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
+* [About Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
 
 * [Anatomy of a Path] [quickstart-add-path]
 
-* [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+* [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
 
-* [Understanding helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
+* [Using helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
 
 * [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
 
