@@ -36,6 +36,7 @@
 
 * Security 
 
+    * [OAuth 2.0 with Apigee](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
     * [API key authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-apigee)
     * [API key authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-redis)
     * [Basic authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-apigee)
