@@ -18,14 +18,15 @@
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
-    * [Anatomy of a Path] [quickstart-add-path]
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
-    * [Leverage Usergrid BaaS] [quickstart-usergrid-baas]
+    * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
 
 * [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
 * [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
+
+* [Anatomy of a Path] [quickstart-add-path]
 
 * [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
 
