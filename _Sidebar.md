@@ -41,17 +41,17 @@
     * [Basic authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-apigee)
     * [Basic authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis)
 
+* Deep dives
+
+    * [Project overview](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+    * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
+    * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
+
 * Reference
 
     * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
     * [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
     * [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
-
-* Deep dives
-
-    * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
-    * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
-    * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
