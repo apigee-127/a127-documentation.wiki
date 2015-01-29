@@ -8,54 +8,65 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 
 * [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
-* [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
+* Installation and configuration
 
-* [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+    * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
+    * [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
+    * [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
+    * [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
 
-* [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
-
-* [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
-
-* [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
-
-* [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
-
-* [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
-
-* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
-
+* Quick start
+    * [Hello, world!](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
     * [Add a Quota] [quickstart-add-qouta]
     * [Add Spike Arrest][quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
     * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
-    * [Anatomy of a Path] [quickstart-add-path]
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
+    * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
 
-* [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+* [About Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
 
-* Deep dives
+* [About Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
 
-    * [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
-    * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
-    * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
+* [Anatomy of a Path] [quickstart-add-path]
 
-* [Understanding helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
+* [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
+* [Using helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
 
 * [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
 
-* [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
+* Security 
 
-* [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+    * [API key authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-apigee)
+    * [API key authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-redis)
+    * [Basic authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-apigee)
+    * [Basic authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis)
 
-* [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
+* Deep dives
 
-* [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
+    * [Project overview](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
+    * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
+    * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
+
+* Reference
+
+    * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
+    * [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+    * [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
 
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
+
+* Related resources
+
+    * [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
+
+    * [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
+
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
 [quickstart-add-spike-arrest]: https://github.com/apigee-127/a127-documentation/wiki/Spike-Arrest-Quick-Start
@@ -68,3 +79,4 @@ Apigee-127 is toolkit for modeling & building rich, enterprise-class APIs in Nod
 [quickstart-deploy-beanstalk]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-EB
 [quickstart-add-oauth-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth
 [quickstart-add-analytics-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics
+[quickstart-usergrid-baas]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Download-and-Start-Usergrid
