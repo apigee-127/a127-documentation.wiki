@@ -43,9 +43,7 @@
 * Reference
 
     * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
-
     * [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
-
     * [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
 
 * Deep dives
