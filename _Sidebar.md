@@ -4,22 +4,15 @@
 
 * [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
-* [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
+* Installation and configuration
 
-* [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+    * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
+    * [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
+    * [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
+    * [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
 
-* [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
-
-* [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
-
-* [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
-
-* [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
-
-* [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
-
-* [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
-
+* Quick start
+    * [Hello, world!](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
     * [Add a Quota] [quickstart-add-qouta]
     * [Add Spike Arrest][quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
@@ -30,7 +23,30 @@
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Leverage Usergrid BaaS] [quickstart-usergrid-baas]
 
+* [Understanding Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+
+* [Understanding Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
+
 * [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
+* [Understanding helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
+
+* [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
+
+* Security 
+
+    * [API key authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-apigee)
+    * [API key authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-redis)
+    * [Basic authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-apigee)
+    * [Basic authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis)
+
+* Reference
+
+    * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
+
+    * [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+
+    * [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
 
 * Deep dives
 
@@ -38,21 +54,15 @@
     * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
     * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
-* [Understanding helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
-
-* [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
-
-* [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
-
-* [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
-
-* [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
-
-* [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
-
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
 * [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
+
+* Related resources
+
+    * [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
+
+    * [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
 
 
 [quickstart-add-qouta]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota
