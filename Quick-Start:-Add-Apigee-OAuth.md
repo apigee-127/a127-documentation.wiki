@@ -166,12 +166,9 @@ If you added OAuth correctly, the request is rejected because you need to obtain
 
 ## <a name="callapi"></a>Obtaining the client credentials
 
-The simplest way to get a usable set of client credentials is from the default developer app that is provisioned with each new Apigee Edge organization:
+One way to get a useable set of client credentials is from the developer app that was created you created the RemoteProxy service. Just log in to Edge and go to Publish > Developer Apps, and look for the app with the same name as the RemoteProxy service you created. Open the app in the UI, and click "Show" to show the Consumer Key and Consumer Secret values. 
 
-1. Log in to your Apigee Edge account. 
-2. From the main menu, select **Publish > Developer Apps**.
-3. In the list of apps, locate the one called **Test App**. 
-4. In the Test App page, locate the Test App Product and click **Show** next to the Consumer Key and Consumer Secret fields. 
+Another way to get a usable set of client credentials is from the default developer app that is provisioned with each new Apigee Edge organization. Again, you can go to Publish > Developer Apps, and look for the app called "Test App". Click Show to show the Consumer Key and Consumer Secret values. 
 
 You can also follow these steps to create a new developer app manually, if you do not wish to use Test App:
 
