@@ -250,7 +250,7 @@ In this case, the entire "oauth" object from the config file is substituted into
                 key: xyz123
                 uri: 'http://example.com'
 
-## <a name="examples"></a>Configuring aribtrary values
+## <a name="arbitrary"></a>Configuring arbitrary values
 
 In the previous examples, we used the flexible a127 config system to replace values specific to Volos.js-based policies. For example, we replaced key/parameter values for the cache policy and the provider for an OAuth policy. 
 
@@ -279,7 +279,7 @@ Now, you can reference use `foovalue` to replace any arbitrary value in the Swag
 
 As explained in previous examples, you aren't limited to replacing just strings. You can also configure and replace complex objects. 
 
-## <a name="examples"></a>Accessing configured values in your Node.js app
+## <a name="accessing"></a>Accessing configured values in your Node.js app
 
 You can access configured values in your project's `app.js` source file, like this: 
 
