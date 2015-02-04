@@ -9,6 +9,8 @@ Through a set of hierarchical configuration files, and a strict precedence order
 * [Location of configuration files](#location)
 * [Configuration file precedence](#precedence)
 * [Setting config values in your account](#settingvalues)
+* [Configuring arbitrary values](#arbitrary)
+* [Accessing configured values in your Node.js app](#accessing)
 * [More examples](#examples) 
 
 ## <a name="about"></a>About Apigee-127 configuration
@@ -68,19 +70,89 @@ The key/value pairs are read by Apigee-127 and used to replace anchors in the Sw
 
 ### <a name="secrets"></a>Apigee-127 account
 
-You can add key/value pairs to an Apigee-127 account with the `a127 account setValue key value` command (see [Setting config values in your account](#settingvalues) for details). When you start or deploy a project, the values configured for the currently active account are processed and substituted in corresponding anchors in the Swagger file. For example, if this key/value appears in your account:
+You create an a127 account with the `a127 account create` command. At that time, you specify which account provider you wish to use (amazon, apigee, or local are the current choices). 
 
-    foo:bar
+Account values are, by default, stored in `~/.a127/accounts` as a JSON object. For example, here is the configuration for an Apigee account. It includes information needed by the API to interact with certain Apigee Edge features. For example, the `volos-management-apigee` module requires the username, password, and organization to perform functions like creating developers and developer apps on Apigee Edge. 
 
-It can be referenced in Swagger in the `x-a127-config` extension like this:
+```json
+  {
+    "accounts": {
+        "wwitman-01": {
+            "baseuri": "https://api.enterprise.apigee.com",
+            "organization": "docs",
+            "username": "wwitman@apigee.com",
+            "password": "mypassword",
+            "environment": "prod",
+            "virtualhosts": "default,secure",
+            "provider": "apigee"
+        }
+    },
+    "selected": "wwitman-01"
+}
+```
 
+When you start a project with `a127 project start`, values from this configuration file are put into your project's `./config/.a127_secrets` file. 
+
+>Note: There's never any reason to edit this file; it is recreated each time you restart your project. This data is saved with your project so that it is available to the project wherever it's deployed. 
+
+When you start or deploy a project, the values configured for the currently selected account are processed and substituted in corresponding anchors that are configured in your Swagger.yaml file's `x-a127-config` section. 
+
+Let's look at an example. Below, the values for `organization`, `username`, and `password` come directly from the account (an account created with the Apigee provider). The other two values, `myremoteproxy678.key` and `myremoteproxy678.uri`, come from the `default.yaml` config file. 
+
+  ```yaml
      x-a127-config:
-        foo: &fooAnchor DEFAULT-VALUE
+        myremoteproxy678.key: &apigeeProxyKey CONFIGURED
+        myremoteproxy678.uri: &apigeeProxyUri CONFIGURED
+        organization: &organization CONFIGURED
+        username: &username CONFIGURED
+        password: &password CONFIGURED
+  ```
 
-    options:
-        somekey: *fooAnchor
+How are these values used? 
 
-At load-time, the "somekey" element receives the value "bar". 
+The `key` and `uri` values are required by the OAuth 2.0 provider, and are specified in the OAuth declaration under `x-volos-resources`. These values are required by the `volos-oauth-apigee` module. 
+
+```yaml
+    x-volos-resources:
+      oauth2:
+          provider: volos-oauth-apigee
+          options:
+            tokenLifetime: 300000
+            key: *apigeeProxyKey
+            uri: *apigeeProxyUri
+            validGrantTypes:
+              - client_credentials
+              - authorization_code
+              - implicit_grant
+              - password
+            passwordCheck:
+              helper: volos
+              function: passwordCheck
+            tokenPaths:  # These will be added to your paths section for you
+              authorize: /authorize
+              token: /accesstoken
+              invalidate: /invalidate
+              refresh: /refresh
+
+```
+
+The organization, username, and password values are required if you use the `apigee-volos-management` module. For example:
+
+```yaml
+    x-volos-resources:
+      management:
+        provider: volos-management-apigee
+        options:
+          organization: *organization
+          user: *username
+          password: *password
+```
+
+When you start the project, the values in the `a127-config` section are substituted in the `x-volos-resources` configurations. 
+
+`organization: &organization CONFIGURED`
+is plugged into:
+`organization: *organization`
 
 ### <a name="default"></a>config/default.yaml
 
@@ -145,18 +217,8 @@ The Volos.js provider is replaced by the "cacheProvider" key in the config file 
 
 In this case, note that the `volos-cache-memory` provider is the default. Be sure to include any potential modules required by the resolved provider in the project's `package.json`. 
 
-### Example 2: Replacing a controller
 
-Here, the controller is set based on a configured value:
-
-    x-a127-config:
-      twitterController: &twitterController twitter # replaced by "twitterController" in config
-    paths:
-      /twitter:
-        x-swagger-router-controller: *twitterController
-
-
-### <a name="replacedec"></a>Example 3: Replacing an entire declaration
+### <a name="replacedec"></a>Example 2: Replacing an entire declaration
 
 The `x-a127-config` extension also allows for complex objects in the configuration file to be "aliased" in the Swagger file. 
 
@@ -188,8 +250,59 @@ In this case, the entire "oauth" object from the config file is substituted into
                 key: xyz123
                 uri: 'http://example.com'
 
+## <a name="examples"></a>Configuring aribtrary values
 
+In the previous examples, we used the flexible a127 config system to replace values specific to Volos.js-based policies. For example, we replaced key/parameter values for the cache policy and the provider for an OAuth policy. 
 
+But, you can use a127 config to replace **any** arbitrary values in the `swagger.yaml` file (not just values related to Volos modules like caching or OAuth). Let's say you want to control which path is called depending on whether your project runs locally or is deployed to Apigee Edge.
+
+Let's configure a variable `foo` with value `bar` in `./config/default.yaml`.
+
+```yaml
+    foo: "bar"
+```
+
+Then, declare the configured value in your Swagger file's `x-a127-config` section, like this:
+
+```yaml
+  x-a127-config:
+    foo: &foovalue SOMEDEFAULT   # default value 
+```
+
+Now, you can reference use `foovalue` to replace any arbitrary value in the Swagger. Here, we make the value of a controller variable. In this example, when the /hello_config path is called, it will execute a controller file called `bar`:
+
+```yaml
+    /hello_config:
+      # binds a127 app logic to a route
+      x-swagger-router-controller: *foovalue 
+```
+
+As explained in previous examples, you aren't limited to replacing just strings. You can also configure and replace complex objects. 
+
+## <a name="examples"></a>Accessing configured values in your Node.js app
+
+You can access configured values in your project's `app.js` source file, like this: 
+
+```javascript
+    'use strict';
+
+    var a127 = require('a127-magic');
+    var express = require('express');
+    var app = express();
+
+    module.exports = app; // for testing
+
+    a127.init(function(config) {
+      app.use(a127.middleware(config));
+
+      var myConfig = config['foo'];
+      console.log("Configured value: " + myConfig);
+
+      app.listen(process.env.PORT || 10010);
+      console.log('try this:\ncurl http://127.0.0.1:10010/hello?name=Scott');
+    });
+
+```
 
 
 
