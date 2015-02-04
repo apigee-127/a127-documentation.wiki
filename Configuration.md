@@ -254,7 +254,7 @@ In this case, the entire "oauth" object from the config file is substituted into
 
 In the previous examples, we used the flexible a127 config system to replace values specific to Volos.js-based policies. For example, we replaced key/parameter values for the cache policy and the provider for an OAuth policy. 
 
-But, you can use a127 config to replace **any** arbitrary values in the `swagger.yaml` file (not just values related to Volos modules like caching or OAuth). Let's say you want to control which path is called depending on whether your project runs locally or is deployed to Apigee Edge.
+But, you can use a127 config to replace **any** arbitrary values in the `swagger.yaml` file (not just values related to Volos modules like caching or OAuth). For example, you might want to use configuration to set a value depending on whether the project is deployed to Apigee Edge or is running locally. 
 
 Let's configure a variable `foo` with value `bar` in `./config/default.yaml`.
 
@@ -269,7 +269,7 @@ Then, declare the configured value in your Swagger file's `x-a127-config` sectio
     foo: &foovalue SOMEDEFAULT   # default value 
 ```
 
-Now, you can reference use `foovalue` to replace any arbitrary value in the Swagger. Here, we make the value of a controller variable. In this example, when the /hello_config path is called, it will execute a controller file called `bar`:
+Now, you can use `foovalue` to replace any arbitrary value in the Swagger file. Here, we make the value of a controller variable. In this example, when the `/hello_config` path is called, it will execute a controller file called `bar`. It's a simple replacement made when the Swagger is processed:
 
 ```yaml
     /hello_config:
