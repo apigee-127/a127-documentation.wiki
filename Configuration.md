@@ -12,6 +12,7 @@ Through a set of hierarchical configuration files, and a strict precedence order
 * [Configuring arbitrary values](#arbitrary)
 * [Accessing configured values in your Node.js app](#accessing)
 * [More examples](#examples) 
+* [Concealing your Apigee account password](#password)
 
 ## <a name="about"></a>About Apigee-127 configuration
 
@@ -304,7 +305,7 @@ You can access configured values in your project's `app.js` source file, like th
 
 ```
 
-## Concealing the account password
+## <a name="password"></a>Concealing your Apigee account password
 
 When you create an a127 account and specify the "apigee" provider, you are required to provide your Apigee Edge account information, including password. 
 
