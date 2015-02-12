@@ -1,16 +1,16 @@
-# What is Apigee 127?
+# What is Apigee-127?
 
-Apigee 127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
+Apigee-127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
 
 In this topic, we'll introduce the parts of Apigee-127 and discuss it's unique model-first approach to API development. 
 
 * [Quick overview](#overview)
-* [The Model-first Apigee 127 programming approach](#programming_model)
+* [The Model-first Apigee-127 programming approach](#programming_model)
 * [Learn from working code samples](#samplescode)
 * [Watch Apigee-127 videos](#videos)
 * [Get help](#gethelp)
 
-## <a name="overview"></a>Quick overview of Apigee 127
+## <a name="overview"></a>Quick overview of Apigee-127
 
 Apigee-127 lets you model, build, and test your API model **first** in the intuitive, interactive Swagger editor. When you're happy with your design, you can focus on writing custom controller code (in Node.js) for each of your APIs operations. 
 
@@ -33,7 +33,7 @@ These are the main parts of Apigee-127.
                   ttl: 60000
     ```
 
-* [Apigee 127 Command-Line Interface] [a127-cli] for managing project lifecycle. Create and start projects, manage Apigee-127 accounts, deploy projects, and more. For example, to create a new project:
+* [Apigee-127 Command-Line Interface] [a127-cli] for managing project lifecycle. Create and start projects, manage Apigee-127 accounts, deploy projects, and more. For example, to create a new project:
 
     `a127 project create`
 
@@ -41,16 +41,16 @@ These are the main parts of Apigee-127.
 
 * A Node.js version of [apigeetool] [apigeetool-github] for deploying your application to Apigee Edge
 
-## <a name="programming_model"></a>The Model-first Apigee 127 programming approach
+## <a name="programming_model"></a>The Model-first Apigee-127 programming approach
 
-The focus of Apigee 127 is using a standard model for building APIs.  From this standard model, Apigee 127 middleware can infer a lot from your API, such as:
+The focus of Apigee-127 is using a standard model for building APIs.  From this standard model, Apigee-127 middleware can infer a lot from your API, such as:
 
 * What type of resources are needed to make it run
 * What authorization scopes should be applied to which paths?
 
-Combining the Node.js `swagger-tools` and Volos.js middleware modules, Apigee 127 enables you to quickly build robust, high quality APIs by offloading a lot of the work needed to do so.  From the Swagger 2.0 model, Apigee 127 creates the server-side flows and middleware specified in the Swagger specification, leaving the core logic of the API up to API developers.
+Combining the Node.js `swagger-tools` and Volos.js middleware modules, Apigee-127 enables you to quickly build robust, high quality APIs by offloading a lot of the work needed to do so.  From the Swagger 2.0 model, Apigee-127 creates the server-side flows and middleware specified in the Swagger specification, leaving the core logic of the API up to API developers.
 
-The programming flow for an Apigee 127 project looks like this:
+The programming flow for an Apigee-127 project looks like this:
 
 ![Alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/programming-model.png)
 
@@ -138,7 +138,7 @@ and add OAuth 2.0 security to individual paths:
 
    ```
 
-* Behind the scenes, Apigee 127 wires up your app, routing HTTP requests to specific Node.js controller files. 
+* Behind the scenes, Apigee-127 wires up your app, routing HTTP requests to specific Node.js controller files. 
 
 * At runtime the `swagger-router` will validate & authorize the request before sending it to the `hello` operation of the `hello_world` controller which is found in `{project_home}/api/controllers/hello_world.js`.  By default the swagger-router looks for controllers in `[project_home]/api/controllers` but this can be overridden in the project.
 
