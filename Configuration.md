@@ -309,7 +309,7 @@ You can access configured values in your project's `app.js` source file, like th
 
 When you create an a127 account and specify the "apigee" provider, you are required to provide your Apigee Edge account information, including password. 
 
-When you start an a127 project, your Apigee account information is stored in the project config file `./config/.a127_secrets`. By default, your password is omitted. The values in this file are available to your project through the configuration system:
+When you start an a127 project, your Apigee account information is stored in the project config file `./config/.a127_secrets`. The values in this file are available to your project through the configuration system:
 
 ```yaml
     baseuri: 'https://api.enterprise.apigee.com'
@@ -324,7 +324,7 @@ When you start an a127 project, your Apigee account information is stored in the
        mock: null
 ```
 
-If your project uses the Volos.js management API to interact with Apigee Edge, a user, password, and organization are required parameters, and you can access them in your a127 code. You can find docs on this API in the [apigee127/volos](https://github.com/apigee-127/volos/tree/master/management/common) project on GitHub.
+Note that by default, your password is omitted from this file. However, if your project uses the Volos.js management API to interact with Apigee Edge, a user, password, and organization are required parameters, and you can access them in your a127 code. You can find docs on this API in the [apigee127/volos](https://github.com/apigee-127/volos/tree/master/management/common) project on GitHub.
 
 To override the default and store the password in `.a127_secrets`, set the `includePasswordInSecrets` parameter to `true` in one of your configuration files (like `./config/default.yaml`). 
 
@@ -335,6 +335,5 @@ In many cases, there is no need to store this password with your project.
 Important: Open ./config/default.yaml. Notice that it has one configuration setting in it:
 `includePasswordInSecrets: true`
 This setting is false by default. When set to true, the password that you specified when you created your a127 account is stored in ./config/.a127_secrets. This file is generated each time you start your a127 project, and the values in it are available to your project through the configuration system. To use the Management API, a user, password, and organization are required parameters, and in this implementation, they are obtained automatically from this configuration system.
-
 
 
