@@ -10,7 +10,7 @@ Through a set of hierarchical configuration files, and a strict precedence order
 * [Configuration file precedence](#precedence)
 * [Setting config values in your account](#settingvalues)
 * [Configuring arbitrary values](#arbitrary)
-* [Accessing configured values in your Node.js app](#accessing)
+* [Accessing configuration values programmatically](#accessing)
 * [More examples](#examples) 
 * [Concealing your Apigee account password](#password)
 
@@ -280,9 +280,24 @@ Now, you can use `foovalue` to replace any arbitrary value in the Swagger file. 
 
 As explained in previous examples, you aren't limited to replacing just strings. You can also configure and replace complex objects. 
 
-## <a name="accessing"></a>Accessing configured values in your Node.js app
+## <a name="accessing"></a>Accessing configuration values programmatically
 
-You can access configured values in your project's `app.js` source file, like this: 
+You can access configuration values programmatically in your project's main Node.js file (app.js) and in controller and helper functions. This section explains the basic patterns. 
+
+You can access values that are set in a configuration file in your project's main `app.js` source file. Let's say you have this value defined in the project's `./config/default.yaml` file:
+
+```yaml
+    aValueFromConfig: "foo"
+```
+
+Then, this config definition in your `swagger.yaml` grabs the value from the `default.yaml` file and puts it in a variable, which can be used later in the Swagger file:
+
+```yaml
+   x-a127-config:
+      aValueFromConfig: &myVariableName "A Default Value"
+```
+
+However, you can also retrieve that configured value in your project's main application file from the `config` object, like this:
 
 ```javascript
     'use strict';
@@ -296,14 +311,32 @@ You can access configured values in your project's `app.js` source file, like th
     a127.init(function(config) {
       app.use(a127.middleware(config));
 
-      var myConfig = config['foo'];
-      console.log("Configured value: " + myConfig);
+      var myConfig = config['aValueFromConfig'];
+      console.log("Configured value: " + myConfig); // Prints "foo"
 
       app.listen(process.env.PORT || 10010);
       console.log('try this:\ncurl http://127.0.0.1:10010/hello?name=Scott');
     });
 
 ```
+
+If you want to access config values in a controller or helper, it's easy to do. In the main app, put the configured value in the request, like this:
+
+```javascript
+    a127.init(function(config) {
+
+      // add config to the request
+      app.use(function(req, res, next) {
+        req.config = config;
+        next();
+      });
+
+      app.use(a127.middleware(config));
+```
+
+Then, in your controller or helper, you can access the config value (or any value in config) like this:
+
+`var myConfig = req.config.aValueFromConfig;`
 
 ## <a name="password"></a>Concealing your Apigee account password
 
@@ -335,5 +368,4 @@ In many cases, there is no need to store this password with your project.
 Important: Open ./config/default.yaml. Notice that it has one configuration setting in it:
 `includePasswordInSecrets: true`
 This setting is false by default. When set to true, the password that you specified when you created your a127 account is stored in ./config/.a127_secrets. This file is generated each time you start your a127 project, and the values in it are available to your project through the configuration system. To use the Management API, a user, password, and organization are required parameters, and in this implementation, they are obtained automatically from this configuration system.
-
 

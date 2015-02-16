@@ -56,7 +56,7 @@
 
 * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
 
-* [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Submitting-Issues)
+* [Reporting issues and getting help](https://github.com/apigee-127/a127-documentation/wiki/Help)
 
 * Related resources
 

@@ -1,10 +1,24 @@
 # a127 release notes
 
-## v0.11
 
-On Tuesday, January 20, 2015, we released a new version of a127.
+## v0.11.3 - 1-27-2015
 
-## New features
+* Added a timeout message to deploy.
+    See https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge
+
+## v0.11.2 - 1-26-2015
+
+* Changes the project bind message to be more clear about need for redeployment.
+    See [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
+## v0.11.1 - 1-22-2015
+
+* Added a new `includePasswordInSecrets` configuration option.
+    See: https://github.com/apigee-127/a127-documentation/wiki/Configuration#password
+
+## v0.11.0 - 1-20-2015
+
+### New features
 
 #### Remote services 
 
@@ -22,7 +36,7 @@ a127 account providers can expose remote services. For instance, the apigee acco
 
 See the [a127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference) for details. 
 
-#### Latest version of the Swagger Editor
+## Recent swagger-editor releases
 
 The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127.
 
@@ -38,9 +52,33 @@ The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you des
 * Fixed #289: Update versions of YAML processing libraries
 * Fixed #291: Clone deep path array of error object before sending it to AST Manager
 
-#### Recent swagger-tools releases
+## Recent swagger-tools releases
 
 a127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases that are supported by a127 0.11
+
+#####v0.8.2 (2015-02-09)
+
+* Debugging support (Issue #8)
+* Each middleware provided now is one implementation instead of one implementation per Swagger version (This has zero consumer impact unless you were initializng Swagger middleware directly)
+* Validate operation to ensure only one body parameter (Issue #136)
+
+#####v0.8.1 (2015-01-29)
+
+* swagger-tools CLI displays help output when an invalid command or no command is passed to swagger-tools CLI (Issue #130)
+* swagger-tools CLI handles invalid Swagger documents caused by an invalid/missing Swagger version (Issue #129)
+* Bumped all dependencies and development dependencies due to some upstream updates causing issues
+
+#####v0.8.0 (2015-01-27)
+
+* Better handling of references to invalid objects (Issue #120, #121)
+* Fix bug validating models with a default attribute (Issue #124)
+* Fix bug validating models without properties (Issue #122)
+* swaggerMetadata middleware now converts paramters to their appropriate type (Issue #119)
+* swaggerRouter middleware now handles void responses for mock mode (Issue #112)
+* swaggerRouter middleware now wraps controller calls in try/catch block and sends errors downstream via next (Issue #123)
+* swaggerSecurity middleware now sends authentication/authorization errors downstream via next (Issue #117)
+* swaggerSecurity middleware now handles API Key authentication/authorization (Issue #128)
+* swaggerUi middleware now allows you to serve your own custom swagger-ui resources (Issue #111)
 
 #####v0.7.4
 

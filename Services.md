@@ -116,9 +116,9 @@ The basic flow for using services is:
 
 4. Bind the service to the project: `a127 project bind`
 
-5. Optionally, deploy the project: `a127 project deploy`
+5. If necessary, deploy the project: `a127 project deploy`
 
-> You can run your a127 API locally if you wish. In that case, you do not have to deploy. 
+> Note: You only have to deploy the project if it was already (previously) deployed. If your running a127 locally, you do not have to deploy. 
 
 For details on these a127 commands, see "a127 reference". Or, type `a127 [command] [option] -h` for help. For example, `a127 service create -h`
 
