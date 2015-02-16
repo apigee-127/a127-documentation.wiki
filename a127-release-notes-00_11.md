@@ -36,7 +36,7 @@ a127 account providers can expose remote services. For instance, the apigee acco
 
 See the [a127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference) for details. 
 
-## Recent Swagger Editor releases
+## Recent swagger-editor releases
 
 The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127.
 
