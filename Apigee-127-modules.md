@@ -106,6 +106,8 @@ Swagger tools provides these middleware comnponents. They provide services for m
 
 This module is designed to download a the version of Usergrid assigned in the package.json usergrid section. It was designed to allow the "embedding" of Usergrid within Apigee-127, but could potentially be used by other apps.
 
+> Note: In order to use Usergrid on your local machine you must have Java on your path. Oracle JDK 1.7 is the recommend version. Java 8 is not supported.
+
 #### Installation 
 
 Standard npm install. Installed with Apigee-127. 
