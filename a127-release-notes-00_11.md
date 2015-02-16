@@ -56,6 +56,30 @@ The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you des
 
 a127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases that are supported by a127 0.11
 
+#####v0.8.2 (2015-02-09)
+
+* Debugging support (Issue #8)
+* Each middleware provided now is one implementation instead of one implementation per Swagger version (This has zero consumer impact unless you were initializng Swagger middleware directly)
+* Validate operation to ensure only one body parameter (Issue #136)
+
+#####v0.8.1 (2015-01-29)
+
+* swagger-tools CLI displays help output when an invalid command or no command is passed to swagger-tools CLI (Issue #130)
+* swagger-tools CLI handles invalid Swagger documents caused by an invalid/missing Swagger version (Issue #129)
+* Bumped all dependencies and development dependencies due to some upstream updates causing issues
+
+#####v0.8.0 (2015-01-27)
+
+* Better handling of references to invalid objects (Issue #120, #121)
+* Fix bug validating models with a default attribute (Issue #124)
+* Fix bug validating models without properties (Issue #122)
+* swaggerMetadata middleware now converts paramters to their appropriate type (Issue #119)
+* swaggerRouter middleware now handles void responses for mock mode (Issue #112)
+* swaggerRouter middleware now wraps controller calls in try/catch block and sends errors downstream via next (Issue #123)
+* swaggerSecurity middleware now sends authentication/authorization errors downstream via next (Issue #117)
+* swaggerSecurity middleware now handles API Key authentication/authorization (Issue #128)
+* swaggerUi middleware now allows you to serve your own custom swagger-ui resources (Issue #111)
+
 #####v0.7.4
 
 * Attached the original data sent to res.end to response validation errors (Issue #110)
