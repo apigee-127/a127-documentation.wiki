@@ -16,7 +16,9 @@ $ a127 usergrid portal
 
 ## Prerequisites
 
-In order to use Usergrid on your local machine you *must* have Java on your path.  Java 1.6+ is required.
+In order to use Usergrid on your local machine you *must* have Java on your path.  
+
+>Note: Oracle JDK 1.7 is the recommend version. Java 8 is not supported. 
 
 ## Downloading Usergrid
 Usergrid is not downloaded by default when you download/install a127.  In order to download Usergrid you use the following command:
