@@ -234,6 +234,8 @@ To print a list of valid options for a command:
 
 Manage an [Apache Usergrid](http://usergrid.incubator.apache.org/) service on your local machine. Usergrid is an open-source BaaS solution based on RESTful APIs. 
 
+> Note: In order to use Usergrid on your local machine you must have Java on your path. Oracle JDK 1.7 is the recommend version. Java 8 is not supported.
+
 `$ a127 usergrid [options]  [command]`
 
 >**Note:** You can change the default Cassandra port for Usergrid. The default is 7000. To change it, edit the file: `~/.a127/usergrid/tmp/cassandra.yaml`
