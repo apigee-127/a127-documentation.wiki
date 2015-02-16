@@ -3,23 +3,22 @@
 
 ## v0.11.3 - 1-27-2015
 
-* Add a timeout message to deploy.
+* Added a timeout message to deploy.
+    See https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge
 
 ## v0.11.2 - 1-26-2015
 
-* Change project bind message to be more clear about need for redeployment.
+* Changes the project bind message to be more clear about need for redeployment.
     See [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
 
 ## v0.11.1 - 1-22-2015
 
-* add includePasswordInSecrets config option
+* Added a new `includePasswordInSecrets` configuration option.
     See: https://github.com/apigee-127/a127-documentation/wiki/Configuration#password
 
-## v0.11.0
+## v0.11.0 - 1-20-2015
 
-On Tuesday, January 20, 2015, we released a new version of a127.
-
-## New features
+### New features
 
 #### Remote services 
 
