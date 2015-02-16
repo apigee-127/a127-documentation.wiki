@@ -1,6 +1,21 @@
 # a127 release notes
 
-## v0.11
+
+## Release v0.11.3 - 1-27-2015
+
+* Add a timeout message to deploy.
+
+## Release v0.11.2 - 1-26-2015
+
+* Change project bind message to be more clear about need for redeployment.
+    See [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+
+## Release v0.11.1 - 1-22-2015
+
+* add includePasswordInSecrets config option
+    See: https://github.com/apigee-127/a127-documentation/wiki/Configuration#password
+
+## v0.11.0
 
 On Tuesday, January 20, 2015, we released a new version of a127.
 
