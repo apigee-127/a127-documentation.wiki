@@ -1,7 +1,7 @@
 # a127 release notes
 
 
-* [v0.11.x - January 20, 2015](https://github.com/apigee-127/a127-documentation/wiki/a127-release-notes-00_11)
+* [v0.11.x](https://github.com/apigee-127/a127-documentation/wiki/a127-release-notes-00_11)
 
 
 ## Getting help
