@@ -36,7 +36,7 @@ a127 account providers can expose remote services. For instance, the apigee acco
 
 See the [a127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference) for details. 
 
-#### Latest version of the Swagger Editor
+## Recent Swagger Editor releases
 
 The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127.
 
@@ -52,7 +52,7 @@ The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you des
 * Fixed #289: Update versions of YAML processing libraries
 * Fixed #291: Clone deep path array of error object before sending it to AST Manager
 
-#### Recent swagger-tools releases
+## Recent swagger-tools releases
 
 a127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). Here are release notes for recent swagger-tools releases that are supported by a127 0.11
 
