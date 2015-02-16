@@ -58,6 +58,10 @@ If you try to start Usergrid with `a127 usergrid start`, and Usergrid is already
     $ a127 usergrid stop
     $ a127 usergrid start
 
+### Correct Java version with Usergrid
+
+In order to use Usergrid on your local machine you must have Java on your path. Oracle JDK 1.7 is the recommend version. Java 8 is not supported.
+
 ### Installation errors
 
 If you install Apigee-127 using the `sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/Installation)) and LATER decide to SWITCH to using the non-`sudo` option (described [here](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux)), you may receive errors. This may be caused by the permission settings on the `~/.a127` directory. 
