@@ -45,7 +45,9 @@ The basic flow for using services is:
 
 4. Bind the service to the project: `a127 project bind`
 
-5. Deploy the project: `a127 project deploy`
+5. If necessary, deploy the project: `a127 project deploy`
+
+> Note: You only have to deploy the project if it was alreday (previously) deployed. 
 
 For details on these a127 commands, see "a127 reference". Or, type `a127 [command] [option] -h` for help. For example, `a127 service create -h`
 
