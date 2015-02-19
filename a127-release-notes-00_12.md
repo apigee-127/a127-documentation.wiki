@@ -24,7 +24,7 @@
     >Update Swagger Editor to 2.9.1
 
 * Merge pull request #34 from apigee-127/repo-url-fix
-    >Fix url so that https://www.npmjs.com/package/apigee-127 has correct sou...
+    >Fix url so that https://www.npmjs.com/package/apigee-127 has correct source repo.
 
 ##### GitHub Issues Fixed
 
