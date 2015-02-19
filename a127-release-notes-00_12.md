@@ -33,6 +33,8 @@ Fixed #36.
 
 The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127.
 
+The latest release integrated with a127 is swagger-tools 2.9.2.
+
 #####New features
 
 * A much faster preview updating mechanism #337
