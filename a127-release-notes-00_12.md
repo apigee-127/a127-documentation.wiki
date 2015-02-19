@@ -13,7 +13,6 @@
 
 * Ensure a127 can start projects with default settings when no accounts are defined. 
 * Error in server removal of service shouldn't prevent local removal of service.
-* Update to use swagger-editor 2.9.1
 * Fix url so that https://www.npmjs.com/package/apigee-127 has correct source repo.
 * Add example error handler middleware to emit errors as a JSON string.
 * Ensure a127 can start projects with default settings when no accounts are defined. 
@@ -33,6 +32,8 @@ Fixed #36.
 ## Recent swagger-editor releases
 
 The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127.
+
+The latest release integrated with a127 is swagger-tools 2.9.2.
 
 #####New features
 
