@@ -12,10 +12,10 @@
 ##### Changes
 
 * Ensure a127 can start projects with default settings when no accounts are defined. 
-* Error in server removal of service shouldn't prevent local removal of service
+* Error in server removal of service shouldn't prevent local removal of service.
 * Update to use swagger-editor 2.9.1
-* Fix url so that https://www.npmjs.com/package/apigee-127 has correct source repo
-* Add example error handler middleware to emit errors as a json string
+* Fix url so that https://www.npmjs.com/package/apigee-127 has correct source repo.
+* Add example error handler middleware to emit errors as a JSON string.
 * Ensure a127 can start projects with default settings when no accounts are defined. 
 
 ##### Merged pull requests
@@ -24,7 +24,7 @@
     >Update Swagger Editor to 2.9.1
 
 * Merge pull request #34 from apigee-127/repo-url-fix
-    >Fix url so that https://www.npmjs.com/package/apigee-127 has correct sou...
+    >Fix url so that https://www.npmjs.com/package/apigee-127 has correct source repo.
 
 ##### GitHub Issues Fixed
 
