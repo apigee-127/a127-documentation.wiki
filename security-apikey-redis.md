@@ -84,7 +84,7 @@ OR --
                 - apiKeyQuery: []
    ```
 
-  OR -- if you delcared an API key header service:
+  OR -- if you declared an API key header service:
    
      ```yaml
         paths:
