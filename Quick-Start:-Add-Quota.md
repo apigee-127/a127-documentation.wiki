@@ -1,4 +1,4 @@
-# Quick start: Add a quota to the API
+# Quick start: Add a quota policy to the API
 
 This topic explains how to add a quota to the quick start API. A quota specifies the number of request messages that an app is allowed to submit to an API over the course of a time unit of hours, minutes, or days. 
 
