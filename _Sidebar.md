@@ -28,6 +28,8 @@
 
 * [Anatomy of a Path] [quickstart-add-path]
 
+* [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies)
+
 * [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
 
 * [Using helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
