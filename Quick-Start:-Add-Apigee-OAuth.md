@@ -1,4 +1,4 @@
-# Quick Start: Add Apigee OAuth 2.0 to the API
+#Adding Apigee OAuth 2.0 to the API
 
 This topic shows you how to add basic OAuth 2.0 security to the "quick start" example API. 
 
