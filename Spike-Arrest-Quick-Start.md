@@ -1,4 +1,4 @@
-# Add a spike arrest policy to the API
+# Adding a spike arrest policy
 
 A Spike Arrest policy protects against traffic spikes. It throttles the number of requests processed by an API proxy and sent to a backend, protecting against performance lags and downtime.
 
