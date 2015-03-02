@@ -1,4 +1,4 @@
-# Quick start: Add caching to your API
+# Adding a cache policy
 
 This topic explains how to add caching to the quick start API using Volos.js Swagger extensions. 
 
