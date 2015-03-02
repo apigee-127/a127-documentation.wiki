@@ -104,7 +104,7 @@ If you want to use Apigee-based policies, such as a quota policy with the `volos
 
 Note: Apigee-based policies are the best choice when you intend to deploy your a127 proxies to Apigee Edge. 
 
-For details, refer to the [doc topic](#what)for each policy. 
+For details, refer to the [doc topic](#what) for each policy. 
 
 
 ##<a name="programmatic"></a> Programmatic access to policies
