@@ -9,10 +9,10 @@
 
 a127 enables you to add and configure certain API behavior without writing any code, by using 'policies'. 
 
-<a name="whatare"></a>## What are policies?(#whatare)
+<a name="whatare"></a>##What are policies?(#whatare)
 A policy is like a module that implements a specific, limited management function. Policies are designed to let you add common types of management capabilities to an API easily and reliably. a127 policies provide features like security, rate-limiting, and analytics, saving you from having to code and maintain this functionality on your own. 
 
-<a name="what"></a>## List of available policies
+<a name="what"></a>##List of available policies
 
 Available polices are:
 
