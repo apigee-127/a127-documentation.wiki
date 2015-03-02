@@ -9,7 +9,7 @@
 
 a127 enables you to add and configure certain API behavior without writing any code, by using 'policies'. 
 
->## <a name="whatare"></a>What are policies?
+## <a name="whatare"></a>What are policies?
 A policy is like a module that implements a specific, limited management function. Policies are designed to let you add common types of management capabilities to an API easily and reliably. a127 policies provide features like security, rate-limiting, and analytics, saving you from having to code and maintain this functionality on your own. 
 
 ## <a name="what"></a>List of available policies
@@ -104,45 +104,7 @@ If you want to use Apigee-based policies, such as a quota policy with the `volos
 
 Note: Apigee-based policies are the best choice when you intend to deploy your a127 proxies to Apigee Edge. 
 
-To use Apigee-based policies, you need to:
-
-1. Create and select an a127 account that is configured with the `apigee` provider. 
-2. Create a RemoteProxy service and bind it to your a127 project. 
-3. Configure the policy in the `swagger.yaml` file. 
-    a. You must configure a `key` and `uri` parameter, like this, substituting the name of the RemoteProxy service you created:
-
-```yaml
-    x-a127-config:
-      remote-proxy-service-name.key: &apigeeProxyKey CONFIGURED
-      remote-proxy-service-name.uri: &apigeeProxyUri CONFIGURED
-```
-  
-  b. Configure the policy service, like this, with references to the key and uri values, as well as other config options:
-
-    ```yaml
-          a127-services:
-            quota:     
-              provider: volos-quota-apigee
-              options:
-                key: *apigeeProxyKey
-                uri: *apigeeProxyUri
-                timeUnit: minute
-                interval: 1
-                allow: 2 
-    ```
-
-   c. And apply it to a path, like this:
-
-```yaml
-     /hello:
-        # binds a127 app logic to a route
-        x-swagger-router-controller: hello_world
-        x-a127-apply:
-          quota: {}
-```
-
-
-    This topic briefly describes the a127 policies and refers to more detailed docs on each one.
+For details, refer to the [doc topic](#what)for each policy. 
 
 
 ##<a name="programmatic"></a> Programmatic access to policies
