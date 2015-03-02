@@ -1,4 +1,4 @@
-# A127 policies
+# Introduction to policies
 
 * [List of available policies](#what)
 * [What do I need to know about policies?](#about)
