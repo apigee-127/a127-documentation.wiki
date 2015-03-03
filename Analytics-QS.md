@@ -42,13 +42,13 @@ The answers to questions like these help you improve your APIs, attract the righ
 
 You can configure these options in the `a127-services` declaration:
 
-* **bufferSize**: Max number of records to be stored in memory.
+* **bufferSize**: The maximum number of records to be stored in memory.
 
-* **proxy**: Proxy to be associated with the in the analytics UI.
+* **proxy**: The name of the API proxy. This is the name that will show up in the Analytics dashboards. 
 
 * **flushInterval**: Intervals at which records are uploaded to Apigee, in miliseconds.
 
-* **batchSize**: Number of analytics records sent to Apigee in each batch.
+* **batchSize**: The number of analytics records sent to Apigee in each batch.
 
 ## Call the API
 
