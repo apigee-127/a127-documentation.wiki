@@ -91,7 +91,7 @@ Set these attributes when you apply the policy to a path:
 If you use the `volos-quota-apigee` NPM module, then a few extra configuration steps are required. You must:
 
 * Create an a127 project with the `apigee` provider.
-* Create a RemoteProxy service. (See [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services))
+* Create a RemoteProxy service. (See [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services).)
 * Bind the RemoteProxy service to your a127 project.
 * Add the following parameters to the `a127-config` section of your project's `swagger.yaml` file, where <RemoteProxy-Name> is the name of the remote proxy service you created and bound to the project:
 
