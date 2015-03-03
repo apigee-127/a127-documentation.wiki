@@ -6,6 +6,8 @@ This topic explains how to add an analytics policy to your API. This policy conn
 
 Apigee Edge Analytics Services collects and analyzes a wealth of information that flows through APIs. This information is gathered, analyzed, and provided to you immediately, in real time. How is your API traffic trending over time? Who are your top developers? When is API response time fastest? Slowest? Are you attracting more developers? Geographically where do you see the most API traffic?
 
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/latency2.png)
+
 The answers to questions like these help you improve your APIs, attract the right app developers, troubleshoot problems, and, ultimately, make better business decisions related to your API program.
 
 ## Adding the analytics policy to your API
@@ -50,25 +52,30 @@ You can configure these options in the `a127-services` declaration:
 
 ## Call the API
 
-Start the a127 project and call the API. Call it several times in succession to simulate API traffic. 
-
-## Bring up the analytics dashboards on Apigee Edge
-
-1. Log in to the Apigee Edge management UI. 
-2. Select **Analyze > Proxy Performance** to bring up the Proxy Performance dashboard. 
-
-
-
-
-
-
-
-* Run the application as before, by executing `a127 project start`. Test the program using `curl`:
+Run the application, by executing `a127 project start`. Test the program using `curl`. For example:
 
   ```bash
   $ curl http://127.0.0.1:10010/weather\?city\=San%20Jose,CA
   ```
 
-  Run the command at least ten times. Then you can verify that the analytics shows up on the Apigee UI by looking at API Proxy performance under the Analytics menu.
+Run the command at least ten times. Then you can verify that the analytics shows up on the Apigee UI by looking at Proxy performance under the Analytics menu, as explained next.
 
-You can also add [caching](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching), [quotas](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota), [OAuth](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth), and [deploy to Apigee](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge).
+## View the Proxy Performance dashboard
+
+1. Log in to the Apigee Edge management UI. 
+2. Select **Analyze > Proxy Performance** to bring up the Proxy Performance dashboard. 
+
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/ax-1.png)
+
+This dashboard helps you see API proxy traffic patterns and processing times. 
+
+Try out some of the other dashboards:
+
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/ax-4.png)
+
+## For more information
+
+For more info about Apigee Analytics and the Analytics dashboards, see these Apigee Edge doc topics:
+
+* [Analytics services overview](http://apigee.com/docs/analytics-services/content/analytics-services-overview)
+* [Analytics dashboards home page](http://apigee.com/docs/analytics-services/content/analytics-dashboards)
