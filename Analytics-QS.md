@@ -16,7 +16,7 @@ The answers to questions like these help you improve your APIs, attract the righ
 2. You must create or select an a127 account that include the `apigee` provider. The command for creating an account is `a127 account create <name>`.
 3. Create a RemoteProxy service. See [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services).
 4. Bind the service to your project with `a127 project bind <service name>`.
-    >Note: The remote proxy is automatically deployed to Apigee Edge. It serves as a communication conduit for analytics data between Edge and your a127 API. 
+    Note: The remote proxy is automatically deployed to Apigee Edge. It serves as a communication conduit for analytics data between Edge and your a127 API. 
 5. Declare the analytics policy in the `a127-services` part of your project's `api/swagger/swagger.yaml` file. For example:
 
   ```yaml
