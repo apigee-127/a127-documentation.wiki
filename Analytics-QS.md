@@ -12,7 +12,7 @@ The answers to questions like these help you improve your APIs, attract the righ
 
 ## Adding the analytics policy to your API
 
-1. Be sure the `volos-analytics-apigee` module is listed in your project's package.json file. If not, add it and run `a127 project edit`. 
+1. Be sure the `volos-analytics-apigee` module is listed in your project's package.json file. If not, add it and run `npm install`. 
 2. You must create or select an a127 account that include the `apigee` provider. The command for creating an account is `a127 account create <name>`.
 3. Create a RemoteProxy service. See [Understanding remote services](https://github.com/apigee-127/a127-documentation/wiki/Services).
 4. Bind the service to your project with `a127 project bind <service name>`.
