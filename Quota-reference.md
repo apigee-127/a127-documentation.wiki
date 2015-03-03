@@ -18,7 +18,7 @@
 
 Use the Quota policy to configure the number of request messages that an app is allowed to submit to an API over the course of an hour, day, week, or month.
 
-When an app reaches its Quota limit, subsequent API calls are rejected; a127  returns an error message for every request that exceeds the Quota.
+When an app reaches its quota limit, subsequent API calls are rejected; a127  returns a 403 status error message for every request that exceeds the Quota.
 
 ## <a name="npm"></a>NPM modules
 
@@ -30,9 +30,26 @@ You must install the `volos-quota-*` NPM module corresponding to the quota servi
 
 * **volos-quota-memory** - Stores quota counts in local memory. 
 
+You can read more about these open-source modules in the [apigee-127/volos](https://github.com/apigee-127/volos/tree/master/quota) repository on GitHub. 
+
 ## <a name="options"></a>Configuration options
 
-You can set these options on the policy when you declare it in the `a127-services` part of your project's `swagger.yaml` file:
+Set these configuration options in the `a127-services` part of your project's `swagger.yaml` file:
+
+```yaml
+      a127-services:
+        <quota-name>:
+            provider: <npm-module-name>
+            options:
+              timeUnit: <minute|hour|day|week>
+              interval: <integer>
+              allow: <integer>
+              startTime: <ISO 8601 date>
+```
+
+* **quota-name** - The name of this quota instance. You use this declared name when you apply the policy to a path. 
+
+* **npm-module-name** - The name of the NPM module for the quota implementation you wish to use. See [NPM modules](#npm)
 
 * **timeUnit** - (string) Specifies how often the quota resets. Valid values: `minute`, `hour`, `day`, or `week`. Default: month
 
@@ -45,17 +62,27 @@ You can set these options on the policy when you declare it in the `a127-service
 
 ## <a name="attributes"></a>Policy attributes
 
-You can set these attributes when you apply the policy to a path:
+Set these attributes when you apply the policy to a path:
+
+```yaml
+        x-a127-apply:
+            <quota-name>:
+                key: <string>
+                weight: <integer>
+                allow: <integer>
+```
+
+* **quota-name** - The name of the quota instance to apply. This name must correspond to the name of a quota policy declared in `a127-services`.  
 
 * **allow** - (integer) Specifies the number of requests to allow in a time interval. Overrides the `allow` value specified in the policy service declaration. For example, an `allow` attribute value of `100`, `interval` of `1`, and a `timeUnit` of `month` specify a quota of 100 messages per month.
 
-* **key** - (string) Identifies a quota "bucket" instance. This is a string that may be set to any value. Each key locates a single quota instance, which has a separate counter value from other counters.
+* **key** - (string) Identifies a quota "bucket" instance. This is a string that may be set to any value. Each key locates a single quota instance, which has a separate counter value from other counters. 
 
 * **weight** - (integer) Not commonly used. Specifies the "weight" assigned to each message. This value increases the impact of requests that, for example, consume more computational resources than others.
 
-For example, you may want calculate POST messages as being twice as "heavy" or expensive, as GET messages. Or, you can extract a value for `messageWeight` HTTP headers, query parameters, or an XML or JSON request payload, and then use a helper function to set the weight accordingly. 
+    For example, you may want calculate POST messages as being twice as "heavy" or expensive, as GET messages. Or, you can extract a value for `messageWeight` HTTP headers, query parameters, or an XML or JSON request payload, and then use a helper function to set the weight accordingly. 
 
-If the quota is 10 messages per minute and the `messageWeight` for POST requests is `2`, then the quota will permits 5 POST requests in any 10 minute interval. The quota will be violated starting with the sixth message and messages will start being rejected.
+    If the quota is 10 messages per minute and the `messageWeight` for POST requests is `2`, then the quota will permits 5 POST requests in any 10 minute interval. The quota will be violated starting with the sixth message and messages will start being rejected.
 
 ## <a name="apigee"></a>Apigee-specific configuration
 
@@ -177,6 +204,8 @@ The quota is applied to the `/hello` path, and a helper function is configured. 
 
 * [Adding a quota policy](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
 * [Blog: Adding a request quota to your Apigee-127 API](https://blog.apigee.com/detail/tutorial_adding_a_request_quota_to_your_apigee_127_api)
+* [weather-advanced sample] (https://github.com/apigee-127/a127-samples/weather-advanced) on GitHub
+* [quota-example](https://github.com/apigee-127/a127-samples/quota-sample) on GitHub
 
 
 
