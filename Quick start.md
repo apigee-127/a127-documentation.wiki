@@ -65,4 +65,4 @@ Now, when you run `a127 project start` your project should start successfully.
 [quickstart-deploy-heroku]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Heroku
 [quickstart-deploy-beanstalk]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-EB
 [quickstart-add-oauth-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth
-[quickstart-add-analytics-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics
+[quickstart-add-analytics-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS

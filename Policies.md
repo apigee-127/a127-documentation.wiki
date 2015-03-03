@@ -62,7 +62,7 @@ You can plug your a127 API directly into the Apigee Edge Analytics system. Edge 
 
 To access Apigee Analytics, you must use the `volos-analytics-apigee` module. 
 
-For details, see [Adding Apigee Analytics to your API](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics).
+For details, see [Adding Apigee Analytics to your API](https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS).
 
 
 ## <a name="about"></a>What do I need to know about policies?
