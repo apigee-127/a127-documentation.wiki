@@ -6,7 +6,7 @@ This topic explains how to add an analytics policy to your API. This policy conn
 
 Apigee Edge Analytics Services collects and analyzes a wealth of information that flows through APIs. This information is gathered, analyzed, and provided to you immediately, in real time. How is your API traffic trending over time? Who are your top developers? When is API response time fastest? Slowest? Are you attracting more developers? Geographically where do you see the most API traffic?
 
-![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/latency2.png)
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/ax-5.png)
 
 The answers to questions like these help you improve your APIs, attract the right app developers, troubleshoot problems, and, ultimately, make better business decisions related to your API program.
 
