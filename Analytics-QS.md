@@ -1,6 +1,6 @@
 # Adding Apigee Edge Analytics to your API
 
-This topic explains how to add an analytics policy to your API. This policy connects your API to the powerful Apigee Edge Analytics service. 
+This topic explains how to add an analytics policy to your API. This policy connects your API to the powerful Apigee Edge Analytics Services. 
 
 ## About Apigee Edge Analytics
 
