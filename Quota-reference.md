@@ -209,7 +209,7 @@ The quota is applied to the `/hello` path, and a helper function is configured. 
 
 * [Adding a quota policy](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Quota)
 * [Blog: Adding a request quota to your Apigee-127 API](https://blog.apigee.com/detail/tutorial_adding_a_request_quota_to_your_apigee_127_api)
-* [weather-advanced sample] (https://github.com/apigee-127/a127-samples/weather-advanced) on GitHub
+* [weather-advanced sample](https://github.com/apigee-127/a127-samples/weather-advanced) on GitHub
 * [quota-example](https://github.com/apigee-127/a127-samples/quota-sample) on GitHub
 
 
