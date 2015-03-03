@@ -24,7 +24,7 @@ When an app reaches its quota limit, subsequent API calls are rejected; a127  re
 
 You must install the `volos-quota-*` NPM module corresponding to the quota service implementation you wish to use:
 
-* **volos-quota-apigee** - Uses the Apigee Edge quota service for storing and enforcing quota counts. To use this option, you must have an a127 account that is configured with the `apigee` provider. It's a best practice to use this module if you intend to deploy your API to Apigee Edge. See also [Apigee-specific configuration](#apigee).
+* **volos-quota-apigee** - Uses the Apigee Edge quota service for storing and enforcing quota counts. The a127 API communicates directly with Apigee Edge for quota storage and enforcement. To use this option, you must have an a127 account that is configured with the `apigee` provider.  See also [Apigee-specific configuration](#apigee).
 
 * **volos-quota-redis** - Stores quota counts in a Redis key/value store. You must have a Redis server installed and running if you want to use this option. See also [Redis-specific configuration](#redis).
 
@@ -47,9 +47,9 @@ Set these configuration options in the `a127-services` part of your project's `s
         startTime: <ISO 8601 date>
 ```
 
-* **quota-name** - The name of this quota instance. You use this declared name when you apply the policy to a path. 
+* **quota-name** - (string) The name of this quota instance. You use this declared name when you apply the policy to a path. Required. 
 
-* **npm-module-name** - The name of the NPM module for the quota implementation you wish to use. See [NPM modules](#npm).
+* **npm-module-name** - (string) The name of the NPM module for the quota implementation you wish to use. See [NPM modules](#npm). Required.
 
 * **timeUnit** - (string) Specifies how often the quota resets. Valid values: `minute`, `hour`, `day`, or `week`. Default: month
 
@@ -74,7 +74,7 @@ Set these attributes when you apply the policy to a path:
       allow: <integer>
 ```
 
-* **quota-name** - The name of the quota instance to apply. This name must correspond to the name of a quota policy declared in `a127-services`.  
+* **quota-name** - (string) The name of the quota instance to apply. This name must correspond to the name of a quota policy declared in `a127-services`. Required. 
 
 * **allow** - (integer) Specifies the number of requests to allow in a time interval. Overrides the `allow` value specified in the policy service declaration. For example, an `allow` attribute value of `100`, `interval` of `1`, and a `timeUnit` of `month` specify a quota of 100 messages per month.
 
@@ -91,14 +91,14 @@ Set these attributes when you apply the policy to a path:
 If you use the `volos-quota-apigee` NPM module, then a few extra configuration steps are required. You must:
 
 * Create an a127 project with the `apigee` provider.
-* Create a RemoteProxy service.
+* Create a RemoteProxy service. (See [Using remote servivces](https://github.com/apigee-127/a127-documentation/wiki/Services))
 * Bind the RemoteProxy service to your a127 project.
-* Add the following parameters to the `a127-config` section of your project's `swagger.yaml` file:
+* Add the following parameters to the `a127-config` section of your project's `swagger.yaml` file, where <RemoteProxy-Name> is the name of the remote proxy service you created and bound to the project:
 
 ```yaml
     x-a127-config:
-      RemoteProxy.key: &apigeeProxyKey CONFIGURED
-      RemoteProxy.uri: &apigeeProxyUri CONFIGURED
+      <RemoteProxy-Name>.key: &apigeeProxyKey CONFIGURED
+      <RemoteProxy-Name>.uri: &apigeeProxyUri CONFIGURED
 ```
 
 * Add the `key` and `uri` options when you declare the quota service. These options reference the configured values for `key` and `uri`. 
