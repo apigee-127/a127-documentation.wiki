@@ -14,7 +14,7 @@
 * [For more information](#moreinfo)
 
 
-## <a name="about">About this policy
+## <a name="about"></a>About this policy
 
 Use the Quota policy to configure the number of request messages that an app is allowed to submit to an API over the course of an hour, day, week, or month.
 
@@ -24,11 +24,11 @@ When an app reaches its quota limit, subsequent API calls are rejected; a127  re
 
 You must install the `volos-quota-*` NPM module corresponding to the quota service implementation you wish to use:
 
-* **volos-quota-apigee** - Uses the Apigee Edge quota service for storing and enforcing quota counts. To use this option, you must have an a127 account that is configured with the `apigee` provider. It's a best practice to use this module if you intend to deploy your API to Apigee Edge. 
+* **volos-quota-apigee** - Uses the Apigee Edge quota service for storing and enforcing quota counts. To use this option, you must have an a127 account that is configured with the `apigee` provider. It's a best practice to use this module if you intend to deploy your API to Apigee Edge. See also [Apigee-specific configuration](#apigee).
 
-* **volos-quota-redis** - Stores quota counts in a Redis key/value store. You must have a Redis server installed and running if you want to use this option. 
+* **volos-quota-redis** - Stores quota counts in a Redis key/value store. You must have a Redis server installed and running if you want to use this option. See also [Redis-specific configuration](#redis).
 
-* **volos-quota-memory** - Stores quota counts in local memory. 
+* **volos-quota-memory** - Stores quota counts in local memory. See also [Memory-specific configuration](#memory).
 
 You can read more about these open-source modules in the [apigee-127/volos](https://github.com/apigee-127/volos/tree/master/quota) repository on GitHub. 
 
@@ -37,19 +37,19 @@ You can read more about these open-source modules in the [apigee-127/volos](http
 Set these configuration options in the `a127-services` part of your project's `swagger.yaml` file:
 
 ```yaml
-      a127-services:
-        <quota-name>:
-            provider: <npm-module-name>
-            options:
-              timeUnit: <minute|hour|day|week>
-              interval: <integer>
-              allow: <integer>
-              startTime: <ISO 8601 date>
+  a127-services:
+    <quota-name>:
+      provider: <npm-module-name>
+      options:
+        timeUnit: <minute|hour|day|week>
+        interval: <integer>
+        allow: <integer>
+        startTime: <ISO 8601 date>
 ```
 
 * **quota-name** - The name of this quota instance. You use this declared name when you apply the policy to a path. 
 
-* **npm-module-name** - The name of the NPM module for the quota implementation you wish to use. See [NPM modules](#npm)
+* **npm-module-name** - The name of the NPM module for the quota implementation you wish to use. See [NPM modules](#npm).
 
 * **timeUnit** - (string) Specifies how often the quota resets. Valid values: `minute`, `hour`, `day`, or `week`. Default: month
 
@@ -59,17 +59,19 @@ Set these configuration options in the `a127-services` part of your project's `s
 
 * **startTime** - (string in ISO 8601 date and time format) Specifies when the quota to start the quota timer. If you do not specify a start time, then a quota set to reset in "one day" will reset 24 hours after the first message is received, but if the start time is set to the top of the hour on some day, then the quota will always reset at the top of the hour. Default: The current date at 12:00:00
 
+See also [Apigee-specific configuration](#apigee) if you are using the Apigee provider, [Redis-specific configuration](#redis) for the Redis provider, or [In-memory-specific configuration](#memory) for the in-memory provider. 
+
 
 ## <a name="attributes"></a>Policy attributes
 
 Set these attributes when you apply the policy to a path:
 
 ```yaml
-        x-a127-apply:
-            <quota-name>:
-                key: <string>
-                weight: <integer>
-                allow: <integer>
+  x-a127-apply:
+    <quota-name>:
+      key: <string>
+      weight: <integer>
+      allow: <integer>
 ```
 
 * **quota-name** - The name of the quota instance to apply. This name must correspond to the name of a quota policy declared in `a127-services`.  
@@ -136,16 +138,16 @@ If you do not wish to use the default Redis server host, port, and database, you
 For example:
 
 ```yaml
-    x-a127-services:
-      quota:
-        provider: volos-quota-redis
-        options:
-            timeUnit: minute
-            interval: 1
-            allow: 2
-            host: 192.168.52.100
-            port: 9003
-            db: 1
+  x-a127-services:
+    quota:
+      provider: volos-quota-redis
+      options:
+        timeUnit: minute
+        interval: 1
+        allow: 2
+        host: 192.168.52.100
+        port: 9003
+        db: 1
 ```
 
 
@@ -173,14 +175,16 @@ The "memory" quota module is declared and configured for an a127 project.
 
 >Note that in this example, the name of the quota service instance is `myquota`. You'll reference this name when you apply the quota to a path.  
 
-    a127-services:
-        myquota:
-            provider: volos-quota-memory
-            options:
-              timeUnit: minute
-              interval: 1
-              allow: 2
-
+ 
+```yaml
+  a127-services:
+    myquota:
+      provider: volos-quota-memory
+      options:
+        timeUnit: minute
+        interval: 1
+        allow: 2
+```
 
 ## <a name="ex2"></a>Example: Applying the quota service to a path
 
@@ -188,17 +192,18 @@ The quota is applied to the `/hello` path, and a helper function is configured. 
 
 >The name of the service instance in this example is `myquota`, and that name must match the name that was used when the quota service was declared. 
 
-    paths:     
-       /hello:
-          x-swagger-router-controller: hello_world
-          x-a127-apply:
-            myquota:
-               key:
-                  helper: quota
-                  function: setKey
-                weight: 2
-                allow: 10
-
+```yaml
+  paths:     
+    /hello:
+        x-swagger-router-controller: hello_world
+        x-a127-apply:
+          myquota:
+            key:
+                helper: quota
+                function: setKey
+            weight: 2
+            allow: 10
+```
 
 ## <a name="moreinfo"></a>For more information
 
