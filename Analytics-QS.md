@@ -46,7 +46,7 @@ You can configure these options in the `a127-services` declaration:
 
 * **proxy**: The name of the API proxy. This is the name that will show up in the Analytics dashboards. 
 
-* **flushInterval**: Intervals at which records are uploaded to Apigee, in miliseconds.
+* **flushInterval**: Intervals at which records are uploaded to Apigee, in milliseconds.
 
 * **batchSize**: The number of analytics records sent to Apigee in each batch.
 
