@@ -17,7 +17,7 @@
     * [Add Spike Arrest][quickstart-add-spike-arrest]
     * [Add Caching] [quickstart-add-caching]
     * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
-    * [Add Apigee Analytics] [quickstart-add-analytics-apigee]
+    * [Add Apigee Analytics](https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS)
     * [Implement a Controller] [quickstart-implement-controller]
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
