@@ -1,6 +1,8 @@
 # Quota policy 
 
 * [About this policy](about#)
+* [Example: Declaring the quota policy](#ex1)
+* [Example: Applying the quota policy to a path](#ex2)
 * [NPM modules](#npm)
 * [Configuration options](#options)
 * [Policy attributes](#attributes)
@@ -9,8 +11,7 @@
 * [In-memory-specific configuration](#memory)
 * [Use with helper functions](#helper)
 * [Usage notes](#usage)
-* [Example: Declaring the quota service](#ex1)
-* [Example: Applying the quota service to a path](#ex2)
+* [What's the difference between spike arrest and quota?](#difference)
 * [For more information](#moreinfo)
 
 
@@ -20,9 +21,46 @@ Use the Quota policy to configure the number of request messages that an app is 
 
 When an app reaches its quota limit, subsequent API calls are rejected; a127  returns a 403 status error message for every request that exceeds the Quota.
 
+## <a name="ex1"></a>Example: Declaring the quota policy
+
+In this example, the "memory" quota module is declared and configured for an a127 project. 
+
+>Note that in this example, the name of the quota service instance is `myquota`. You'll reference this name when you apply the quota to a path.  
+
+ 
+```yaml
+  a127-services:
+    myquota:
+      provider: volos-quota-memory
+      options:
+        timeUnit: minute
+        interval: 1
+        allow: 2
+```
+
+## <a name="ex2"></a>Example: Applying the quota policy to a path
+
+In this example, the quota is applied to the `/hello` path, and a helper function is configured. The helper source file is `./api/helpers/quota.js`. And, the `setKey` function will be called each time this policy is executed. 
+
+>The name of the service instance in this example is `myquota`, and that name must match the name that was used when the quota service was declared. 
+
+```yaml
+  paths:     
+    /hello:
+        x-swagger-router-controller: hello_world
+        x-a127-apply:
+          myquota:
+            key:
+                helper: quota
+                function: setKey
+            weight: 2
+            allow: 10
+```
+
+
 ## <a name="npm"></a>NPM modules
 
-You must install the `volos-quota-*` NPM module corresponding to the quota service implementation you wish to use:
+You must install the `volos-quota-*` NPM module corresponding to the quota service implementation you wish to use. Note that these modules are automatically installed when you create a new a127 project. They are listed in the project's `package.json` by default. 
 
 * **volos-quota-apigee** - Uses the Apigee Edge quota service for storing and enforcing quota counts. The a127 API communicates directly with Apigee Edge for quota storage and enforcement. To use this option, you must have an a127 account that is configured with the `apigee` provider.  See also [Apigee-specific configuration](#apigee).
 
@@ -34,7 +72,7 @@ You can read more about these open-source modules in the [apigee-127/volos](http
 
 ## <a name="options"></a>Configuration options
 
-Set these configuration options in the `a127-services` part of your project's `swagger.yaml` file:
+Set these configuration options when you declare the policy in the `a127-services` part of your project's `swagger.yaml` file:
 
 ```yaml
   a127-services:
@@ -169,41 +207,13 @@ Time of day is defined as hours, minutes, and seconds in the following format: h
 
 Note that two notations, 00:00:00 and 24:00:00, are available to distinguish the two midnights that can be associated with one date. Therefore 2015-02-04 24:00:00 is the same date and time as 2015-02-05 00:00:00. The latter is usually the preferred notation.
 
-## <a name="ex1"></a>Example: Declaring the quota service
+## <a name="difference"></a>What's the difference between spike arrest and quota?
 
-The "memory" quota module is declared and configured for an a127 project. 
+It’s important to choose the right tool for the job at hand. Quota policies configure the number of request messages that a client app is allowed to submit to an API over the course of an hour, day, week, or month. The quota policy enforces consumption limits on client apps by maintaining a distributed counter that tallies incoming requests.
 
->Note that in this example, the name of the quota service instance is `myquota`. You'll reference this name when you apply the quota to a path.  
+Use a quota policy to enforce business contracts or SLAs with developers and partners, rather than for operational traffic management. For example, a quota might be used to limit traffic for a free service, while allowing full access for paying customers.
 
- 
-```yaml
-  a127-services:
-    myquota:
-      provider: volos-quota-memory
-      options:
-        timeUnit: minute
-        interval: 1
-        allow: 2
-```
-
-## <a name="ex2"></a>Example: Applying the quota service to a path
-
-The quota is applied to the `/hello` path, and a helper function is configured. The helper source file is `./api/helpers/quota.js`. And, the `setKey` function will be called each time this policy is executed. 
-
->The name of the service instance in this example is `myquota`, and that name must match the name that was used when the quota service was declared. 
-
-```yaml
-  paths:     
-    /hello:
-        x-swagger-router-controller: hello_world
-        x-a127-apply:
-          myquota:
-            key:
-                helper: quota
-                function: setKey
-            weight: 2
-            allow: 10
-```
+Use spike arrest to protect against sudden spikes in API traffic. Typically, spike arrest is used to head off possible DDoS or other malicious attacks. See also [Spike arrest policy](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference).
 
 ## <a name="moreinfo"></a>For more information
 
