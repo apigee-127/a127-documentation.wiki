@@ -24,12 +24,13 @@ The answers to questions like these help you improve your APIs, attract the righ
        options:
          key: *apigeeProxyKey
          uri: *apigeeProxyUri
-         proxy: WeatherExample,
-         bufferSize: 100,
-         flushInterval: 10,
+         proxy: WeatherExample
+         bufferSize: 100
+         flushInterval: 10
          batchSize: 10
   ```
 6. Apply the analytics policy to each path you for which you want to collect analytics data. For example:
+
   ```yaml
     /weather:
       x-swagger-router-controller: weather

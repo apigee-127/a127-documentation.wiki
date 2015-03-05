@@ -57,6 +57,7 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
 * Policy reference
 
     * [Quota policy](https://github.com/apigee-127/a127-documentation/wiki/Quota-reference)
+    * [Spike arrest policy](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference)
 
 * Reference
 
