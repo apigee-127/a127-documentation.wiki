@@ -1,11 +1,11 @@
 # a127 release notes
 
-* [a127 releases](#a127)
+* [Recent a127 releases](#a127)
 * [Recent swagger-editor releases](#editor)
 * [Recent swagger-tools releases](#tools)
 * [Getting help](#help)
 
-## <a name="a127"></a>a127 releases 
+## <a name="a127"></a>Recent a127 releases 
 
 ### Release v0.12.3 - 2-25-2015
 
