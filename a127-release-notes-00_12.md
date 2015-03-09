@@ -11,9 +11,8 @@
 
 ##### Changes
 
-* Merge pull request #39 from dehru/master
-    >Fix the terminal messages when PORT is passed in
-* Include 'message' property in errors returned to client from skeleton app
+* Merge pull request #39 from dehru/master. Fix the terminal messages when PORT is passed in.
+* Include `message` property in errors returned to client from skeleton app.
 
 ### Release v0.12.1 - 2-17-2015
 
