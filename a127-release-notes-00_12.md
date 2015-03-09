@@ -1,6 +1,20 @@
 # a127 release notes
 
 
+### Release v0.12.3 - 2-25-2015
+
+##### Changes
+
+* Remote proxy app should be tied to account environment that creates it. Fixes #67
+
+### Release v0.12.2 - 2-23-2015
+
+##### Changes
+
+* Merge pull request #39 from dehru/master
+    >Fix the terminal messages when PORT is passed in
+* Include 'message' property in errors returned to client from skeleton app
+
 ### Release v0.12.1 - 2-17-2015
 
 ##### Changes
