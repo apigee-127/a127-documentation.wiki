@@ -215,6 +215,7 @@ You can use helper functions to set quota policy attributes programmatically, su
 
 In addition applying cache policies in your `swagger.yaml` file, you can also access the underlying cache services directly in your controllers. For details, see [Programmatic access to a127 services](https://github.com/apigee-127/a127-samples/tree/master/a127-cache-programmatic). 
 
+
 ## <a name="analytics"></a>Is cache analytics data available?
 
 Currently, the Apigee Edge Analytics Services do not capture a127 cache data. This is true whether or not you add an analytics policy to your API. Therefore, a127 cache information does not show up in the Cache Performance dashboard on Edge. For example, the number of cache hits will not show up in the dashboard, as you might expect. 
