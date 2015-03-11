@@ -54,6 +54,7 @@
 
     * [Quota policy](https://github.com/apigee-127/a127-documentation/wiki/Quota-reference)
     * [Spike arrest policy](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference)
+    * [Cache policy](https://github.com/apigee-127/a127-documentation/wiki/Cache-reference)
 
 * Reference
 
