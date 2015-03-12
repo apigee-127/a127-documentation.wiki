@@ -93,3 +93,7 @@ function cacheKey(req) {
 
 > Tip: You can add whatever logic you wish to use to evaluate the Cache key, but don't add too much complexity or your latency may go way up!
 
+## More information
+
+* [Cache reference](https://github.com/apigee-127/a127-documentation/wiki/Cache-reference)
+
