@@ -1,6 +1,6 @@
 # Prerequisites
 * [Node.js](http://nodejs.org/download/) version 0.10.24 or higher installed on the machine where you want to run Apigee-127. Check the current version with `node --version`.
-* npm version 1.3 or higher. Check the current version with `npm --version`. Note that npm is installed with Node.js. 
+* npm version 1.3 or higher. Check the current version with `npm --version`. Note that npm is installed with Node.js. Typically, installing npm separately is not required. 
 
 # Installation
 You can install `apigee-127` either through npm or by cloning and linking the code from GitHub.  This document covers the installation details for installing from npm.
