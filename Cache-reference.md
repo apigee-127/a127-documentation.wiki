@@ -23,7 +23,7 @@
 
 You can improve your API's performance dramatically with the cache policy.
 
-To see a quick example, see [Adding a cache](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching). 
+To see a quick example, see [Adding a cache policy](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching). 
 
 ## <a name="ex1"></a>Example: Declaring the cache policy
 
