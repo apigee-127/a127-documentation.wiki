@@ -7,7 +7,9 @@ You can install `apigee-127` either through npm or by cloning and linking the co
 
 ### Linux / Mac OS X, in a Terminal Window:
 
-Apigee-127 includes a command-line interface that is most easily used when it is on the PATH of your environment.  npm allows you to install a module globally using the `-g` option.  Using this option with a default configuration will attempt to put the `a127` executable in a directory that needs root permissions such as `/usr/local/bin`.  You have two options -- install with `sudo` or configure npm without using `sudo`. Installing without `sudo` is the recommended approach. 
+Apigee-127 includes a command-line interface that is most easily used when it is on the PATH of your environment.  npm allows you to install a module globally using the `-g` option.  Using this option with a default configuration will attempt to put the `a127` executable in a directory that needs root permissions such as `/usr/local/bin`.  
+
+You have two options -- install with `sudo` or configure npm without using `sudo`. Installing without `sudo` is the recommended approach. 
 
 #### Installing with sudo
 
