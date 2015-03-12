@@ -76,7 +76,7 @@ Here's a sample helper function, where the cache key is set based on a query par
 
 ## <a name="need"></a>What you need to know about cache
 
-Your a127 API will fetch response data from the cache whenever the response data changes or when the cache reaches its configured time to live. 
+Your a127 API will fetch response data from the cache whenever the response data changes or when the cache reaches its configured time to live. PUT, POST, and DELETE requests will also invalidate the cache.
 
 ## <a name="modules"></a>Installing cache modules
 
@@ -245,7 +245,6 @@ You might want to use a general purpose cache to:
 * [weather-advanced sample](https://github.com/apigee-127/a127-samples/weather-advanced) on GitHub
 * [cache-example](https://github.com/apigee-127/a127-samples/cache-examkple) on GitHub
 * [Programmatic access to a127 services](https://github.com/apigee-127/a127-samples/tree/master/a127-cache-programmatic)
-
 
 
 
