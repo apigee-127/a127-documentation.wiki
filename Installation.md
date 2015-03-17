@@ -15,28 +15,28 @@ You have two options -- install with `sudo` or configure npm without using `sudo
 
 Use `sudo` to execute the npm command:
 
-    ```bash
-        $ sudo npm install -g apigee-127
-    ```
-    Then, before attempting to create a new project, do the following. This step is intended to avoid possible permission conflicts that may occur when you create a project:
+```bash
+$ sudo npm install -g apigee-127
+```
+Then, before attempting to create a new project, do the following. This step is intended to avoid possible permission conflicts that may occur when you create a project:
 
-     ```bash
-        $ sudo npm cache clear 
-           -- OR -- 
-        $ sudo chown -R $USER ~/.npm
-     ```
+```bash
+$ sudo npm cache clear 
+-- OR -- 
+$ sudo chown -R $USER ~/.npm
+```
 
 #### Installing without using sudo (recommended)
 
 Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
-	Once you have configured npm in this manner, open a Terminal window and type the following command:
+Once you have configured npm in this manner, open a Terminal window and type the following command:
 
-	```bash
-   	$ npm install -g apigee-127
-	```
+```bash
+$ npm install -g apigee-127
+```
 
-	This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
+This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
 
 >**Tip:** For a fairly comprehensive list of npm install options without using sudo, see https://gist.github.com/isaacs/579814. 
 
@@ -61,16 +61,16 @@ For a list of dependencies and Node.js modules that are relevant to an Apigee-12
 
 If you see an error like this when you try to install Apigee-127:
 
-	````
-	46 error Error: shasum check failed for /tmp/npm-9458-zywjMau6/registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
-	46 error Expected: 2c3bd0b773d5889886d561ec84ff97b23f2a1b2b
-	46 error Actual:   7e5e107ea02823774272641a2b50ee70e17eccf3
-	46 error From:     https://registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
-	46 error     at /usr/lib/node_modules/npm/node_modules/sha/index.js:38:8
-	46 error     at ReadStream.<anonymous> (/usr/lib/node_modules/npm/node_modules/sha/index.js:85:7)
-	46 error     at ReadStream.emit (events.js:117:20)
-	46 error     at _stream_readable.js:943:16
-	46 error     at process._tickCallback (node.js:419:13)
-	````
+````
+46 error Error: shasum check failed for /tmp/npm-9458-zywjMau6/registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
+46 error Expected: 2c3bd0b773d5889886d561ec84ff97b23f2a1b2b
+46 error Actual:   7e5e107ea02823774272641a2b50ee70e17eccf3
+46 error From:     https://registry.npmjs.org/apigee-127/-/apigee-127-0.6.2.tgz
+46 error     at /usr/lib/node_modules/npm/node_modules/sha/index.js:38:8
+46 error     at ReadStream.<anonymous> (/usr/lib/node_modules/npm/node_modules/sha/index.js:85:7)
+46 error     at ReadStream.emit (events.js:117:20)
+46 error     at _stream_readable.js:943:16
+46 error     at process._tickCallback (node.js:419:13)
+````
 
 You may be able to resolve it by executing `sudo npm cache clear`. Then, try re-installing. 
