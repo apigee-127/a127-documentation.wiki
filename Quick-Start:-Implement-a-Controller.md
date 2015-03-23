@@ -1,5 +1,4 @@
 
-[![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png "Ask questions on the Apigee Community")](https://community.apigee.com)
 
 
 ##Implementing an API controller
