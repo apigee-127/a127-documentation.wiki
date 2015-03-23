@@ -1,6 +1,6 @@
 # Getting help with a127 questions
 
-[![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png "Ask questions on the Apigee Community")](https://community.apigee.com)
+[![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png "Ask questions on the Apigee Community")](https://community.apigee.com?via=github)
 
 
 ## Support Statement
