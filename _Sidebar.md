@@ -1,5 +1,7 @@
 ###Contents
 
+**Stuck? Have questions?** Do you have an Apigee-127 question? Are you stuck on a problem? Something's not working? Ask the [Apigee Community](https://community.apigee.com)! Just post your questions directly to the [Apigee-127 forum](https://community.apigee.com/spaces/12/index.html). 
+
 * [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
 
 * [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
