@@ -1,7 +1,7 @@
 | **Stuck? Have questions?** Ask the [Apigee Community](https://community.apigee.com) ! |
  :------------------------------------------------------------------------------------:
 
-![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png)
+[![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png)](https://community.apigee.com)
 
 
 ##Implementing an API controller
