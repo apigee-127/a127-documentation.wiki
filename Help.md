@@ -1,5 +1,8 @@
 # Getting help with a127 questions
 
+[![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png "Ask questions on the Apigee Community")](https://community.apigee.com)
+
+
 ## Support Statement
 Apigee-127 is a toolkit that enables API developers to quickly build an API in Node.js with a Model-first approach based on Swagger 2.0.  The output of work done with Apigee-127 includes:
 * A Node.js app which represents a single API
