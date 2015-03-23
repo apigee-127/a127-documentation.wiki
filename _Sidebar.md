@@ -1,6 +1,6 @@
 ###Contents
 
-| **Stuck? Have questions?** Ask the [Apigee Community](https://community.apigee.com)! |
+| **Stuck? Have questions?** Ask the [Apigee Community](https://community.apigee.com) ! |
  :------------------------------------------------------------------------------------:
 
 * [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
