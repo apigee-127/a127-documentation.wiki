@@ -1,7 +1,7 @@
-##Implementing an API controller
-
 | **Stuck? Have questions?** Ask the [Apigee Community](https://community.apigee.com) ! |
  :------------------------------------------------------------------------------------:
+
+##Implementing an API controller
 
 This topic explains how to implement a controller. The `x-swagger-router-controller` Swagger extension element is used to specify the name of a controller file. The quick start example defines a `hello_world` controller file, which is by default in `api/controllers/hello_world.js`. 
 
