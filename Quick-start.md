@@ -25,7 +25,7 @@ From the root folder of the Apigee-127 project, execute:
 
 `a127 project edit`
 
-![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/a127-editor.png)
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor-3.png)
 *The Swagger editor for Apigee-127*
 
 You'll start working with the editor in the next Quick Start topic: [Add a Quota][quickstart-add-qouta]. 
