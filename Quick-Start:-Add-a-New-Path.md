@@ -63,7 +63,6 @@ As noted previously, `the x-swagger-router-controller` maps a path to a controll
 paths:
   /hello:
     x-swagger-router-controller: hello_world
-    x-a127-authorizations: {}
     x-a127-apply: {}
     get:
       description: Returns 'Hello' to the caller
@@ -76,7 +75,6 @@ or at the operation level, like this:
 ```yaml
 paths:
   /hello:
-    x-a127-authorizations: {}
     x-a127-apply: {}
     get:
       x-swagger-router-controller: hello_world
