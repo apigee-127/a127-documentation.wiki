@@ -14,6 +14,8 @@ Volos.js includes Node.js modules for adding these services to an API:
 
 * **Quota:** Quota on a per-API, per-resource, per-header or per-parameter basis, or with a customized function.
 
+* **Spike arrest:**  Protects against traffic spikes. 
+
 # Execution environment options
 
 Developers can choose to configure Volos.js to run in several different modes:
