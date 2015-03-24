@@ -2,6 +2,8 @@
 
 Apigee-127 provides the tools you need to design and build Enterprise-class APIs entirely in Node.js and deploy them on any Node.js runtime system.
 
+If you want to skip the intro and try some examples, check out the "Quick Start" topics.
+
 In this topic, we'll introduce the parts of Apigee-127 and discuss its unique model-first approach to API development. 
 
 * [Quick overview](#overview)
