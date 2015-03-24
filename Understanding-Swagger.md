@@ -42,4 +42,4 @@ YAML is intended to be easy for humans to read. Every Apigee-127 project include
 
 ## <a name="nextstep"></a>Next step
 
-Now that you know a little about Swagger, go to the next topic "[The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)" for details on the elements and extensions you need to know about to build an Apigee-127 model.
+For a more detailed look at how Apigee-127 uses Swagger, see "[The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)".
