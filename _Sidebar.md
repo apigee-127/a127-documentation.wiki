@@ -1,7 +1,6 @@
 ###Contents
 
-| Need help? Visit the 
- [Apigee Community](https://community.apigee.com?via=github) ! |
+| Need help? Visit the [Apigee Community](https://community.apigee.com?via=github) ! |
   :-----------------------------------------------------------------------------------:
 
 * [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
