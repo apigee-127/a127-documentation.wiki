@@ -15,12 +15,13 @@ You've seen paths in previous Quick Start topics. The `/hello` path in the origi
     /hello:
       # binds a127 app logic to a route
       x-swagger-router-controller: hello_world
-      x-a127-authorizations: {}
       x-a127-apply: {}
       get:
         description: Returns 'Hello' to the caller
         # used as the method name of the controller
         operationId: hello
+        security:
+          - oauth2: []
         parameters:
           - name: name
             in: query
@@ -44,7 +45,7 @@ The parts of the path definition include:
 
 * `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`. See [More about route handling]() below. 
 
-* `x-a127-authorizations` can be used to apply schemes such as OAuth2. 
+* `security:` can be used to apply security schemes such as OAuth, Basic authentication, and API keys.  
 
 * `x-a127-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
