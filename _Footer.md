@@ -1,1 +1,1 @@
-Having Trouble?  Try posting your question to the [Apigee Community](https://community.apigee.com/). Or, try our [a127 help page](https://github.com/apigee-127/a127-documentation/wiki/Help)
+Having Trouble?  Try posting your question to the [Apigee Community](https://community.apigee.com/). Or, for more links and resources, check out our [Help Page](https://github.com/apigee-127/a127-documentation/wiki/Help)
