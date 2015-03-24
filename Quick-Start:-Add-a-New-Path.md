@@ -1,6 +1,6 @@
 # Anatomy of a path
 
-This topic looks at how paths are constructed and wired to response objects in the Swagger API specification file. 
+This topic looks at how paths are constructed and wired to response objects in an A127 project's Swagger configuration file. 
 
 * [Simple path example](#simple)
 * [More about route handling](#more)
