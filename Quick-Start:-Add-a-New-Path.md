@@ -45,7 +45,11 @@ The parts of the path definition include:
 
 * `x-swagger-router-controller` is a custom Apigee-127 extension to the Swagger model that maps a path to a controller file. For instance, `/weather` gets mapped to `api/controller/weather.js`. See [More about route handling]() below. 
 
-* `security:` can be used to apply security schemes such as OAuth, Basic authentication, and API keys.  
+* `operationId` maps to a method name in the controller file. 
+
+* `security:` can be used to apply security schemes such as OAuth, Basic authentication, and API keys. 
+
+* `parameters:` specifies any parameters used by the path. They can be passed as query or form parameters, or headers. 
 
 * `x-a127-apply` can be used to apply volos quotas ([Quickstart: Add Quotas](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Quota)) and caches ([Quickstart: Add Caching](https://github.com/WWitman/docs/wiki/Quick-Start:-Add-Caching)).
 
