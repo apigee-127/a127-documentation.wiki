@@ -20,7 +20,7 @@ These are the main parts of Apigee-127.
 
 * A [Swagger 2.0 Editor] [swagger-editor] running locally, built for the Swagger Community by Apigee. The editor lets you design, build, test your API with easy-to-learn YAML configuration. 
 
-![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/a127-editor.png)
+![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/swagger-editor-3.png)
 
 * [Swagger Tools] [swagger-tools-github] middleware for Node.js including Message Validation, Authorization and Routing. Swagger Tools extensions provide the glue between the Swagger editor configuration and your API implementation.
 
