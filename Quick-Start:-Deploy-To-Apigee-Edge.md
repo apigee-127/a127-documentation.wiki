@@ -71,9 +71,8 @@ The `$ a127 project deploy` command includes these options:
 
 When deploying for production, we recommend that you either:
 
-    a. use `npm shrinkwrap` or
-
-    b. use the -u option. 
+* use `npm shrinkwrap` or
+* use the -u option. 
 
 If you do neither, the actual version of npm packages that you get may differ from your local environment. If -u is not specified, Edge excutes an `npm install`, using the `package.json` file as its reference.
 
