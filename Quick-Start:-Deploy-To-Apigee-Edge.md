@@ -64,6 +64,21 @@ The `$ a127 project deploy` command includes these options:
 * -d or --docs [path]
     >Overrides the base path from where your API's documentation is accessed. The default is `/docs`.
 
+* -u or --upload
+    > Uploads Node.js modules to Edge instead of resolving them on Edge. Without this option, it's like running `npm install` on Edge. 
+
+## Recommendations on the -u option
+
+When deploying for production, we recommend that you either:
+
+a. use `npm shrinkwrap` or
+b. use the -u option. 
+
+If you do neither, the actual version of npm packages that you get may differ from your local environment. If -u is not specified, Edge excutes an `npm install`, using the `package.json` file as its reference.
+
+After your project is deployed, Edge will not subsequently update or change any of the modules, unless you redeploy. It's a good practice to lock down the package versions in `package.json` before deploying your project to a production environment. 
+
+
 ## <a ref="test"></a>Test your API on Edge
 
 `$ curl http://ORG-ENV.apigee.net/PROJECT-NAME`
