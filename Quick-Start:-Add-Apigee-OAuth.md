@@ -202,7 +202,7 @@ Now, with valid client credentials in hand, you can request an access token from
 >Note: We're going to specify that we are using the client credentials grant type. This simply means that to obtain an access token, the client has to provide two key pieces of information: the client ID and client secret. 
 
   ```bash
-    curl -X POST "http://localhost:10010/accesstoken" -d "grant_type=client_credentials&client_id=o2lxnymziDkjXNgGtb9&client_secret=S9vUARV" | python -m json.tool
+    curl -X POST "http://localhost:10010/tokentypes/client/token" -H "x-DNA-Api-Key: o2lxnymziDkjXNgGtb9"  -d "grant_type=client_credentials&client_id=o2lxnymziDkjXNgGtb9&client_secret=S9vUARV" | python -m json.tool
     {
         "access_token": "7zSVVqNCsGYQKWDKyXGOTUBA",
         "api_product_list": "[Test App product]",
