@@ -48,9 +48,9 @@ You set up your quota to allow two API calls per minute. On the third call withi
 1. Start the app with `a127 project start`. 
 2. Call the API three times in quick succession:
   ```bash
-          $ curl http://localhost:10010/hello\?name\=Me 
-          $ curl http://localhost:10010/hello\?name\=Me 
-          $ curl http://localhost:10010/hello\?name\=Me 
+          $ curl http://localhost:10010/hello?name=Me 
+          $ curl http://localhost:10010/hello?name=Me 
+          $ curl http://localhost:10010/hello?name=Me 
             Error: exceeded quota<br> &nbsp; &nbsp;at...
   ```
 
