@@ -10,6 +10,14 @@ This topic lists common problems that you may encounter when using Apigee-127 an
 * Installation errors
 * Changing the Usergrid Cassandra port
 
+### Using debug mode
+
+Set DEBUG=true on a127 commands to output extra debug information. For example:
+
+    `DEBUG=true a127 account create`
+
+On Windows systems, it works a little differently. You need to set the DEBUG environment variable to true before issuing the a127 command.
+
 ###Incorrect or expired keys
 
 A possible source of error is using incorrect or expired app keys in your configuration. Make sure, for example, that your Twitter credentials are current.
