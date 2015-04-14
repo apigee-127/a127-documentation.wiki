@@ -2,6 +2,7 @@
 
 This topic lists common problems that you may encounter when using Apigee-127 and their solutions. Issues discussed in this topic include:
 
+* Using debug mode
 * Incorrect or expired keys
 * Use of bodyParser() method when parsing a request body
 * Error stating that node_modules is too big when you deploy to Apigee Edge
