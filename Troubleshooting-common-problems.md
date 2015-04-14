@@ -15,7 +15,7 @@ This topic lists common problems that you may encounter when using Apigee-127 an
 
 Set DEBUG=true on a127 commands to output extra debug information. For example:
 
-    DEBUG=true a127 account create
+    DEBUG=true a127 project deploy
 
 On Windows systems, it works a little differently. You need to set the DEBUG environment variable to true before issuing the a127 command.
 
