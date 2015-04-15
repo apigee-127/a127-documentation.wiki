@@ -7,6 +7,28 @@
 
 ## <a name="a127"></a>Recent a127 releases 
 
+
+### Release v0.12.5 - 4-7-2015
+
+##### Changes
+
+* Increase timeout to hopefully fix travis-ci issue.
+* Fix config that caused swagger editor to do some crazy looping.
+
+
+### Release v0.12.4 - 3-25-2015
+
+##### Commits
+
+* Enable travis-ci
+* Update README.md
+
+##### Merged pull requests
+
+* Merge pull request #42 from jansinger/master
+    >Update apigee.js -- Fixed buildApigeeResourceDefEndPoint to use the baseuri from the current account instead of static apigee-cloud url.
+
+
 ### Release v0.12.3 - 2-25-2015
 
 ##### GitHub issues fixed
