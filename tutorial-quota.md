@@ -60,7 +60,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 
     ```a127 project edit```
 
-    Note: This file Swagger 2.0-compliant file defines the structure of your API, including routes, parameters, policies, responses, and more. It is written in the highly readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
+    >Note: This file Swagger 2.0-compliant file defines the structure of your API, including routes, parameters, policies, responses, and more. It is written in the highly readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
 5. Remove the entire `paths` block (everything that is indented under `paths:`)from the Swagger file, and replace it with this block. 
 Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
 ```yaml
