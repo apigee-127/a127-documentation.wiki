@@ -40,7 +40,8 @@ We recommend that you:
 Okay, now let's create an API using a127. It'll be a simple API, but more interesting than 'hello world'. This API returns weather data from a cloud-based weather service called [OpenWeatherMap](http://openweathermap.org/). Our API will let you specify a city name, and get back the weather for that city.
 
 1. In a new or temp directory, create an a127 project called `quota-tutorial`:
-```a127 project create quota-tutorial```
+
+    ```a127 project create quota-tutorial```
 2. CD to the new project directory: `cd quota-tutorial`
 3. Install Node.js dependencies: `npm install`
 4. In a text editor, open the `package.json` file in the project root directory, and add the request.js module to the list of dependencies. We'll use this module when we implement the project's controller. 
