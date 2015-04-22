@@ -109,21 +109,24 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
           request.get(url).pipe(res);
           };
     ```
-    
+
     >Note: The getWeatherByCity() method makes a callout to the backend service to retrieve weather data. Essentially, your a127 API is a proxy for that backend API. As we'll see, one advantage of using a127 is the ability to add policies and other features to the API proxy.
 8. Save the file.  
 9. Start the project.
-```bash
-cd tutorial-quota
-a127 project start
-```
-Note: This command starts the main Node.js file <project-root>/app.js. Take a look at this file. It creates the project server, adds middleware, and prints a help message. Feel free to change the help message to reflect how you call this API (shown in the next step).
-10. Test the API. It'll return weather data for the specified city.
-```bash
-curl http://127.0.0.1:10010/weather?city=Hanover,PA
 
-{"coord":{"lon":-76.98,"lat":39.8},"sys":{"message":0.011,"country":"United States of America","sunrise":1429525334,"sunset":1429573876},"weather":[{"id":800,"main":"Clear","description":"sky is clear","icon":"02d"}],"base":"stations","main":{"temp":75.75,"temp_min":75.75,"temp_max":75.75,"pressure":995.57,"sea_level":1015.6,"grnd_level":995.57,"humidity":68},"wind":{"speed":10.32,"deg":200.5},"clouds":{"all":8},"dt":1429549449,"id":4558475,"name":"Hanover","cod":200}
-```
+    ```bash
+    cd tutorial-quota
+    a127 project start
+    ```
+
+    >Note: This command starts the main Node.js file <project-root>/app.js. Take a look at this file. It creates the project server, adds middleware, and prints a help message. Feel free to change the help message to reflect how you call this API (shown in the next step).
+10. Test the API. It'll return weather data for the specified city.
+
+    ```bash
+    curl http://127.0.0.1:10010/weather?city=Hanover,PA
+
+    {"coord":{"lon":-76.98,"lat":39.8},"sys":{"message":0.011,"country":"United States of America","sunrise":1429525334,"sunset":1429573876},"weather":[{"id":800,"main":"Clear","description":"sky is clear","icon":"02d"}],"base":"stations","main":{"temp":75.75,"temp_min":75.75,"temp_max":75.75,"pressure":995.57,"sea_level":1015.6,"grnd_level":995.57,"humidity":68},"wind":{"speed":10.32,"deg":200.5},"clouds":{"all":8},"dt":1429549449,"id":4558475,"name":"Hanover","cod":200}
+    ```
 
 You now have a working weather API. You've seen some important parts of an a127 project. Let's review them:
 
