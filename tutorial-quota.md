@@ -264,37 +264,42 @@ Up until now, we've been running the a127 project locally. This is great for tes
 If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 project there. In this scenario, EB serves as the Node.js container where your a127 project runs. 
 
 1. Create an a127 "account" where you specify AWS as the deployment target. 
-```sh
-a127 account create <give an account name here>
-```
-**Note:** An a127 account is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
+
+    ```sh
+    a127 account create <give an account name here>
+    ```
+    >Note: An a127 account is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
 2. Follow the prompts and specify `amazon` as the provider:
-```sh
-    a127 account create aws-target
-    [?] Provider? amazon
-    Account aws-target
-    ==================
-    provider: amazon
 
-    done
-```
+    ```sh
+        a127 account create aws-target
+        [?] Provider? amazon
+        Account aws-target
+        ==================
+        provider: amazon
+
+        done
+    ```
 3. Now, be sure to select the account, making it the active account:
-```
-a127 account select aws-target
-```
-4. Verify that the account is selected:
-```
-a127 account show
 
-Account
-=======
-provider: amazon
-name: aws-target
-```
+    ```
+    a127 account select aws-target
+    ```
+4. Verify that the account is selected:
+
+    ```
+    a127 account show
+
+    Account
+    =======
+    provider: amazon
+    name: aws-target
+    ```
 4. Run the deploy command (from the root directory):
-```
-a127 project deploy
-```
+
+    ```
+    a127 project deploy
+    ```
 
 An <account-name>.zip file is saved in the deployments directory. You can now upload this zip file to Elastic Beanstalk. See the EB docs for specific import instructions.
 
@@ -304,64 +309,70 @@ An <account-name>.zip file is saved in the deployments directory. You can now up
 
 Next, show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. Furthermore, when you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
 
-Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account signup page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
+>Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account signup page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
 
 1. Create an a127 "account" where you specify Apigee as the deployment target. 
-```sh
-a127 account create <give an account name here>
-```
-Note: An a127 "account" is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
+
+    ```sh
+    a127 account create <give an account name here>
+    ```
+    >Note: An a127 "account" is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
 2. Follow the prompts and select `apigee` as the provider. When asked to create a service, say NO. We'll do that later.
-```bash
-    a127 account create apigee-target
-    [?] Provider? apigee
-    [?] Do you already have an account on apigee? Yes
-    [?] Base URI? https://api.enterprise.apigee.com  
-    [?] Organization? wwitman
-    [?] User Id? wwitman@apigee.com   //Use email address
-    [?] Password? **************
-    [?] Environment? test  //Choose either test or prod. 
-    [?] Virtual Hosts? default,secure  //Take the default
-    Account apigee-target
-    =====================
+
+    ```bash
+        a127 account create apigee-target
+        [?] Provider? apigee
+        [?] Do you already have an account on apigee? Yes
+        [?] Base URI? https://api.enterprise.apigee.com  
+        [?] Organization? wwitman
+        [?] User Id? wwitman@apigee.com   //Use email address
+        [?] Password? **************
+        [?] Environment? test  //Choose either test or prod. 
+        [?] Virtual Hosts? default,secure  //Take the default
+        Account apigee-target
+        =====================
+        baseuri: 'https://api.enterprise.apigee.com'
+        organization: wwitman
+        username: wwitman@apigee.com
+        password: '******'
+        environment: test
+        virtualhosts: 'default,secure'
+        provider: apigee
+
+        [?] Create account service? No   //--We do not need this yet.
+        done
+    ```
+3. Now, be sure to select the account, making it the active account. 
+
+    ```
+    a127 account select apigee-target
+    ```
+4. Verify that the correct account is selected. For example:
+
+    ```
+    a127 account show
+    Account
+    =======
     baseuri: 'https://api.enterprise.apigee.com'
-    organization: wwitman
+    organization: docs
     username: wwitman@apigee.com
     password: '******'
     environment: test
     virtualhosts: 'default,secure'
     provider: apigee
-
-    [?] Create account service? No   //--We do not need this yet.
-    done
-```
-3. Now, be sure to select the account, making it the active account. 
-```
-a127 account select apigee-target
-```
-4. Verify that the correct account is selected. For example:
-```
-a127 account show
-Account
-=======
-baseuri: 'https://api.enterprise.apigee.com'
-organization: docs
-username: wwitman@apigee.com
-password: '******'
-environment: test
-virtualhosts: 'default,secure'
-provider: apigee
-name: apigee-target
-```
+    name: apigee-target
+    ```
 4. Run the deploy command (from the root directory). This command deploys the project to the Edge account specified in your a127 "account".
-```
-a127 project deploy
-```
+
+    ```
+    a127 project deploy
+    ```
 5. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose when you created the a127 "account" (usually this is test or prod). 
 6. Test the API:
-```
-curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
-```
+
+    ```
+    curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
+    ```
 7. As before, call it several times in succession to verify that the quota policy is working. It should return an error after three API calls.
 
 ## Interlude
@@ -375,39 +386,44 @@ It's a good practice to use the Apigee provider if you intend to deploy your API
 To use the Apigee quota provider, all you need to do is add a line to the `x-a127-services` declaration for the quota policy:
 
 1. Open the project in Swagger editor.
-```sh
-a127 project edit
-```
+
+    ```sh
+    a127 project edit
+    ```
 2. In the `x-a127-services` section, replace `volos-quota-memory`   with `volos-quota-apigee`:
-```yaml
-    x-a127-services:
-      ## Add the quota policy
-      quota:
-        #provider: "volos-quota-memory"
-        provider: "volos-quota-apigee"
-        options:
-          timeUnit: "minute"
-          interval: 1
-          allow: 3
-```
+
+    ```yaml
+        x-a127-services:
+          ## Add the quota policy
+          quota:
+            #provider: "volos-quota-memory"
+            provider: "volos-quota-apigee"
+            options:
+              timeUnit: "minute"
+              interval: 1
+              allow: 3
+    ```
 3. Exit the editor. 
 3. Be sure your Apigee account (created previously) is the active account:
-```
-a127 account select apigee-target
-```
+
+    ```
+    a127 account select apigee-target
+    ```
 4. Run the deploy command (from the root directory):
-```
-a127 project deploy
-```
+
+    ```
+    a127 project deploy
+    ```
 5. (Optional) Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
 6. Test the API. Now, this time you need to use the URL for the API deployed on Edge. The correct URL looks like this:
-```
-curl http://<your-org>-<your-env>.apigee.net/<project-name>/weather?city=<your-city>
-```
-For example:
-```
-curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
-```
+
+    ```
+    curl http://<your-org>-<your-env>.apigee.net/<project-name>/weather?city=<your-city>
+    ```
+    For example:
+    ```
+    curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
+    ```
 7. Call the API several times in succession to verify that the quota policy is working. It should fail after three tries with the error "exceeded quota". 
 
 What's different? The deployed project works the same as it did when the "in memory" quota provider was used. However, now we're using the quota service that's built into Apigee Edge. The Edge quota service is more enterprise-grade and robust than the in-memory quota service, offering a distributed quota count across clustered servers. It's recommended to use the Apigee quota provider when you plan to deploy to Edge and for production use cases.
@@ -420,40 +436,44 @@ Note: You can configure other a127 policies in the same manner. They all follow 
 
 1. First, create an a127 RemoteProxy "service". 
 Note: As used here, the term "service" refers to an API proxy that is deployed on Apigee Edge and through which your a127 project communicates with Edge. This "service" is only required if you do not intend to deploy your a127 project to Edge. Here's the command; simply select RemoteProxy when prompted:
-```
-a127 service create my-remote-service
-[?] Service Type? (Use arrow keys)
-❯ RemoteProxy 
 
-Creating service my-remote-service from apigee-target...
-Remember to bind your service to any projects that require it.
-Service
-=======
-metadata:
-  account: apigee-target
-  type: RemoteProxy
-data:
-  uri: 'http://wwitman-test.apigee.net/my-remote-service'
-  key: nqV6FAajIr3b5OSK2GvEoTybzsj1NDcr
-```
-Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
+    ```
+    a127 service create my-remote-service
+    [?] Service Type? (Use arrow keys)
+    ❯ RemoteProxy 
+
+    Creating service my-remote-service from apigee-target...
+    Remember to bind your service to any projects that require it.
+    Service
+    =======
+    metadata:
+      account: apigee-target
+      type: RemoteProxy
+    data:
+      uri: 'http://wwitman-test.apigee.net/my-remote-service'
+      key: nqV6FAajIr3b5OSK2GvEoTybzsj1NDcr
+    ```
+    >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
 2. Bind the new remote service to your a127 project. 
-```
-cd quota-tutorial
-a127 project bind my-remote-proxy
 
-Service my-remote-service bound to Project quota-tutorial.
-If this project is deployed, you will need to redeploy to activate the new configuration.
-```
-Note: We don't need to redeploy because we're going to run the project locally. 
+    ```
+    cd quota-tutorial
+    a127 project bind my-remote-proxy
+
+    Service my-remote-service bound to Project quota-tutorial.
+    If this project is deployed, you will need to redeploy to activate the new configuration.
+    ```
+    >Note: We don't need to redeploy because we're going to run the project locally. 
 3. Start the project:
-```
-a127 project start
-```
+
+    ```
+    a127 project start
+    ```
 4. Call the API four times in quick succession. In the fourth try, you'll get the "exceeded quota" error. 
-```
-curl -i http://127.0.0.1:10010/weather?city=Niwot,CO
-{"message":"exceeded quota","status":403}
-```
+
+    ```
+    curl -i http://127.0.0.1:10010/weather?city=Niwot,CO
+    {"message":"exceeded quota","status":403}
+    ```
 
 Your locally-running a127 API is using the Apigee Edge quota service. If you want to deploy your project to Elastic Beanstalk or another (not Apigee Edge) Node.js platform, the Edge quota service will continue to work as long as your app can reach Apigee Edge from that deployment.
