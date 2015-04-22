@@ -47,7 +47,6 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     ```
     "dependencies": {
         "request": ""
-    ...
     ```
 5. In the project root directory, run `npm install` to pick up the module.
 3. Open the project's Swagger definition file in the Swagger editor:
