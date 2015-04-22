@@ -200,6 +200,7 @@ Helper functions are called before controllers, and are usually used to set poli
 3. Paste this Node.js code into the file and save the file. 
 
     >Note: The file exports the clientIp() function, which sets the quota key to the value of the IP address from which the API call originated. This pattern lets you apply quotas selectively. In the next step, we'll wire that function into the Swagger file. 
+
     ```javascript
         'use strict';
 
@@ -230,6 +231,7 @@ Helper functions are called before controllers, and are usually used to set poli
 2. Remove the `x-a127-apply` block in the /weather path that includes the quota policy, and replace it with this new block. 
 
     >Note: We're adding a "key" attribute to the quota. The attribute's value is set by the `clientIp` function in the `quota.js` helper file. The function is called whenever an API request is received, and executes before any controller code executes. (Note the `.js` isn't required. Just referring to the helper file as `quota` is sufficient.)
+
     ```yaml
         x-a127-apply:
             quota:
