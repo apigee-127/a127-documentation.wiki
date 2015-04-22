@@ -19,11 +19,11 @@
 
 ## <a name="editor"></a>Recent swagger-editor releases
 
-The [Swagger Editor](https://github.com/swagger-api/swagger-editor) lets you design your API specification and preview its documentation for your a127 API. This editor is installed with a127. You can find [swagger-editor release notes](https://github.com/swagger-api/swagger-editor/releases) on GitHub. 
+You can find [swagger-editor release notes](https://github.com/swagger-api/swagger-editor/releases) on GitHub. 
 
 ## <a name="tools"></a>Recent swagger-tools releases
 
-a127 depends on [swagger-tools](https://github.com/apigee-127/swagger-tools). You can find [swagger-tools release notes](https://github.com/apigee-127/swagger-tools/blob/master/RELEASE_NOTES.md) on GitHub. 
+You can find [swagger-tools release notes](https://github.com/apigee-127/swagger-tools/blob/master/RELEASE_NOTES.md) on GitHub. 
 
 ## <a name="help"></a>Getting help
 
