@@ -130,10 +130,10 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 
 You now have a working weather API. You've seen some important parts of an a127 project. Let's review them:
 
-* Swagger file -- The Swagger file is where you define the structure of your API: its paths, policies, responses, parameters, etc. It resides in <project-root>/api/swagger/swagger.yaml.
-* controller file -- Controllers are where you implement the operational logic for your API paths in Node.js. In this example, the controller makes a callout to a public weather API and returns the result in the response. 
-* A127 project structure -- You've seen the basic file structure -- the location of the Swagger file, controller files, package.json, main Node.js file, and so on.
-* a127 CLI -- You've used several a127 command line commands to create, edit, and start a project. For the complete list, see <TBD>. 
+* **Swagger file** -- The Swagger file is where you define the structure of your API: its paths, policies, responses, parameters, etc. It resides in <project-root>/api/swagger/swagger.yaml.
+* **controller file** -- Controllers are where you implement the operational logic for your API paths in Node.js. In this example, the controller makes a callout to a public weather API and returns the result in the response. 
+* **A127 project structure** -- You've seen the basic file structure -- the location of the Swagger file, controller files, package.json, main Node.js file, and so on.
+* **a127 CLI** -- You've used several a127 command line commands to create, edit, and start a project. For the complete list, see <TBD>. 
 
 Next, we'll show you how to add a quota policy to the API. 
 
@@ -142,43 +142,49 @@ Next, we'll show you how to add a quota policy to the API.
 The first thing you need to do is declare the quota policy in the `x-127-services` part of the Swagger file. 
 
 1. From the project root folder, open the Swagger editor again (if you previously closed it):
-```bash
-a127 project edit
-```
-2. Add the following quota policy block under `x-a127-services`, like this. Note: Here, we are simply *declaring* a quota policy, which we will apply to an API path later. Correct any YAML errors in the editor, if necessary. The editor is very picky about indentation.
-```yaml
-    x-a127-services:
-      ## Add the quota policy
-      quota:
-        provider: "volos-quota-memory"
-        options:
-          timeUnit: "minute"
-          interval: 1
-          allow: 3
-```
+
+    ```bash
+    a127 project edit
+    ```
+2. Add the following quota policy block under `x-a127-services`, like this. 
+
+    >Note: Here, we are simply *declaring* a quota policy, which we will apply to an API path later. Correct any YAML errors in the editor, if necessary. The editor is very picky about indentation.
+    ```yaml
+        x-a127-services:
+          ## Add the quota policy
+          quota:
+            provider: "volos-quota-memory"
+            options:
+              timeUnit: "minute"
+              interval: 1
+              allow: 3
+    ```
 3. Now that quota is declared, we're going to apply the policy to the `/weather` path with the `x-a127-apply` element. Place the element just below `x-swagger-router-controller` as shown below. Whenever the `/weather` path is called, the policy will be exectued. 
-```yaml
-    paths:
-      /weather:
-        x-swagger-router-controller: weather
-        x-a127-apply:
-            quota: {}
-        get:
-           ...
-           *** Note: everything below "get:"" stays the same. Do not make any other changes *** 
 
-```
+    ```yaml
+        paths:
+          /weather:
+            x-swagger-router-controller: weather
+            x-a127-apply:
+                quota: {}
+            get:
+               ...
+               *** Note: everything below "get:"" stays the same. Do not make any other changes *** 
+
+    ```
 4. Start the project.
-```bash
-cd tutorial-quota
-a127 project start
-```
-5. Call the API several times in quick succession. After the third try, the quota policy kicks in and returns a 403 error, as shown below:
-```bash
-curl http://127.0.0.1:10010/weather?city=Hanover,PA
 
-{"message":"exceeded quota","status":403}
-```
+    ```bash
+    cd tutorial-quota
+    a127 project start
+    ```
+5. Call the API several times in quick succession. After the third try, the quota policy kicks in and returns a 403 error, as shown below:
+
+    ```bash
+    curl http://127.0.0.1:10010/weather?city=Hanover,PA
+
+    {"message":"exceeded quota","status":403}
+    ```
 
 You've taken an important step by adding a policy to your API. Other a127 policies include spike arrest, OAuth, cache, and analytics. The basic pattern for adding them is the same. For more information, see <TBD>.
 
@@ -191,52 +197,58 @@ Helper functions are called before controllers, and are usually used to set poli
 1. CD to your project's root folder.
 2. Using a text editor, open a file called ./api/helpers/quota.js
 3. Paste this Node.js code into the file and save the file. 
-Note: The file exports the clientIp() function, which sets the quota key to the value of the IP address from which the API call originated. This pattern lets you apply quotas selectively. In the next step, we'll wire that function into the Swagger file. 
-```javascript
-    'use strict';
 
-    var debug = require('helpers');
+    >Note: The file exports the clientIp() function, which sets the quota key to the value of the IP address from which the API call originated. This pattern lets you apply quotas selectively. In the next step, we'll wire that function into the Swagger file. 
+    ```javascript
+        'use strict';
 
-    module.exports = {
-      clientIp: clientIp
-    };
+        var debug = require('helpers');
 
-    function clientIp(req) {
-      var key = req.connection.remoteAddress;
-      console.log('clientIp Key: ' + key);
-      return key;
-    }
-```
+        module.exports = {
+          clientIp: clientIp
+        };
+
+        function clientIp(req) {
+          var key = req.connection.remoteAddress;
+          console.log('clientIp Key: ' + key);
+          return key;
+        }
+    ```
 5. We're requiring the "helpers" module. Add it to the package.json file in your project's root directory:
-```json
-    "dependencies": {
-        "helpers": "",
-        ...
-```
-5. Execute: `npm install` to pick up the module.4. From the project root folder, open the Swagger editor again.
-```bash
-a127 project edit
-```
-2. Remove the `x-a127-apply` block in the /weather path that includes the quota policy, and replace it with this new block. 
-Note: We're adding a "key" attribute to the quota. The attribute's value is set by the `clientIp` function in the `quota.js` helper file. The function is called whenever an API request is received, and executes before any controller code executes. (Note the `.js` isn't required. Just referring to the helper file as `quota` is sufficient.)
-```yaml
-    x-a127-apply:
-        quota:
-          key:
-            helper: quota   # This is the api/helpers/quota.js file. 
-            function: clientIp  # This is a method an exported function.
-```
-4. Start the project.
-```bash
-cd tutorial-quota
-a127 project start
-```
-5. Call the API several times in quick succession. After the third try, as before, the quota policy kicks in and returns a 403 error, as shown below:
-```bash
-curl http://127.0.0.1:10010/weather?city=Hanover,PA
 
-{"message":"exceeded quota","status":403}
-```
+    ```json
+        "dependencies": {
+            "helpers": "",
+            ...
+    ```
+5. Execute: `npm install` to pick up the module.4. From the project root folder, open the Swagger editor again.
+
+    ```bash
+    a127 project edit
+    ```
+2. Remove the `x-a127-apply` block in the /weather path that includes the quota policy, and replace it with this new block. 
+
+    >Note: We're adding a "key" attribute to the quota. The attribute's value is set by the `clientIp` function in the `quota.js` helper file. The function is called whenever an API request is received, and executes before any controller code executes. (Note the `.js` isn't required. Just referring to the helper file as `quota` is sufficient.)
+    ```yaml
+        x-a127-apply:
+            quota:
+              key:
+                helper: quota   # This is the api/helpers/quota.js file. 
+                function: clientIp  # This is a method an exported function.
+    ```
+4. Start the project.
+
+    ```bash
+    cd tutorial-quota
+    a127 project start
+    ```
+5. Call the API several times in quick succession. After the third try, as before, the quota policy kicks in and returns a 403 error, as shown below:
+
+    ```bash
+    curl http://127.0.0.1:10010/weather?city=Hanover,PA
+
+    {"message":"exceeded quota","status":403}
+    ```
 
 However, note that in this case, the quota is being selectively applied based on the the IP of the incoming request. Requests coming from different client IPs will each be assigned their own quota counter.
 
