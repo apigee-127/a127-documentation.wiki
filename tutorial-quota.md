@@ -44,11 +44,11 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 2. CD to the new project directory: `cd quota-tutorial`
 3. Install Node.js dependencies: `npm install`
 4. In a text editor, open the `package.json` file in the project root directory, and add the request.js module to the list of dependencies. We'll use this module when we implement the project's controller. 
-```
+    ```
     "dependencies": {
-      "request": ""
-      ...
-```
+        "request": ""
+    ...
+    ```
 5. In the project root directory, run `npm install` to pick up the module.
 3. Open the project's Swagger definition file in the Swagger editor:
 ```a127 project edit```
