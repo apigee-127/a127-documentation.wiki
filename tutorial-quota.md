@@ -64,29 +64,30 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 5. Remove the entire `paths` block (everything that is indented under `paths:`)from the Swagger file, and replace it with this block. 
 
     >Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
-```yaml
-    paths:
-      /weather:
-        x-swagger-router-controller: weather
-        get:
-          description: "Returns current weather in the specified city to the caller"
-          operationId: getWeatherByCity
-          parameters:
-            - name: city
-              in: query
-              description: "The city you want weather for in the form city,state,country"
-              required: true
-              type: "string"
-          responses:
-            "200":
-              description: "Success"
-              schema:
-                $ref: "#/definitions/HelloWorldResponse"
-            default:
-              description: "Error"
-              schema:
-                $ref: "#/definitions/ErrorResponse"
-```
+    
+    ```yaml
+        paths:
+          /weather:
+            x-swagger-router-controller: weather
+            get:
+              description: "Returns current weather in the specified city to the caller"
+              operationId: getWeatherByCity
+              parameters:
+                - name: city
+                  in: query
+                  description: "The city you want weather for in the form city,state,country"
+                  required: true
+                  type: "string"
+              responses:
+                "200":
+                  description: "Success"
+                  schema:
+                    $ref: "#/definitions/HelloWorldResponse"
+                default:
+                  description: "Error"
+                  schema:
+                    $ref: "#/definitions/ErrorResponse"
+    ```
 6. When you make the change, the file is automatically saved. 
 6. In a text editor, create this new file: <project-root>/api/controllers/weather.js. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
 7. Paste this JavaScript code into the file. The getWeatherByCity() method is called whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
