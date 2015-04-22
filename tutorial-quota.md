@@ -149,6 +149,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
 2. Add the following quota policy block under `x-a127-services`, like this. 
 
     >Note: Here, we are simply *declaring* a quota policy, which we will apply to an API path later. Correct any YAML errors in the editor, if necessary. The editor is very picky about indentation.
+    
     ```yaml
         x-a127-services:
           ## Add the quota policy
@@ -216,7 +217,7 @@ Helper functions are called before controllers, and are usually used to set poli
     ```
 5. We're requiring the "helpers" module. Add it to the package.json file in your project's root directory:
 
-    ```json
+    ```
         "dependencies": {
             "helpers": "",
             ...
