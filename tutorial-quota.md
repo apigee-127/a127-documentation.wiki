@@ -42,8 +42,12 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 1. In a new or temp directory, create an a127 project called `quota-tutorial`:
 
     ```a127 project create quota-tutorial```
-2. CD to the new project directory: `cd quota-tutorial`
-3. Install Node.js dependencies: `npm install`
+2. CD to the new project directory: 
+
+    ```cd quota-tutorial```
+3. Install Node.js dependencies: 
+
+    ```npm install```
 4. In a text editor, open the `package.json` file in the project root directory, and add the request.js module to the list of dependencies. We'll use this module when we implement the project's controller. 
 
     ```
@@ -51,9 +55,10 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
             "request": ""
             ...
     ```
-5. In the project root directory, run `npm install` to pick up the module.
+5. In the project root directory, run `npm install` again to pick up the module.
 3. Open the project's Swagger definition file in the Swagger editor:
-```a127 project edit```
+
+    ```a127 project edit```
 Note: This file Swagger 2.0-compliant file defines the structure of your API, including routes, parameters, policies, responses, and more. It is written in the highly readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
 5. Remove the entire `paths` block (everything that is indented under `paths:`)from the Swagger file, and replace it with this block. 
 Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
