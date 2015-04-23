@@ -13,7 +13,7 @@ When you finish this tutorial, you'll have a good overview of an a127 project in
 * how to edit a project's Swagger definition file
 * how to write a simple Node.js controller file
 * how to write a simple Node.js helper file
-* how to deploy a project to platforms like Apigee Edge and Elastic Beanstalk
+* how to deploy a project to platforms like Apigee Edge and AWS Elastic Beanstalk
 * how to use remote "services" with an a127 project
 * how to work with a127 policies programmatically in Node.js
 
@@ -262,9 +262,7 @@ Up until now, we've been running the a127 project locally. This is great for tes
 
 ## Deploy to Elastic Beanstalk
 
-<<TBD TEST>>
-
-If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 project there. In this scenario, EB serves as the Node.js container where your a127 project runs. 
+[Elastic Beanstalk](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) lets you upload and deploy Node.js (and other kinds of) applications to the Amazon Web Services (AWS) cloud. If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 project there. In this scenario, EB serves as the Node.js container where your a127 project runs. 
 
 1. Create an a127 "account" where you specify AWS as the deployment target. 
 
@@ -304,13 +302,18 @@ If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 proj
     a127 project deploy
     ```
 
-An <account-name>.zip file is saved in the deployments directory. You can now upload this zip file to Elastic Beanstalk. See the EB docs for specific import instructions.
+An <account-name>.zip file is saved in the deployments directory. You can now upload and deploy this zip file to Elastic Beanstalk. See the EB docs for specific import instructions.
 
-<< How do you call it once it's deployed??>>
+For example, if you deploy your project to an EB environment called `quotatutorial-env`, you could call it like this:
+
+```
+curl -i http://quotatutorial-env.elasticbeanstalk.com/weather?city=Niwot,CO
+```
+
 
 ## Deploy to Apigee Edge
 
-Next, show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. Furthermore, when you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
+Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. Furthermore, when you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
 
 >Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account signup page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
 
@@ -431,7 +434,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
 
 What's different? The deployed project works the same as it did when the "in memory" quota provider was used. However, now we're using the quota service that's built into Apigee Edge. The Edge quota service is more enterprise-grade and robust than the in-memory quota service, offering a distributed quota count across clustered servers. It's recommended to use the Apigee quota provider when you plan to deploy to Edge and for production use cases.
 
-## What if I don't want to deploy to Edge, but I still want to use the Apigee Quota service?
+## I don't want to deploy to Edge, but I still want to use the Apigee Quota service?
 
 You can do this! You need to configure your a127 project so that it can communicate with the Apigee Edge quota service as a "remote service". This way, whether you are running locally or deploying to a non-Edge platform (like Elastic Beanstalk), your a127 project can still use the Edge quota service. 
 
@@ -467,6 +470,34 @@ Note: As used here, the term "service" refers to an API proxy that is deployed o
     If this project is deployed, you will need to redeploy to activate the new configuration.
     ```
     >Note: We don't need to redeploy because we're going to run the project locally. 
+3. Now, we need to tell the quota policy in the Swagger file where to find this remote proxy service. Open the Swagger Editor:
+
+    ```
+    a127 project edit
+    ```
+4. In the `x-a127-config` section of the Swagger file, add these key and uri attributes. Replace <RemoteProxyName> with the name of the remote proxy service you created previously. 
+
+```
+x-a127-config:
+    <RemoteProxyName>.key: &apigeeProxyKey CONFIGURED
+    <RemoteProxyName>.uri: &apigeeProxyUri CONFIGURED
+```
+
+5. Next we'll add references to the configured key and uri attributes to the policy declaration, like this:
+
+    >Note: We're simply using the YAML syntax for variable substitution. The & symbol is used to assign a value to a variable, and the * symbol is used to reference that variable elsewhere in the YAML file. Now you can see why we bind the remote "service" to the project. It's so the project can retrieve these configured values from the "service" configuration file at runtime.
+    ```yaml
+        x-a127-services:
+          ## Add the quota policy
+          quota:
+            provider: "volos-quota-memory"
+            options:
+              key: *apigeeProxyKey
+              uri: *apigeeProxyUri
+              timeUnit: "minute"
+              interval: 1
+              allow: 3
+    ```
 3. Start the project:
 
     ```
