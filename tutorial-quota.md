@@ -1,5 +1,5 @@
 
-# Tutorial: Walking through the basics
+# Walking through the basics of a127
 
 This tutorial walks through how to create an a127 API project that uses a quota policy. A quota policy monitors incoming API traffic and lets you control how many API requests can be made in a specific time period.
 
@@ -28,7 +28,7 @@ We recommend that you:
 
 * Be familiar with JavaScript and Node.js
 
-* Install the latest version of Apigee-127:
+* Install the latest version of a127:
 
     ```sh
     npm install -g apigee-127
