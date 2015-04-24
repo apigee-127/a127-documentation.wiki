@@ -535,7 +535,12 @@ You can do this! You need to configure your a127 project so that it can communic
             <RemoteProxyName>.key: &apigeeProxyKey CONFIGURED
             <RemoteProxyName>.uri: &apigeeProxyUri CONFIGURED
     ```
-
+    For example:
+    ```
+        x-a127-config:
+            my-remote-proxy.key: &apigeeProxyKey CONFIGURED
+            my-remote-proxy.uri: &apigeeProxyUri CONFIGURED
+    ```
 5. Next we'll add references to the configured key and uri attributes to the policy declaration, like this:
 
     >Note: We're simply using the YAML syntax for variable substitution. The & symbol is used to assign a value to a variable, and the * symbol is used to reference that variable elsewhere in the YAML file. Now you can see why we bind the remote "service" to the project. It's so the project can retrieve these configured values from the "service" configuration file at runtime.
