@@ -516,13 +516,13 @@ You can do this! You need to configure your a127 project so that it can communic
 2. Bind the new remote service to your a127 project. 
 
     ```
-    cd quota-tutorial
-    a127 project bind my-remote-proxy
-
-    Service my-remote-service bound to Project quota-tutorial.
-    If this project is deployed, you will need to redeploy to activate the new configuration.
+        cd quota-tutorial
+        a127 project bind my-remote-proxy
+        Service my-remote-service bound to Project quota-tutorial.
+        If this project is deployed, you will need to redeploy to activate the new configuration.
     ```
-    >Note: We don't need to redeploy because we're going to run the project locally. 
+
+>Note: We don't need to redeploy because we're going to run the project locally. 
 3. Now, we need to tell the quota policy in the Swagger file where to find this remote proxy service. Open the Swagger Editor:
 
     ```
