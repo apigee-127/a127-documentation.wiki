@@ -56,7 +56,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     ```a127 project edit```
 
     >Note: This Swagger 2.0-compliant file defines the structure of your API. It is written in the easily readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
-5. Remove the entire `paths` block (everything that is indented under `paths:`) from the Swagger file, and replace it with the following block. 
+5. Remove the entire `paths` block in the Swagger file (`paths:` and everything it, down to the comment `# complex objects have schema definitions`) from the Swagger file, and replace it with the following block. 
 
     ```yaml
         paths:
@@ -82,9 +82,9 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
                     $ref: "#/definitions/ErrorResponse"
     ```
 >Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
-6. When you make the change, the file is automatically saved. 
-6. In a text editor, create this new file: <project-root>/api/controllers/weather.js. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
-7. Paste this JavaScript code into the file. The getWeatherByCity() method is called whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
+6. When you make the change, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
+6. In a text editor, create this new file: `<project-root>/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
+7. Paste this JavaScript code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
         'use strict';
@@ -104,7 +104,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
           };
     ```
 
-    >Note: The getWeatherByCity() method makes a callout to the backend service to retrieve weather data. Essentially, your a127 API is a proxy for that backend API. As we'll see, one advantage of using a127 is the ability to add policies and other features to the API proxy.
+    >Note: The getWeatherByCity() function uses the request.js module to make a callout to the backend weather service. Essentially, your a127 API is a proxy for that backend API. As we'll see, one advantage of using a127 is the ability to add policies and other features to the API proxy.
 8. Save the file.  
 9. Start the project.
 
@@ -113,7 +113,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     a127 project start
     ```
 
-    >Note: This command starts the main Node.js file <project-root>/app.js. Take a look at this file. It creates the project server, adds middleware, and prints a help message. Feel free to change the help message to reflect how you call this API (shown in the next step).
+    >Note: This command starts the main Node.js file <project-root>/app.js. In another terminal window, open this file and take a look at it. It creates the project server, adds middleware, and prints a help message. Feel free to change the help message to reflect how you call this API (shown in the next step).
 10. Test the API. It'll return weather data for the specified city.
 
     ```bash
@@ -124,7 +124,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 
 You now have a working weather API. You've seen some important parts of an a127 project. Let's review them:
 
-* **Swagger file** -- The Swagger file is where you define the structure of your API: its paths, policies, responses, parameters, etc. It resides in <project-root>/api/swagger/swagger.yaml.
+* **Swagger file** -- The Swagger file is where you define the structure of your API: its paths, policies, responses, parameters, etc. It resides in `<project-root>/api/swagger/swagger.yaml`.
 * **controller file** -- Controllers are where you implement the operational logic for your API paths in Node.js. In this example, the controller makes a callout to a public weather API and returns the result in the response. 
 * **A127 project structure** -- You've seen the basic file structure -- the location of the Swagger file, controller files, package.json, main Node.js file, and so on.
 * **a127 CLI** -- You've used several a127 command line commands to create, edit, and start a project. For the complete list, see <TBD>. 
@@ -154,6 +154,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
               interval: 1
               allow: 3
     ```
+>Note: The `options` configure the behavior of the quota policy. In this case, the quota policy is exceeded if more than three API calls occur in a one-minute interval. 
 3. Now that quota is declared, we're going to apply the policy to the `/weather` path with the `x-a127-apply` element. Place the element just below `x-swagger-router-controller` as shown below. Whenever the `/weather` path is called, the policy will be exectued. 
 
     ```yaml
@@ -167,6 +168,10 @@ The first thing you need to do is declare the quota policy in the `x-127-service
                *** Note: everything below "get:"" stays the same. Do not make any other changes *** 
 
     ```
+4. Open the file `./config/default.yaml` in a text editor.
+5. Change the `validateResponse` attribute to `false` and save the file. 
+
+>Note: We'll cover response validation in another topic. For now, it's not necessary to enable it. 
 4. Start the project.
 
     ```bash
@@ -181,7 +186,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
     {"message":"exceeded quota","status":403}
     ```
 
-You've taken an important step by adding a policy to your API. Other a127 policies include spike arrest, OAuth, cache, and analytics. The basic pattern for adding them is the same. For more information, see <TBD>.
+You've taken an important step by adding a policy to your API. Other a127 policies include spike arrest, OAuth, API key, basic authentication, cache, and analytics. The pattern for adding them is the same as for quota. For more information, see [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies).
 
 Next, we'll refine our quota example by adding a "helper function" that sets the quota key based on the IP address of the incoming request.
 
@@ -190,7 +195,7 @@ Next, we'll refine our quota example by adding a "helper function" that sets the
 Helper functions are called before controllers, and are usually used to set policy values dynamically. 
 
 1. CD to your project's root folder.
-2. Using a text editor, open a file called ./api/helpers/quota.js
+2. Using a text editor, open a file called `./api/helpers/quota.js`.
 3. Paste this Node.js code into the file and save the file. 
 
     >Note: The file exports the clientIp() function, which sets the quota key to the value of the IP address from which the API call originated. This pattern lets you apply quotas selectively. In the next step, we'll wire that function into the Swagger file. 
@@ -210,14 +215,15 @@ Helper functions are called before controllers, and are usually used to set poli
           return key;
         }
     ```
-5. We're requiring the "helpers" module. Add it to the package.json file in your project's root directory:
+5. We're requiring the "helpers" module in our helper file. Add it to the package.json file in your project's root directory:
 
     ```
         "dependencies": {
             "helpers": "",
             ...
     ```
-5. Execute: `npm install` to pick up the module.4. From the project root folder, open the Swagger editor again.
+5. Execute: `npm install` to pick up the module.
+6. From the project root folder, open the Swagger editor again.
 
     ```bash
     a127 project edit
