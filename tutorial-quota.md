@@ -1,13 +1,13 @@
 
-# Tutorial: Getting started with a127
+# Tutorial: Learn the basics of a127
 
-This tutorial walks you through the basic development pattern for an a127 API project. It takes around 20 minutes to complete. When you finish, you'll understand:
+This tutorial walks you through the basic development pattern for an a127 API project. It takes around 20-30 minutes to complete. When you finish, you'll understand:
 
 * How to create a new a127 project
 * How an a127 project is structured
-* How to validate your project's structure
+* How to use the Swagger Editor
+* How to validate a project
 * How to create an a127 "account"
-* How to edit a project's Swagger definition file
 * How to declare and apply a quota policy to an API path
 * How to write a simple Node.js controller function
 * How to write a simple Node.js helper function
