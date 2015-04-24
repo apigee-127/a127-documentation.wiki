@@ -174,6 +174,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
 validateResponse: false
 ```
 >Note: We'll cover response validation in another topic. For now, it's not necessary to enable it. 
+
 4. Start the project.
 
     ```bash
