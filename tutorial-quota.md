@@ -54,7 +54,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 
     ```a127 project edit```
 
-    >Note: This Swagger 2.0-compliant file defines the structure of your API. It is written in the easily readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
+    >Note: This Swagger 2.0-compliant file resides in `quota-tutorial/api/swagger/swagger.yaml` in your project structure. It defines the structure of your API. It is written in the easily readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
 
     ![alt text](https://github.com/apigee-127/a127-documentation/blob/master/a127/images/swagger-editor-3.png)
 5. Replace the entire `paths` block in the Swagger file with the following block. This new block describes our simple API. It has one path, `/weather` and it takes one query parameter called `city`. 
@@ -86,11 +86,11 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 6. When you make the change in the Editor, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
 7. Tip: Use the `a127 project verify` command to validate your project's Swagger file and configuration. This command is useful if you choose not to use the Swagger Editor to edit the Swagger file:
     ```
-    cd tutorial-quota
+    cd quota-tutorial
     a127 project verify
     Results: 0 errors, 0 warnings
     ```
-6. In a text editor, create this new file: `tutorial-quota/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
+6. In a text editor, create this new file: `quota-tutorial/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
 7. Paste this Node.js code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
@@ -116,7 +116,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 9. Start the project.
 
     ```bash
-    cd tutorial-quota
+    cd quota-tutorial
     a127 project start
     ```
 
@@ -185,7 +185,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
 4. Start the project.
 
     ```bash
-    cd tutorial-quota
+    cd quota-tutorial
     a127 project start
     ```
 5. Call the API several times in quick succession. After the third try, the quota policy kicks in and returns a 403 error, as shown below:
@@ -252,7 +252,7 @@ Helper functions are called before controllers, and are usually used to set poli
 4. Start the project.
 
     ```bash
-    cd tutorial-quota
+    cd quota-tutorial
     a127 project start
     ```
 5. Call the API several times in quick succession. After the third try, as before, the quota policy kicks in and returns a 403 error, as shown below:
@@ -395,7 +395,7 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     For example:
 
     ```
-    curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
+    curl http://wwitman-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
     ```
 7. As before, call it several times in succession to verify that the quota policy is working. It should return an error after three API calls.
 
@@ -460,7 +460,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
     ```
     For example:
     ```
-    curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
+    curl http://wwitman-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
     ```
 7. Call the API several times in succession to verify that the quota policy is working. It should fail after three tries with the error "exceeded quota". 
 
