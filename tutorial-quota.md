@@ -491,11 +491,11 @@ You can do this! You need to configure your a127 project so that it can communic
 
 >Note: You can configure other a127 policies in the same manner. They all follow the same basic pattern described in this example. The only exception is the cache policy. With cache, the only option is an "in-memory" cache. 
 
-1. First, create an a127 RemoteProxy "service". 
+1. First, create an a127 RemoteProxy "service". Simply give the service a name and select the default RemoteProxy service type:
 
     ```
         a127 service create my-remote-service
-        
+
         [?] Service Type? (Use arrow keys)
         ❯ RemoteProxy 
         Creating service my-remote-service from apigee-target...
@@ -510,6 +510,7 @@ You can do this! You need to configure your a127 project so that it can communic
           key: nqV6FAajIr3b5O2GvEoTzsj1NDcr
     ```
 >Note: As used here, the term "service" refers to an API proxy that is deployed on Apigee Edge and through which your a127 project communicates with Edge. This "service" is only required if you do not intend to deploy your a127 project to Edge. 
+
 >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
 2. Bind the new remote service to your a127 project. 
 
