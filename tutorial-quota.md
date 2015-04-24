@@ -7,6 +7,7 @@ The tutorial takes around 15 minutes to complete. When you finish, you'll unders
 
 * how to create a new a127 project
 * how an a127 project is structured
+* how to validate your project's structure
 * how to create an a127 "account"
 * how to edit a project's Swagger definition file
 * how to declare and apply a policy to an API path
@@ -83,7 +84,13 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     ```
 >Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
 6. When you make the change, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
-6. In a text editor, create this new file: `<project-root>/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
+7. Tip: Use the `a127 project verify` command to validate your project's Swagger file and configuration. This command is useful if you choose not to use the Swagger Editor to edit the Swagger file:
+    ```
+    cd tutorial-quota
+    a127 project verify
+    Results: 0 errors, 0 warnings
+    ```
+6. In a text editor, create this new file: `tutorial-quota/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
 7. Paste this JavaScript code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
