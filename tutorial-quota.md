@@ -1,22 +1,20 @@
 
 # Tutorial: Getting started with a127
 
-This tutorial walks you through the basic API development patterns for a127. 
+This tutorial walks you through the basic development pattern for an a127 API project. It takes around 20 minutes to complete. When you finish, you'll understand:
 
-The tutorial takes around 15 minutes to complete. When you finish, you'll understand:
+* How to create a new a127 project
+* How an a127 project is structured
+* How to validate your project's structure
+* How to create an a127 "account"
+* How to edit a project's Swagger definition file
+* How to declare and apply a quota policy to an API path
+* How to write a simple Node.js controller function
+* How to write a simple Node.js helper function
+* How to deploy a project to platforms like Apigee Edge and AWS Elastic Beanstalk
+* How to create and use a RemoteProxy "service"
 
-* how to create a new a127 project
-* how an a127 project is structured
-* how to validate your project's structure
-* how to create an a127 "account"
-* how to edit a project's Swagger definition file
-* how to declare and apply a policy to an API path
-* how to write a simple Node.js controller function
-* how to write a simple Node.js helper function
-* how to deploy a project to platforms like Apigee Edge and AWS Elastic Beanstalk
-* how to create and use a RemoteProxy "service"
-
-The patterns you'll see in this tutorial can be applied to many different use cases as you begin developing more complex API projects. For example, when you complete this tutorial, you will be able to configure and use other a127 policies, like spike arrest and cache, with confidence. 
+The patterns you'll see in this tutorial can be applied to many different use cases as you begin developing more complex API projects. For example, when you complete this tutorial, you will be able to configure and use other kinds of API policies, like spike arrest, cache, and OAuth, with confidence. 
 
 
 ## Prerequisites
@@ -84,7 +82,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
                   schema:
                     $ref: "#/definitions/ErrorResponse"
     ```
->Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function that is exported from that file. 
+>Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a Node.js file that you'll create next, and the "operationId" is the name of a function that is exported from that file. 
 6. When you make the change in the Editor, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
 7. Tip: Use the `a127 project verify` command to validate your project's Swagger file and configuration. This command is useful if you choose not to use the Swagger Editor to edit the Swagger file:
     ```
@@ -93,7 +91,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     Results: 0 errors, 0 warnings
     ```
 6. In a text editor, create this new file: `tutorial-quota/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
-7. Paste this JavaScript code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
+7. Paste this Node.js code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
         'use strict';
