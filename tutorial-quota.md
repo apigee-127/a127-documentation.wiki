@@ -91,7 +91,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     a127 project verify
     Results: 0 errors, 0 warnings
     ```
-6. In a text editor, create this new file: `quota-tutorial/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
+6. In a text editor, create this new file: `<<project-root-folder>>/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
 7. Paste this Node.js code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
