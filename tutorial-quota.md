@@ -59,7 +59,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     >Note: This Swagger 2.0-compliant file defines the structure of your API. It is written in the easily readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
 
     ![alt text](https://github.com/apigee-127/a127-documentation/blob/master/a127/images/swagger-editor-3.png)
-5. Remove the entire `paths` block in the Swagger file (`paths:` and everything it, down to the comment `# complex objects have schema definitions`) from the Swagger file, and replace it with the following block. 
+5. Replace the entire `paths` block in the Swagger file with the following block. This new block describes our simple API. It has one path, `/weather` and it takes one query parameter called `city`. 
 
     ```yaml
         paths:
@@ -84,8 +84,8 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
                   schema:
                     $ref: "#/definitions/ErrorResponse"
     ```
->Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function exported from that file. Also, note that the `/weather` path takes a query parameter (city). It is a required query parameter.
-6. When you make the change, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
+>Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a JavaScript file that you'll create next, and the "operationId" is the name of a function that is exported from that file. 
+6. When you make the change in the Editor, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
 7. Tip: Use the `a127 project verify` command to validate your project's Swagger file and configuration. This command is useful if you choose not to use the Swagger Editor to edit the Swagger file:
     ```
     cd tutorial-quota
