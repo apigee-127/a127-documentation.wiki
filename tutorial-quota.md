@@ -455,6 +455,23 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
     a127 project deploy
     ```
 5. Optional. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
+6. Upon success, you'll see output like this:
+
+    ```
+    Deployed:
+      name: quota-tutorial
+      environment: test
+      revision: 5
+      state: deployed
+      basePath: /
+      uris:
+        - 'http://docs-test.apigee.net/quota-tutorial'
+        - 'https://docs-test.apigee.net/quota-tutorial'
+
+    Adding resources...
+      GET /weather
+    done
+    ```
 6. Test the API. Use the URL for the API deployed on Edge. The correct URL looks like this:
 
     ```
