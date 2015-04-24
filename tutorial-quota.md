@@ -523,7 +523,6 @@ You can do this! You need to configure your a127 project so that it can communic
     ```
 
     >Note: We don't need to redeploy because we're going to run the project locally. 
-
 3. Now, we need to tell the quota policy in the Swagger file where to find this remote proxy service. Open the Swagger Editor:
 
     ```
