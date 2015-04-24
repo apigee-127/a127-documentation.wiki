@@ -513,11 +513,12 @@ You can do this! You need to configure your a127 project so that it can communic
     ```
 
     >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
-2. Bind the new remote service to your a127 project. 
+2. **Important:** Bind the new remote service to your a127 project. 
 
     ```
         cd quota-tutorial
         a127 project bind my-remote-proxy
+
         Service my-remote-service bound to Project quota-tutorial.
         If this project is deployed, you will need to redeploy to activate the new configuration.
     ```
@@ -549,7 +550,7 @@ You can do this! You need to configure your a127 project so that it can communic
         x-a127-services:
           ## Add the quota policy
           quota:
-            provider: "volos-quota-memory"
+            provider: "volos-quota-apigee"
             options:
               key: *apigeeProxyKey
               uri: *apigeeProxyUri
