@@ -528,7 +528,7 @@ You can do this! You need to configure your a127 project so that it can communic
     ```
     a127 project edit
     ```
-4. In the `x-a127-config` section of the Swagger file, add these key and uri attributes. Replace <RemoteProxyName> with the name of the remote proxy service you created previously. 
+4. In the `x-a127-config` section of the Swagger file, add these key and uri attributes. Replace *RemoteProxyName* with the name of the remote proxy service you created previously. 
 
     ```
         x-a127-config:
@@ -539,6 +539,7 @@ You can do this! You need to configure your a127 project so that it can communic
 5. Next we'll add references to the configured key and uri attributes to the policy declaration, like this:
 
     >Note: We're simply using the YAML syntax for variable substitution. The & symbol is used to assign a value to a variable, and the * symbol is used to reference that variable elsewhere in the YAML file. Now you can see why we bind the remote "service" to the project. It's so the project can retrieve these configured values from the "service" configuration file at runtime.
+
     ```yaml
         x-a127-services:
           ## Add the quota policy
