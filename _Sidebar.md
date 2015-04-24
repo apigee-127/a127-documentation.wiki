@@ -5,41 +5,24 @@
 
 * [Release notes](https://github.com/apigee-127/a127-documentation/wiki/Release-Notes-TOC)
 
-* [What is Apigee-127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
+* [What is a127?](https://github.com/apigee-127/a127-documentation/wiki/What-is-Apigee-127)
 
-* Installation and configuration
+* Getting started
 
-    * [Installation](https://github.com/apigee-127/a127-documentation/wiki/Installation)
-    * [Configuring Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
-    * [Using Apigee-127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
-    * [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
-
-* Quick start
+    * [Install a127](https://github.com/apigee-127/a127-documentation/wiki/Installation)
     * [Hello, world!](https://github.com/apigee-127/a127-documentation/wiki/Quick-start)
-    * [Add a Quota] [quickstart-add-qouta]
-    * [Add Spike Arrest][quickstart-add-spike-arrest]
-    * [Add Caching] [quickstart-add-caching]
-    * [Add Apigee OAuth] [quickstart-add-oauth-apigee]
-    * [Add Apigee Analytics](https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS)
-    * [Implement a Controller] [quickstart-implement-controller]
-    * [Deploy to Apigee Edge] [quickstart-deploy-edge]
-    * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
+    * [Learn the basics](https://github.com/apigee-127/a127-documentation/wiki/tutorial-quota)
+    * [Use a127 commands](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
 
-* [About Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+* Add policies to your API
 
-* [About Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
+    * [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies)
+    * [Add a quota policy] [quickstart-add-qouta]
+    * [Add a spike arrest policy][quickstart-add-spike-arrest]
+    * [Add a cache policy] [quickstart-add-caching]
+    * [Add an analytics policy](https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS)
 
-* [Anatomy of a Path] [quickstart-add-path]
-
-* [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies)
-
-* [Using remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
-
-* [Using helper functions](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
-
-* [Running Apigee-127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
-
-* Security 
+* Add security policies
 
     * [OAuth 2.0 with Apigee](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth)
     * [API key authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-apikey-apigee)
@@ -47,34 +30,53 @@
     * [Basic authentication with Apigee](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-apigee)
     * [Basic authentication with Redis](https://github.com/apigee-127/a127-documentation/wiki/security-basic-auth-redis)
 
+
+* Deploy your projects
+
+    * [Deploy to Apigee Edge] [quickstart-deploy-edge]
+    * [Understand remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
+    * [Deploy to Elastic Beanstalk]()
+
+* Programmatic hooks
+
+    * [Implement a controller] [quickstart-implement-controller]
+    * [Implement a helper](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
+    * [About Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
+
+* Good to know about
+
+    * [About Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
+    * [Anatomy of a Path] [quickstart-add-path]
+    * [Run a127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
+    * [Understanding the a127 configuration system](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
+    * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
+
 * Deep dives
 
     * [Project overview](https://github.com/apigee-127/a127-documentation/wiki/Quick-start-deep-dive)
     * [Rate limiting](https://github.com/apigee-127/a127-documentation/wiki/Rate-limiting-comparison.md)
     * [Spike arrest](https://github.com/apigee-127/a127-documentation/wiki/Spike-arrest-deep-dive)
 
-* Policy reference
-
-    * [Quota policy](https://github.com/apigee-127/a127-documentation/wiki/Quota-reference)
-    * [Spike arrest policy](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference)
-    * [Cache policy](https://github.com/apigee-127/a127-documentation/wiki/Cache-reference)
-
-* Reference
+* Reference topics
 
     * [Apigee-127 command-line reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference)
-    * [Apigee-127 modules](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
     * [The Swagger specification file](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file)
+    * [Quota policy reference](https://github.com/apigee-127/a127-documentation/wiki/Quota-reference)
+    * [Spike arrest policy reference](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference)
+    * [Cache policy reference](https://github.com/apigee-127/a127-documentation/wiki/Cache-reference)
+    * [Apigee-127 module reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
+    * [Use a127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
+    * [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
 
-* [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
+* Troubleshooting and getting help
 
-* [Getting help](https://github.com/apigee-127/a127-documentation/wiki/Help)
-
-* [Reporting issues](https://github.com/apigee-127/a127-documentation/wiki/Reporting-issues)
+    * [Troubleshooting common problems](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems)
+    * [Getting help](https://github.com/apigee-127/a127-documentation/wiki/Help)
+    * [Reporting issues](https://github.com/apigee-127/a127-documentation/wiki/Reporting-issues)
 
 * Related resources
 
     * [Blogs, videos, samples, and more](https://github.com/apigee-127/a127-documentation/wiki/Blogs,-videos,-samples,-and-other-resources)
-
     * [Apigee-127 sample projects](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-Samples)
 
 
@@ -87,6 +89,5 @@
 [quickstart-deploy-edge]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Apigee-Edge
 [quickstart-deploy-heroku]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-Heroku
 [quickstart-deploy-beanstalk]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Deploy-To-EB
-[quickstart-add-oauth-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-OAuth
 [quickstart-add-analytics-apigee]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Apigee-Analytics
 [quickstart-usergrid-baas]: https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Download-and-Start-Usergrid
