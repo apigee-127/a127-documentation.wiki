@@ -517,7 +517,7 @@ You can do this! You need to configure your a127 project so that it can communic
 
     ```
         cd quota-tutorial
-        a127 project bind my-remote-proxy
+        a127 project bind my-remote-service
 
         Service my-remote-service bound to Project quota-tutorial.
         If this project is deployed, you will need to redeploy to activate the new configuration.
@@ -539,8 +539,8 @@ You can do this! You need to configure your a127 project so that it can communic
     For example:
     ```
         x-a127-config:
-            my-remote-proxy.key: &apigeeProxyKey CONFIGURED
-            my-remote-proxy.uri: &apigeeProxyUri CONFIGURED
+            my-remote-service.key: &apigeeProxyKey CONFIGURED
+            my-remote-service.uri: &apigeeProxyUri CONFIGURED
     ```
 5. Next we'll add references to the configured key and uri attributes to the policy declaration, like this:
 
@@ -572,8 +572,8 @@ You can do this! You need to configure your a127 project so that it can communic
 
 Your locally-running a127 API is using the Apigee Edge quota service. If you want to deploy your project to Elastic Beanstalk or another (not Apigee Edge) Node.js platform, the Edge quota service will continue to work as long as your app can reach Apigee Edge from that deployment.
 
-## Working with policies programmatically
+## That's it!
 
-As you've seen throughout this tutorial, you can configure and apply policies (like quota) in the Swagger file. However, it's also possible to access and set policies programmatically in a controller file. 
+Congratulations! You've completed the basic a127 tutorial. 
 
 
