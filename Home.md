@@ -42,7 +42,7 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
 
     * [Deploy to Apigee Edge] [quickstart-deploy-edge]
     * [Understand remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
-    * [Deploy to Elastic Beanstalk]()
+    * [Deploy to Elastic Beanstalk](https://github.com/apigee-127/a127-documentation/wiki/deploy-ebs)
 
 * Programmatic hooks
 
