@@ -396,7 +396,7 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
 
 Up until now, we've been using the "in memory" quota provider, which stores quota counts in local memory. It's specified in the Swagger file where you declare the quota:
 
-    ```yaml
+```yaml
         x-a127-services:
           ## Add the quota policy
           quota:
@@ -405,7 +405,7 @@ Up until now, we've been using the "in memory" quota provider, which stores quot
               timeUnit: "minute"
               interval: 1
               allow: 3
-    ```
+```
 
 
 There's another option, however, which is to use the Apigee quota provider. The Apigee provider stores its quota counts on the Apigee Edge platform. When you use the Edge provider, you get a true distributed quota policy, where counts are maintained correctly across an enterprise server cluster.
