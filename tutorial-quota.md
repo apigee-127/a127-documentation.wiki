@@ -91,7 +91,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     a127 project verify
     Results: 0 errors, 0 warnings
     ```
-6. In a text editor, create this new file: `<<project-root-folder>>/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element.
+6. In a text editor, create this new file: `<project-root-folder>/api/controllers/weather.js`. The name of this file (minus the .js) is specified in `x-swagger-router-controller` element in the Swagger file. 
 7. Paste this Node.js code into the file. The getWeatherByCity() function executes whenever the `/weather` API path is called. This method is specified in the Swagger file as the `operationId` on the `/weather` path. 
 
     ```javascript
@@ -133,22 +133,23 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 You now have a working weather API. You've seen some important parts of an a127 project. Let's review them:
 
 * **Swagger file** -- The Swagger file is where you define the structure of your API: its paths, policies, responses, parameters, etc. It resides in `<project-root>/api/swagger/swagger.yaml`.
+* **Swagger editor** -- An interactive editor for Swagger-compliant files. It checks for errors and automatically generates API documentation as you work. 
 * **controller file** -- Controllers are where you implement the operational logic for your API paths in Node.js. In this example, the controller makes a callout to a public weather API and returns the result in the response. 
 * **A127 project structure** -- You've seen the basic file structure -- the location of the Swagger file, controller files, package.json, main Node.js file, and so on.
-* **a127 CLI** -- You've used several a127 command line commands to create, edit, and start a project. For the complete list, see <TBD>. 
+* **a127 CLI** -- You've used several a127 command line commands to create, edit, and start a project. For the complete list, see [a127 CLI reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-command-line-reference). 
 
 Next, we'll show you how to add a quota policy to the API. 
 
 ## Add a quota policy
 
-The first thing you need to do is declare the quota policy in the `x-127-services` part of the Swagger file. 
+A quota policy limits the number of API requests in a given interval of time. To add this policy, the first thing you need to do is declare it in the `x-127-services` part of the Swagger file. 
 
 1. From the project root folder, open the Swagger editor again (if you previously closed it):
 
     ```bash
     a127 project edit
     ```
-2. Add the following quota policy block under `x-a127-services`, like this. 
+2. Add the following quota policy block under `x-a127-services`, like this. In this context, the term "services" and "policies" are equivalent. You declare policies in the `x-a127-services` section of the Swagger file. 
 
     >Note: Here, we are simply *declaring* a quota policy, which we will apply to an API path later. Correct any YAML errors in the editor, if necessary. The editor is very picky about indentation.
     
@@ -163,7 +164,7 @@ The first thing you need to do is declare the quota policy in the `x-127-service
               allow: 3
     ```
 >Note: The `options` configure the behavior of the quota policy. In this case, the quota policy is exceeded if more than three API calls occur in a one-minute interval. 
-3. Now that quota is declared, we're going to apply the policy to the `/weather` path with the `x-a127-apply` element. Place the element just below `x-swagger-router-controller` as shown below. Whenever the `/weather` path is called, the policy will be exectued. 
+3. Now that quota is declared, we're going to apply the policy to the `/weather` path with the `x-a127-apply` element. Place the element just below `x-swagger-router-controller` as shown below. Whenever the `/weather` path is called, the policy will be executed. 
 
     ```yaml
         paths:
@@ -197,16 +198,16 @@ The first thing you need to do is declare the quota policy in the `x-127-service
     {"message":"exceeded quota","status":403}
     ```
 
-You've taken an important step by adding a policy to your API. Other a127 policies include spike arrest, OAuth, API key, basic authentication, cache, and analytics. The pattern for adding them is the same as for quota. For more information, see [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies).
+You've taken an important step by adding a policy to your API. First, we declared it and then we applied it to a path. Other a127 policies include spike arrest, OAuth, API key, basic authentication, cache, and analytics. The pattern for adding them is the same as for quota. For more information, see [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies).
 
-Next, we'll refine our quota example by adding a "helper function" that sets the quota key based on the IP address of the incoming request.
+Next, we'll refine our quota example by adding a "helper function" that sets the quota key dynamically based on the IP address of the incoming request.
 
 ## Use a helper function
 
 Helper functions are called before controllers, and are usually used to set policy values dynamically. 
 
 1. CD to your project's root folder.
-2. Using a text editor, open a file called `./api/helpers/quota.js`.
+2. Using a text editor, create a file called `./api/helpers/quota.js`.
 3. Paste this Node.js code into the file and save the file. 
 
     >Note: The file exports the clientIp() function, which sets the quota key to the value of the IP address from which the API call originated. This pattern lets you apply quotas selectively. In the next step, we'll wire that function into the Swagger file. 
@@ -239,7 +240,7 @@ Helper functions are called before controllers, and are usually used to set poli
     ```bash
     a127 project edit
     ```
-2. Remove the `x-a127-apply` block in the /weather path that includes the quota policy, and replace it with this new block. 
+2. Remove the `x-a127-apply` block in the `/weather` path that includes the quota policy, and replace it with this new block. 
 
     >Note: We're adding a "key" attribute to the quota. The attribute's value is set by the `clientIp` function in the `quota.js` helper file. The function is called whenever an API request is received, and executes before any controller code executes. (Note the `.js` isn't required. Just referring to the helper file as `quota` is sufficient.)
 
@@ -277,10 +278,10 @@ Up until now, we've been running the a127 project locally. This is great for tes
 
 [Elastic Beanstalk](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) lets you upload and deploy Node.js (and other kinds of) applications to the Amazon Web Services (AWS) cloud. If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 project there. In this scenario, EB serves as the Node.js container where your a127 project runs. 
 
-1. Create an a127 "account" where you specify AWS as the deployment target. 
+1. Create an a127 "account" where you specify AWS as the deployment target. We'll name the account `aws-target`.
 
     ```sh
-    a127 account create <give an account name here>
+    a127 account create aws-target
     ```
     >Note: An a127 account is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
 2. Follow the prompts and specify `amazon` as the provider:
@@ -331,10 +332,10 @@ curl -i http://quotatutorial-env.elasticbeanstalk.com/weather?city=Niwot,CO
 Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. When you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
 
 
-1. Create an a127 "account" where you specify Apigee as the deployment target. 
+1. Create an a127 "account" where you specify Apigee as the deployment target. We'll name the account `apigee-target`.
 
     ```sh
-    a127 account create <give an account name here>
+    a127 account create apigee-target
     ```
     >Note: An a127 "account" is specific to a127, and is not related to the account you created on Apigee. An a127 "account" is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
 2. Follow the prompts and select `apigee` as the provider. When asked to create a service, say NO. We'll do that later. Use the example below as a guide.
@@ -344,16 +345,16 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
         [?] Provider? apigee
         [?] Do you already have an account on apigee? Yes
         [?] Base URI? https://api.enterprise.apigee.com  
-        [?] Organization? wwitman
-        [?] User Id? wwitman@apigee.com   //Use email address
+        [?] Organization? jdoe
+        [?] User Id? jdoe@apigee.com   //Use email address
         [?] Password? **************
         [?] Environment? test  //Choose either test or prod. 
         [?] Virtual Hosts? default,secure  //Take the default
         Account apigee-target
         =====================
         baseuri: 'https://api.enterprise.apigee.com'
-        organization: wwitman
-        username: wwitman@apigee.com
+        organization: jdoe
+        username: jdoe@apigee.com
         password: '******'
         environment: test
         virtualhosts: 'default,secure'
@@ -375,7 +376,7 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     =======
     baseuri: 'https://api.enterprise.apigee.com'
     organization: docs
-    username: wwitman@apigee.com
+    username: jdoe@apigee.com
     password: '******'
     environment: test
     virtualhosts: 'default,secure'
@@ -396,7 +397,7 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     For example:
 
     ```
-    curl http://wwitman-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
+    curl http://jdoe-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
     ```
 7. As before, call it several times in succession to verify that the quota policy is working. It should return an error after three API calls.
 
@@ -448,12 +449,12 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
     ```
     a127 account select apigee-target
     ```
-4. Run the deploy command (from the root directory):
+4. Run the deploy command (from the project root directory):
 
     ```
     a127 project deploy
     ```
-5. (Optional) Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
+5. Optional. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
 6. Test the API. Use the URL for the API deployed on Edge. The correct URL looks like this:
 
     ```
@@ -461,7 +462,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
     ```
     For example:
     ```
-    curl http://wwitman-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
+    curl http://jdoe-test.apigee.net/quota-tutorial/weather?city=Niwot,CO
     ```
 7. Call the API several times in succession to verify that the quota policy is working. It should fail after three tries with the error "exceeded quota". 
 
@@ -489,8 +490,8 @@ Note: As used here, the term "service" refers to an API proxy that is deployed o
       account: apigee-target
       type: RemoteProxy
     data:
-      uri: 'http://wwitman-test.apigee.net/my-remote-service'
-      key: nqV6FAajIr3b5OSK2GvEoTybzsj1NDcr
+      uri: 'http://jdoe-test.apigee.net/my-remote-service'
+      key: nqV6FAajIr3b5O2GvEoTzsj1NDcr
     ```
     >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
 2. Bind the new remote service to your a127 project. 
