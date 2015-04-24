@@ -446,7 +446,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
     a127 project deploy
     ```
 5. (Optional) Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
-6. Test the API. Now, this time you need to use the URL for the API deployed on Edge. The correct URL looks like this:
+6. Test the API. Use the URL for the API deployed on Edge. The correct URL looks like this:
 
     ```
     curl http://<your-org>-<your-env>.apigee.net/<project-name>/weather?city=<your-city>
@@ -459,11 +459,11 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
 
 What's different? The deployed project works the same as it did when the "in memory" quota provider was used. However, now we're using the quota service that's built into Apigee Edge. The Edge quota service is more enterprise-grade and robust than the in-memory quota service, offering a distributed quota count across clustered servers. It's recommended to use the Apigee quota provider when you plan to deploy to Edge and for production use cases.
 
-## I don't want to deploy to Edge, but I still want to use the Apigee Quota service?
+## If I don't want to deploy to Edge, can I still use the Apigee Quota service?
 
 You can do this! You need to configure your a127 project so that it can communicate with the Apigee Edge quota service as a "remote service". This way, whether you are running locally or deploying to a non-Edge platform (like Elastic Beanstalk), your a127 project can still use the Edge quota service. 
 
-Note: You can configure other a127 policies in the same manner. They all follow the same basic pattern described in this example. The only exception is the cache policy. With cache, the only option is an "in-memory" cache. 
+>Note: You can configure other a127 policies in the same manner. They all follow the same basic pattern described in this example. The only exception is the cache policy. With cache, the only option is an "in-memory" cache. 
 
 1. First, create an a127 RemoteProxy "service". 
 Note: As used here, the term "service" refers to an API proxy that is deployed on Apigee Edge and through which your a127 project communicates with Edge. This "service" is only required if you do not intend to deploy your a127 project to Edge. Here's the command; simply select RemoteProxy when prompted:
