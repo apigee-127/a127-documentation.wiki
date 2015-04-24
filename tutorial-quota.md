@@ -513,7 +513,6 @@ You can do this! You need to configure your a127 project so that it can communic
     ```
 
 >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
-
 2. Bind the new remote service to your a127 project. 
 
     ```
