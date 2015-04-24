@@ -394,9 +394,23 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
 
 ## Interlude
 
-Up until now, we've been using the "in memory" quota provider, which stores quota counts in local memory. There's another option, however, which is to use the Apigee quota provider. The Apigee provider stores its quota counts on the Apigee Edge platform. When you use the Edge provider, you get a true distributed quota policy, where counts are maintained correctly across an enterprise server cluster.
+Up until now, we've been using the "in memory" quota provider, which stores quota counts in local memory. It's specified in the Swagger file where you declare the quota:
 
-It's a good practice to use the Apigee provider if you intend to deploy your API to Apigee; however, it's not necessary to deploy to Apigee to use the Apigee quota provider! You can still use the Apigee provider. All you have to do is create a RemoteProxy "service" that allows your API to talk to Edge remotely. We'll come to that in a bit and walk through the steps. 
+    ```yaml
+        x-a127-services:
+          ## Add the quota policy
+          quota:
+            provider: "volos-quota-memory"
+            options:
+              timeUnit: "minute"
+              interval: 1
+              allow: 3
+    ```
+
+
+There's another option, however, which is to use the Apigee quota provider. The Apigee provider stores its quota counts on the Apigee Edge platform. When you use the Edge provider, you get a true distributed quota policy, where counts are maintained correctly across an enterprise server cluster.
+
+It's a good practice to use the Apigee provider if you intend to deploy your API to Apigee; however, it's not necessary to deploy to Apigee to use the Apigee quota provider! You can use the Apigee provider wherever you deploy to. All you have to do is create a RemoteProxy "service" that allows your API to talk to Edge remotely. We'll come to that in a bit and walk you through the steps. 
 
 ## Use the Apigee quota provider
 
