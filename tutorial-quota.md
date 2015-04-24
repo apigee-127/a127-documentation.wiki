@@ -496,22 +496,21 @@ You can do this! You need to configure your a127 project so that it can communic
 >Note: As used here, the term "service" refers to an API proxy that is deployed on Apigee Edge and through which your a127 project communicates with Edge. This "service" is only required if you do not intend to deploy your a127 project to Edge. Here's the command; simply select RemoteProxy when prompted:
 
     ```
-    a127 service create my-remote-service
-    [?] Service Type? (Use arrow keys)
-    ❯ RemoteProxy 
-
-    Creating service my-remote-service from apigee-target...
-    Remember to bind your service to any projects that require it.
-    Service
-    =======
-    metadata:
-      account: apigee-target
-      type: RemoteProxy
-    data:
-      uri: 'http://jdoe-test.apigee.net/my-remote-service'
-      key: nqV6FAajIr3b5O2GvEoTzsj1NDcr
+        a127 service create my-remote-service
+        [?] Service Type? (Use arrow keys)
+        ❯ RemoteProxy 
+        Creating service my-remote-service from apigee-target...
+        Remember to bind your service to any projects that require it.
+        Service
+        =======
+        metadata:
+          account: apigee-target
+          type: RemoteProxy
+        data:
+          uri: 'http://jdoe-test.apigee.net/my-remote-service'
+          key: nqV6FAajIr3b5O2GvEoTzsj1NDcr
     ```
-    >Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
+>Note: The command takes a few moments to complete because it is actually deploying a remote proxy to Apigee Edge. You can look on Apigee Edge to see that this proxy was created and deployed. We'll discuss the `uri` and `key` attributes later. 
 2. Bind the new remote service to your a127 project. 
 
     ```
