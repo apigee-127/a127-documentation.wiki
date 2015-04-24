@@ -1,21 +1,21 @@
 
-# The basics of a127
+# Tutorial: Getting started with a127
 
-This tutorial walks you through the basics of a127. 
+This tutorial walks you through the basic API development patterns for a127. 
 
-When you finish this tutorial, you'll understand:
+The tutorial takes around 15 minutes to complete. When you finish, you'll understand:
 
+* how to create a new a127 project
 * how an a127 project is structured
 * how to create an a127 "account"
-* how to declare and apply a policy
 * how to edit a project's Swagger definition file
-* how to write a simple Node.js controller file
-* how to write a simple Node.js helper file
+* how to declare and apply a policy to an API path
+* how to write a simple Node.js controller function
+* how to write a simple Node.js helper function
 * how to deploy a project to platforms like Apigee Edge and AWS Elastic Beanstalk
-* how to use remote "services" with an a127 project
-* how to work with a127 policies programmatically in Node.js
+* how to create and use a RemoteProxy "service"
 
-The patterns you'll see in this tutorial can be applied to many different use cases as you begin developing more complex projects. For example, when you complete this tutorial, you will be able to use other a127 policies, like spike arrest and OAuth 2.0 security, with confidence. 
+The patterns you'll see in this tutorial can be applied to many different use cases as you begin developing more complex API projects. For example, when you complete this tutorial, you will be able to configure and use other a127 policies, like spike arrest and cache, with confidence. 
 
 
 ## Prerequisites
@@ -35,7 +35,7 @@ We recommend that you:
 
 ## Get started
 
-Okay, now let's create an API using a127. It'll be a simple API, but more interesting than 'hello world'. This API returns weather data from a cloud-based weather service called [OpenWeatherMap](http://openweathermap.org/). Our API will let you specify a city name, and get back the weather for that city.
+Okay, now let's create an API using a127. It'll be a simple API, but more interesting than 'hello world'. This API returns weather data from a cloud-based weather service called [OpenWeatherMap](http://openweathermap.org/). Our API lets you specify a city name and returns the weather for that city.
 
 1. In a new or temp directory, create an a127 project called `quota-tutorial`:
 
@@ -512,4 +512,6 @@ Your locally-running a127 API is using the Apigee Edge quota service. If you wan
 
 ## Working with policies programmatically
 
-As you've seen throughout this tutorial, you can configure and apply policies (like quota) in the Swagger file. However, it's also possible to do some of the same work programmatically in a controller. 
+As you've seen throughout this tutorial, you can configure and apply policies (like quota) in the Swagger file. However, it's also possible to access and set policies programmatically in a controller file. 
+
+
