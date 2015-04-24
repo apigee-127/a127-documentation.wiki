@@ -85,6 +85,7 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
 >Note: Take note of the values for `x-swagger-router-controller` and `operationId`. The "controller" is a Node.js file that you'll create next, and the "operationId" is the name of a function that is exported from that file. 
 6. When you make the change in the Editor, the file is automatically saved. If you introduce any errors, you'll have to fix them. The editor is very picky about indentation. 
 7. Tip: Use the `a127 project verify` command to validate your project's Swagger file and configuration. This command is useful if you choose not to use the Swagger Editor to edit the Swagger file:
+
     ```
     cd quota-tutorial
     a127 project verify
