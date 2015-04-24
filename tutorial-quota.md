@@ -170,9 +170,10 @@ The first thing you need to do is declare the quota policy in the `x-127-service
     ```
 4. Open the file `./config/default.yaml` in a text editor.
 5. Change the `validateResponse` attribute to `false` and save the file. 
-```
-validateResponse: false
-```
+
+    ```
+    validateResponse: false
+    ```
 >Note: We'll cover response validation in another topic. For now, it's not necessary to enable it. 
 4. Start the project.
 
