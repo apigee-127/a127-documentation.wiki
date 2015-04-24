@@ -1,11 +1,9 @@
 
-# Walking through the basics of a127
+# The basics of a127
 
-This tutorial walks through how to create an a127 API project that uses a quota policy. A quota policy monitors incoming API traffic and lets you control how many API requests can be made in a specific time period.
+This tutorial walks you through the basics of a127. 
 
-## What you will learn
-
-When you finish this tutorial, you'll have a good overview of an a127 project including:
+When you finish this tutorial, you'll understand:
 
 * how an a127 project is structured
 * how to create an a127 "account"
@@ -511,3 +509,7 @@ x-a127-config:
     ```
 
 Your locally-running a127 API is using the Apigee Edge quota service. If you want to deploy your project to Elastic Beanstalk or another (not Apigee Edge) Node.js platform, the Edge quota service will continue to work as long as your app can reach Apigee Edge from that deployment.
+
+## Working with policies programmatically
+
+As you've seen throughout this tutorial, you can configure and apply policies (like quota) in the Swagger file. However, it's also possible to do some of the same work programmatically in a controller. 
