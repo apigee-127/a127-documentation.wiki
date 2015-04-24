@@ -256,7 +256,7 @@ Helper functions are called before controllers, and are usually used to set poli
     {"message":"exceeded quota","status":403}
     ```
 
-However, note that in this case, the quota is being selectively applied based on the the IP of the incoming request. Requests coming from different client IPs will each be assigned their own quota counter.
+However, note that in this case, the quota is being selectively applied based on the the IP of the incoming request. Requests coming from different client IPs will each be assigned their own quota counter. The console log message from the helper prints out in the terminal where you are running a127. 
 
 ## Interlude
 
@@ -264,6 +264,8 @@ Up until now, we've been running the a127 project locally. This is great for tes
 
 
 ## Deploy to Elastic Beanstalk
+
+>Note: To do these steps, you'll need an Amazon Web Services account and access to Elastic Beanstalk. Follow the AWS documentation for details. 
 
 [Elastic Beanstalk](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) lets you upload and deploy Node.js (and other kinds of) applications to the Amazon Web Services (AWS) cloud. If you have an AWS Elastic Beanstalk account, it's easy to deploy your a127 project there. In this scenario, EB serves as the Node.js container where your a127 project runs. 
 
@@ -305,7 +307,7 @@ Up until now, we've been running the a127 project locally. This is great for tes
     a127 project deploy
     ```
 
-An <account-name>.zip file is saved in the deployments directory. You can now upload and deploy this zip file to Elastic Beanstalk. See the EB docs for specific import instructions.
+A .zip file is saved in the deployments directory. You can now upload and deploy this zip file to Elastic Beanstalk. See the EB docs for specific import instructions.
 
 For example, if you deploy your project to an EB environment called `quotatutorial-env`, you could call it like this:
 
@@ -316,17 +318,18 @@ curl -i http://quotatutorial-env.elasticbeanstalk.com/weather?city=Niwot,CO
 
 ## Deploy to Apigee Edge
 
-Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. Furthermore, when you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
+>Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account sign-up page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
 
->Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account signup page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
+Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. When you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
+
 
 1. Create an a127 "account" where you specify Apigee as the deployment target. 
 
     ```sh
     a127 account create <give an account name here>
     ```
-    >Note: An a127 "account" is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
-2. Follow the prompts and select `apigee` as the provider. When asked to create a service, say NO. We'll do that later.
+    >Note: An a127 "account" is specific to a127, and is not related to the account you created on Apigee. An a127 "account" is little more than a file with information about a deployment target.  It's not an account in the sense that you must sign up or register for something. The account information is stored, by default, in `~/.a127/accounts`.
+2. Follow the prompts and select `apigee` as the provider. When asked to create a service, say NO. We'll do that later. Use the example below as a guide.
 
     ```bash
         a127 account create apigee-target
@@ -377,7 +380,12 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     a127 project deploy
     ```
 5. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose when you created the a127 "account" (usually this is test or prod). 
-6. Test the API:
+6. Test the API. The API path is formed like this:
+
+    ```
+    http://<your org name>-<your environment name>.apigee.net/<project name>/weather?city=<your city>
+    ```
+    For example:
 
     ```
     curl http://wwitman-test.apigee.net/tutorial-quota/weather?city=Niwot,CO
