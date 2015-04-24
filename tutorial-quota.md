@@ -57,6 +57,8 @@ Okay, now let's create an API using a127. It'll be a simple API, but more intere
     ```a127 project edit```
 
     >Note: This Swagger 2.0-compliant file defines the structure of your API. It is written in the easily readable YAML format and surfaces the design of the API in an intuitive manner, including API routes, parameters, operations, response structures, and so on.
+
+    ![alt text](https://github.com/apigee-127/a127-documentation/blob/master/a127/images/swagger-editor-3.png)
 5. Remove the entire `paths` block in the Swagger file (`paths:` and everything it, down to the comment `# complex objects have schema definitions`) from the Swagger file, and replace it with the following block. 
 
     ```yaml
