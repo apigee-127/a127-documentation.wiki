@@ -149,7 +149,7 @@ A quota policy limits the number of API requests in a given interval of time. To
     ```bash
     a127 project edit
     ```
-2. Add the following quota policy block under `x-a127-services`, like this. In this context, the term "services" and "policies" are equivalent. You declare policies in the `x-a127-services` section of the Swagger file. 
+2. Add quota policy block under `x-a127-services`, as shown below. In this context, the term "services" and "policies" are equivalent. You declare policies in the `x-a127-services` section of the Swagger file. 
 
     >Note: Here, we are simply *declaring* a quota policy, which we will apply to an API path later. Correct any YAML errors in the editor, if necessary. The editor is very picky about indentation.
     
