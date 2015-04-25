@@ -578,8 +578,8 @@ Congratulations! You've completed the basic a127 tutorial.
 
 Here are some things you can try next:
 
-* Try adding a [cache policy](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching) to your weather API
-* Play around with [mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
+* Try adding a [cache policy](https://github.com/apigee-127/a127-documentation/wiki/Quick-Start:-Add-Caching) to your weather API.
+* Play around with [mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode).
 * Read about the underlying technology for a127 policies like quota, [Volos.js](About Volos.js). 
 * Check out the [a127 samples repo](https://github.com/apigee-127/a127-samples) on GitHub. 
 * Check out the [a127 example project](https://github.com/apigee-127/example-project) on GitHub. 
