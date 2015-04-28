@@ -21,7 +21,7 @@ The patterns you'll see in this tutorial can be applied to many different use ca
 
 We recommend that you:
 
-* Complete the [Quick start](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) steps. It only takes a few minutes to install a127 and get your first "hello world" API up and running. From this point on, we assume that you've done those steps. 
+* Complete the [Hello, world!](https://github.com/apigee-127/a127-documentation/wiki/Quick-start) steps. It only takes a few minutes to install a127 and get your first "hello world" API up and running. From this point on, we assume that you've done those steps. 
 
 * Be familiar with JavaScript and Node.js
 
