@@ -11,6 +11,20 @@ Apigee-127 includes a command-line interface that is most easily used when it is
 
 You have two options -- install with `sudo` or configure npm without using `sudo`. Installing without `sudo` is the recommended approach. 
 
+#### Installing without using sudo (recommended)
+
+Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
+
+Once you have configured npm in this manner, open a Terminal window and type the following command:
+
+```bash
+$ npm install -g apigee-127
+```
+
+This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
+
+>**Tip:** For a fairly comprehensive list of npm install options without using sudo, see https://gist.github.com/isaacs/579814. 
+
 #### Installing with sudo
 
 Use `sudo` to execute the npm command:
@@ -25,20 +39,6 @@ $ sudo npm cache clear
 -- OR -- 
 $ sudo chown -R $USER ~/.npm
 ```
-
-#### Installing without using sudo (recommended)
-
-Configure npm to use a directory that does not require root privileges by setting the npm 'prefix'.  These steps can be found here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
-
-Once you have configured npm in this manner, open a Terminal window and type the following command:
-
-```bash
-$ npm install -g apigee-127
-```
-
-This will put the libraries into `~/npm/lib/node_modules` and executables and `~/npm/bin` if you use `~/npm` for your prefix.  Note that you also need to configure your `PATH` appropriately, using the steps described here: [https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux](https://github.com/apigee-127/a127-documentation/wiki/npm-Configuration-for-Mac-and-Linux).
-
->**Tip:** For a fairly comprehensive list of npm install options without using sudo, see https://gist.github.com/isaacs/579814. 
 
 >**Note:** If you have a problem, see the [Troubleshooting](https://github.com/apigee-127/a127-documentation/wiki/Troubleshooting-common-problems) page. 
 
