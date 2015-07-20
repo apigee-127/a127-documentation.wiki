@@ -9,7 +9,7 @@
 
 ##### Changes
 
-* add ability to pickup mocha opts from test/mocha-opts.yaml file. see:
+* Add ability to pickup mocha opts from test/mocha-opts.yaml file. See:
 https://community.apigee.com/questions/5423/output-test-results-from-a127-project-test-to-file.html#answer-5426
 
 ## <a name="a127"></a>Recent a127 releases 
