@@ -5,14 +5,21 @@
 * [Recent swagger-tools releases](#tools)
 * [Getting help](#help)
 
+### Release v0.16.0 - 6-15-2015
+
+##### Changes
+
+* add ability to pickup mocha opts from test/mocha-opts.yaml file. see:
+https://community.apigee.com/questions/5423/output-test-results-from-a127-project-test-to-file.html#answer-5426
+
+## <a name="a127"></a>Recent a127 releases 
+
 ### Release v0.15.2 - 5-19-2015
 
 ##### Changes
 
 * Update project skeleton error handler to set proper Content-Type.
 * Follow-up to previous commit: Do not call next since we send response.
-
-## <a name="a127"></a>Recent a127 releases 
 
 ### Release v0.15.1 - 4-24-2015
 
