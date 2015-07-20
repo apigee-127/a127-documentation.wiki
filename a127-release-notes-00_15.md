@@ -8,6 +8,13 @@
 
 ## <a name="a127"></a>Recent a127 releases 
 
+### Release v0.17.0 - 7-20-2015
+
+##### Changes
+
+* update to swagger-tools 0.9.0
+* update to a127-magic 0.11.0
+
 ### Release v0.16.0 - 6-15-2015
 
 ##### Changes
