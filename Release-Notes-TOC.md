@@ -2,7 +2,7 @@
 
 ### Recent releases
 
-* [v0.15.x and later](https://github.com/apigee-127/a127-documentation/wiki/a127-release-notes-00_15)
+* [v0.15.x - v0.17.x](https://github.com/apigee-127/a127-documentation/wiki/a127-release-notes-00_15)
 
 ### Older releases
 * [v0.11.x](https://github.com/apigee-127/a127-documentation/wiki/a127-release-notes-00_11)
