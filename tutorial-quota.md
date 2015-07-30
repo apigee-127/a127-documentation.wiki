@@ -383,10 +383,10 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     provider: apigee
     name: apigee-target
     ```
-4. Run the deploy command (from the root directory). This command deploys the project to the Edge account specified in your a127 "account".
+4. Run the deploy command (from the root directory). This command deploys the project to the Edge account specified in your a127 "account". Apigee recommends that you use the `-u` option to ensure all required packages are uploaded. 
 
     ```
-    a127 project deploy
+    a127 project deploy -u
     ```
 5. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose when you created the a127 "account" (usually this is test or prod). 
 6. Test the API. The API path is formed like this:
