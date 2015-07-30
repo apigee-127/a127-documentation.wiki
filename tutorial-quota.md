@@ -452,7 +452,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
 4. Run the deploy command (from the project root directory):
 
     ```
-    a127 project deploy
+    a127 project deploy -u
     ```
 5. Optional. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
 6. Upon success, you'll see output like this:
