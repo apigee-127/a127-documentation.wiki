@@ -27,16 +27,20 @@ You can find these tutorials and more on the [Apigee blog site](https://blog.api
 
 * [The Apigee-127 playlist on YouTube](https://www.youtube.com/playlist?list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Check out the playlist for a range of videos from how to get started through more advanced topics. 
 
-* NEW ONLINE COURSE! [The ABCs of APIs with Node.js and Apigee-127](https://academy.apigee.com/learn/abcs-apis-nodejs-and-apigee-127) -- From Apigee Academy: This course is designed for the web designer/developer interested in API development, or enterprise developer looking to expand their skill set around APIs using Node.js, or anyone who has data or services they want to expose via an API.
+* [The ABCs of APIs with Node.js and Apigee-127](https://academy.apigee.com/learn/abcs-apis-nodejs-and-apigee-127) -- From Apigee Academy: This course is designed for the web designer/developer interested in API development, or enterprise developer looking to expand their skill set around APIs using Node.js, or anyone who has data or services they want to expose via an API.
 
-* NEW WEBCAST! [Build APIs in Node.js & Swagger 2.0 with Apigee-127](https://blog.apigee.com/detail/build_apis_in_nodejs_swagger_20_with_apigee_127_webcast_podcast)
+* [Build APIs in Node.js & Swagger 2.0 with Apigee-127](https://blog.apigee.com/detail/build_apis_in_nodejs_swagger_20_with_apigee_127_webcast_podcast)
 
 * [Introduction to Apigee-127](http://www.youtube.com/watch?v=JD4YFacOF8o) -- A short video overview of Apigee-127. 
 
 * [Hands-on Apigee-127 demo](https://www.youtube.com/watch?v=So91lkdzDyU) -- See how easy it is to create, edit, run, and deploy a new Apigee-127 project.
 
-* [Basic weather API demo](http://vimeo.com/105493716) -- A demo showing an API calling another API using Apigee-127.
+* [Basic weather API demo](https://www.youtube.com/watch?v=TsA0p7boxZw&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P&index=4) -- A demo showing an API calling another API using Apigee-127.
 
-* [Advanced Apigee-127 project walk-through](http://vimeo.com/105500743) -- Walks through the advanced Apigee-127 example project that's [available on GitHub](https://github.com/apigee-127/a127-samples).
+* [Advanced Apigee-127 project walk-through](https://www.youtube.com/watch?v=KYdJ53vX3SM&index=5&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Walks through the advanced Apigee-127 example project that's [available on GitHub](https://github.com/apigee-127/a127-samples).
 
-* [Apigee-127 with Apigee Analytics](http://vimeo.com/105495153) -- Shows how to use Apigee Analytics as a service with Apigee-127.)
+* [Apigee-127 with Apigee Analytics](https://www.youtube.com/watch?v=FtYvrKJ0fmY&index=8&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Shows how to use Apigee Analytics as a service with Apigee-127.)
+
+* [Mapping controllers and operations from Swagger](https://www.youtube.com/watch?v=FLgat8gNAN4&index=7&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P)
+
+* [Working with Usergrid via A127](https://www.youtube.com/watch?v=o-n1oYieheA&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P&index=9)

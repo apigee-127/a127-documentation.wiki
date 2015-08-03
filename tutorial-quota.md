@@ -1,7 +1,7 @@
 
 # Tutorial: Learn the basics of a127
 
-This tutorial walks you through the basic development pattern for an a127 API project. It takes around 20-30 minutes to complete. When you finish, you'll understand:
+This tutorial walks you through the basic development pattern for an a127 API project. It takes around 30-40 minutes to complete. When you finish, you'll understand:
 
 * How to create a new a127 project
 * How an a127 project is structured
@@ -383,10 +383,10 @@ Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves 
     provider: apigee
     name: apigee-target
     ```
-4. Run the deploy command (from the root directory). This command deploys the project to the Edge account specified in your a127 "account".
+4. Run the deploy command (from the root directory). This command deploys the project to the Edge account specified in your a127 "account". Apigee recommends that you use the `-u` option to ensure all required packages are uploaded. 
 
     ```
-    a127 project deploy
+    a127 project deploy -u
     ```
 5. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose when you created the a127 "account" (usually this is test or prod). 
 6. Test the API. The API path is formed like this:
@@ -452,7 +452,7 @@ To use the Apigee quota provider, all you need to do is add a line to the `x-a12
 4. Run the deploy command (from the project root directory):
 
     ```
-    a127 project deploy
+    a127 project deploy -u
     ```
 5. Optional. Bring up the Apigee Edge UI and verify that the project is deployed to whichever environment you chose (usually this is test or prod). Look under the main menu API > API Proxies.
 6. Upon success, you'll see output like this:
