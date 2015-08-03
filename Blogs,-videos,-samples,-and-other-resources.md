@@ -27,9 +27,9 @@ You can find these tutorials and more on the [Apigee blog site](https://blog.api
 
 * [The Apigee-127 playlist on YouTube](https://www.youtube.com/playlist?list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Check out the playlist for a range of videos from how to get started through more advanced topics. 
 
-* NEW ONLINE COURSE! [The ABCs of APIs with Node.js and Apigee-127](https://academy.apigee.com/learn/abcs-apis-nodejs-and-apigee-127) -- From Apigee Academy: This course is designed for the web designer/developer interested in API development, or enterprise developer looking to expand their skill set around APIs using Node.js, or anyone who has data or services they want to expose via an API.
+* [The ABCs of APIs with Node.js and Apigee-127](https://academy.apigee.com/learn/abcs-apis-nodejs-and-apigee-127) -- From Apigee Academy: This course is designed for the web designer/developer interested in API development, or enterprise developer looking to expand their skill set around APIs using Node.js, or anyone who has data or services they want to expose via an API.
 
-* NEW WEBCAST! [Build APIs in Node.js & Swagger 2.0 with Apigee-127](https://blog.apigee.com/detail/build_apis_in_nodejs_swagger_20_with_apigee_127_webcast_podcast)
+* [Build APIs in Node.js & Swagger 2.0 with Apigee-127](https://blog.apigee.com/detail/build_apis_in_nodejs_swagger_20_with_apigee_127_webcast_podcast)
 
 * [Introduction to Apigee-127](http://www.youtube.com/watch?v=JD4YFacOF8o) -- A short video overview of Apigee-127. 
 
