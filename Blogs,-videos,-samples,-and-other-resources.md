@@ -40,3 +40,7 @@ You can find these tutorials and more on the [Apigee blog site](https://blog.api
 * [Advanced Apigee-127 project walk-through](https://www.youtube.com/watch?v=KYdJ53vX3SM&index=5&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Walks through the advanced Apigee-127 example project that's [available on GitHub](https://github.com/apigee-127/a127-samples).
 
 * [Apigee-127 with Apigee Analytics](https://www.youtube.com/watch?v=FtYvrKJ0fmY&index=8&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P) -- Shows how to use Apigee Analytics as a service with Apigee-127.)
+
+* [Mapping controllers and operations from Swagger](https://www.youtube.com/watch?v=FLgat8gNAN4&index=7&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P)
+
+* [Working with Usergrid via A127](https://www.youtube.com/watch?v=o-n1oYieheA&list=PLIXjuPlujxxxwImsAVdkVnysPLpg1nD2P&index=9)
