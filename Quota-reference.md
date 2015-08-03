@@ -11,7 +11,7 @@
 * [In-memory-specific configuration](#memory)
 * [Use with helper functions](#helper)
 * [Usage notes](#usage)
-* [What's the difference between spike arrest and quota?](#difference)
+* [Understanding the quota policy](#aboutquota)
 * [For more information](#moreinfo)
 
 
@@ -20,6 +20,8 @@
 Use the Quota policy to configure the number of request messages that an app is allowed to submit to an API over the course of an hour, day, week, or month.
 
 When an app reaches its quota limit, subsequent API calls are rejected; a127  returns a 403 status error message for every request that exceeds the Quota.
+
+For more details, see [Understanding the quota policy](#aboutquota)
 
 ## <a name="ex1"></a>Example: Declaring the quota policy
 
@@ -207,7 +209,27 @@ Time of day is defined as hours, minutes, and seconds in the following format: h
 
 Note that two notations, 00:00:00 and 24:00:00, are available to distinguish the two midnights that can be associated with one date. Therefore 2015-02-04 24:00:00 is the same date and time as 2015-02-05 00:00:00. The latter is usually the preferred notation.
 
-## <a name="difference"></a>What's the difference between spike arrest and quota?
+## <a name="aboutquota"></a>Understanding the quota policy
+
+Use a quota to configure the number of request messages that an app is allowed to submit to an API over the course of an hour, day, week, or month.
+
+#### When to use a quota
+
+Use a quota when you want to limit the number of connections apps can make to your API proxy's target backend over a specific period of time.
+
+Quota is typically used to enforce business contracts or SLAs with developers and partners, rather than for operational traffic management. For example, you may have one quota set for paying customers and another for "freemium" (non-paying) users.
+
+#### When not to use a quota
+
+Don't use it to protect your API proxy against traffic spikes. For that, use a [spike arrest policy](https://github.com/apigee-127/a127-samples/tree/master/spikearrest-example).
+
+#### What you need to know about quotas
+
+A quota enforces consumption limits on client apps by maintaining a distributed 'counter' that tallies incoming requests. The counter can tally API calls for any identifiable entity, including apps, developers, API keys, access tokens, and so on. Usually, API keys are used to identify client apps. In this example, we show how to enforce a quota based on the incoming client IP address. 
+
+Quota can be computationally expensive so, for high-traffic APIs, it should configured for longer time intervals, such as a day or month. 
+
+#### <a name="difference"></a>What's the difference between spike arrest and quota?
 
 It’s important to choose the right tool for the job at hand. Quota policies configure the number of request messages that a client app is allowed to submit to an API over the course of an hour, day, week, or month. The quota policy enforces consumption limits on client apps by maintaining a distributed counter that tallies incoming requests.
 
