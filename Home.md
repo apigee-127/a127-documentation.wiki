@@ -72,7 +72,7 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
     * [Spike arrest policy reference](https://github.com/apigee-127/a127-documentation/wiki/SpikeArrest-reference)
     * [Cache policy reference](https://github.com/apigee-127/a127-documentation/wiki/Cache-reference)
     * [Apigee-127 module reference](https://github.com/apigee-127/a127-documentation/wiki/Apigee-127-modules)
-    * [Use a127 with on-premise Apigee accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
+    * [Use a127 with Edge for Private Cloud accounts](https://github.com/apigee-127/a127-documentation/wiki/On-prem-config)
     * [Configuration options](https://github.com/apigee-127/a127-documentation/wiki/Configuration-Options)
 
 * Troubleshooting and getting help
