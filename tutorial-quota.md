@@ -327,7 +327,9 @@ curl -i http://quotatutorial-env.elasticbeanstalk.com/weather?city=Niwot,CO
 
 ## Deploy to Apigee Edge
 
->Note: You'll need to create an Apigee Edge account before doing these steps. It's free. Just go to the [account sign-up page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
+You'll need to create an Apigee Edge account before doing these steps. Just go to the [account sign-up page](https://accounts.apigee.com/accounts/sign_up?utm_medium=website&utm_campaign=signup&utm_asset=hpt). 
+
+>Note: An Edge Free account includes all of the features of Apigee Edge and can be used for up to 5 million API calls per quarter. While it does not include technical support, you are free to use the Apigee Edge Community forum to ask questions. For details about Edge Free and other pricing options, see [Apigee Edge Pricing Features](http://apigee.com/about/pricing/apigee-edge-pricing-features).
 
 Next, we'll show you how to deploy the a127 project to Apigee Edge. Edge serves as the Node.js container where your project server runs. When you deploy on Apigee Edge, you can take advantage of Edge's many API management and analytics features. For more information, see the [Apigee documentation](http://apigee.com/docs/). 
 
