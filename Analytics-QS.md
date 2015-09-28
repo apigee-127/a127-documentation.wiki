@@ -10,6 +10,10 @@ Apigee Edge Analytics Services collects and analyzes a wealth of information tha
 
 The answers to questions like these help you improve your APIs, attract the right app developers, troubleshoot problems, and, ultimately, make better business decisions related to your API program.
 
+## Get an Apigee account
+
+This feature requires an Apigee Edge account. You can sign up for Edge Free. An Edge Free account includes all of the features of Apigee Edge and can be used for up to 5 million API calls per quarter. While it does not include technical support, you are free to use the Apigee Edge Community forum to ask questions. For details about Edge Free and other pricing options, see [Apigee Edge Pricing Features](http://apigee.com/about/pricing/apigee-edge-pricing-features). 
+
 ## Adding the analytics policy to your API
 
 1. Be sure the `volos-analytics-apigee` module is listed in your project's package.json file. If not, add it and run `npm install`. 
