@@ -16,11 +16,10 @@ When Apigee-127 applications are deployed to the Apigee Edge platform, they will
 
 To deploy your Apigee-127 project to Apigee Edge you'll need:
 
-* An account on [Apigee.com](https://accounts.apigee.com/accounts/sign_up)
-* An Apigee-127 account configured with your Apigee.com account information.
-   For example: `$ a127 account create <my_account>`
+* An account on [Apigee.com](https://accounts.apigee.com/accounts/sign_up). If you do not have an Apigee.com account, you'll be prompted to create one when your run this command. You can take advantage of an Edge Free account. See the note below for details. 
+* An Apigee-127 account configured with your Apigee.com account information. For example: `$ a127 account create <my_account>`
 
->Note that if you do not have an Apigee.com account, you'll be prompted to create one when your run this command. 
+>Note: An Edge Free account includes all of the features of Apigee Edge and can be used for up to 5 million API calls per quarter. While it does not include technical support, you are free to use the Apigee Edge Community forum to ask questions. For details about Edge Free and other pricing options, see [Apigee Edge Pricing Features](http://apigee.com/about/pricing/apigee-edge-pricing-features). 
 
 ## <a ref="basic"></a>Basic steps
 
