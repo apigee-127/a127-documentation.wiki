@@ -157,7 +157,7 @@ and add OAuth 2.0 security to individual paths:
 
 However, to take advantage of the full suite of Apigee's value-added services the API should be deployed there. 
 
->Note: An Edge Free account includes all of the features of Apigee Edge and can be used for up to 5 million API calls per quarter. While it does not include technical support, you are free to use the Apigee Edge Community forum to ask questions. For details about Edge Free and other pricing options, see [Apigee Edge Pricing Features](http://apigee.com/about/pricing/apigee-edge-pricing-features). 
+>Note: An Edge Trial account includes all of the features of Apigee Edge. While it does not include technical support, you are free to use the Apigee Edge Community forum to ask questions. For details about Edge Free and other pricing options, see [Apigee Edge Pricing Features](http://apigee.com/about/pricing/apigee-edge-pricing-features). 
 
 ## <a name="gethelp"></a>Get help
 
