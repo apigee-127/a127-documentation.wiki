@@ -24,7 +24,7 @@ Adding a cache using Volos.js is as simple as adding a few lines of YAML in your
 2. In the Swagger configuration file, under `x-a127-services`, add the following to enable an in-memory cache provider named `cache`. In this case, the cache is set with a TTL (time to live) of 60000 milliseconds.
 
   ```yaml
-    x-a127-services
+    x-a127-services:
       cache:     
         provider: volos-cache-memory
         options:
