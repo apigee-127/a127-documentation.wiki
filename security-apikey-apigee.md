@@ -54,11 +54,11 @@ OR --
     OR -- if you want to pass the API key in a header instead of a query param, declare the `in: header` option:
 
     ```yaml
-             securityDefinitions:
-               apiKeyHeader:
-                 type: apiKey
-                 name: X-API-KEY
-                 in: header
+         securityDefinitions:
+           apiKeyHeader:
+             type: apiKey
+             name: X-API-KEY
+             in: header
     ```
 
 5. Declare the `apiKeyQuery` service in `x-a127-services`. The `key` and `uri` options are required. The name of the service must match the name in specified in the `securityDefinitions` section (described in the previous step). In this case, it is `apiKeyQuery`:
@@ -74,14 +74,14 @@ OR --
 
     OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
 
-       ```yaml
-           x-a127-services:
-              apiKeyHeader:
-                provider: volos-oauth-apigee
-                options:
-                  key: *apigeeProxyKey
-                  uri: *apigeeProxyUri
-       ```
+    ```yaml
+        x-a127-services:
+          apiKeyHeader:
+            provider: volos-oauth-apigee
+            options:
+              key: *apigeeProxyKey
+              uri: *apigeeProxyUri
+    ```
 
 6. Apply the API key security policy to an API path operation:
 
@@ -101,19 +101,19 @@ OR --
 
     OR -- if you delcared an API key header service:
      
-       ```yaml
-          paths:
-              /hello:
-                # binds a127 app logic to a route
-                x-swagger-router-controller: hello_world
-                x-a127-apply: {}
-                get:
-                  description: Returns 'Hello' to the caller
-                  # used as the method name of the controller
-                  operationId: hello
-                  security:
-                    - apiKeyHeader: []
-       ```
+    ```yaml
+        paths:
+          /hello:
+            # binds a127 app logic to a route
+            x-swagger-router-controller: hello_world
+            x-a127-apply: {}
+            get:
+              description: Returns 'Hello' to the caller
+              # used as the method name of the controller
+              operationId: hello
+              security:
+                - apiKeyHeader: []
+    ```
 
 ## Call the API
 
