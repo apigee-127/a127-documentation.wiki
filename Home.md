@@ -5,7 +5,7 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
 [![alt text](https://raw.githubusercontent.com/apigee-127/a127-documentation/master/a127/images/apigee-community.png "Ask questions on the Apigee Community")](https://community.apigee.com/spaces/12/index.html?via=github)
 
 
-###Contents
+### Contents
 
 | Need help? Visit the [Apigee Community](https://community.apigee.com/spaces/12/index.html?via=github) ! |
   :-----------------------------------------------------------------------------------:
@@ -24,9 +24,9 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
 * Add policies to your API
 
     * [Introduction to policies](https://github.com/apigee-127/a127-documentation/wiki/Policies)
-    * [Add a quota policy] [quickstart-add-qouta]
+    * [Add a quota policy][quickstart-add-qouta]
     * [Add a spike arrest policy][quickstart-add-spike-arrest]
-    * [Add a cache policy] [quickstart-add-caching]
+    * [Add a cache policy][quickstart-add-caching]
     * [Add an analytics policy](https://github.com/apigee-127/a127-documentation/wiki/Analytics-QS)
 
 * Add security policies
@@ -40,23 +40,23 @@ Apigee-127 is toolkit for modeling and building rich, enterprise-class APIs in N
 
 * Deploy your projects
 
-    * [Deploy to Apigee Edge] [quickstart-deploy-edge]
+    * [Deploy to Apigee Edge][quickstart-deploy-edge]
     * [Understand remote services](https://github.com/apigee-127/a127-documentation/wiki/Services)
     * [Deploy to Elastic Beanstalk](https://github.com/apigee-127/a127-documentation/wiki/deploy-ebs)
 
 * Programmatic hooks
 
-    * [Implement a controller] [quickstart-implement-controller]
+    * [Implement a controller][quickstart-implement-controller]
     * [Implement a helper](https://github.com/apigee-127/a127-documentation/wiki/Helper-functions)
     * [About Volos.js](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Volos.js)
 
 * Good to know about
 
     * [About Swagger](https://github.com/apigee-127/a127-documentation/wiki/Understanding-Swagger)
-    * [Anatomy of a Path] [quickstart-add-path]
+    * [Anatomy of a Path][quickstart-add-path]
     * [Run a127 in mock mode](https://github.com/apigee-127/a127-documentation/wiki/Mock-mode)
     * [Understanding the a127 configuration system](https://github.com/apigee-127/a127-documentation/wiki/Configuration)
-    * [Integrate with Usergrid BaaS] [quickstart-usergrid-baas]
+    * [Integrate with Usergrid BaaS][quickstart-usergrid-baas]
 
 * Deep dives
 
