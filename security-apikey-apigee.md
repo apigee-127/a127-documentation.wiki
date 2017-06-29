@@ -36,83 +36,83 @@ OR --
 3. Add required `key` and `uri` parameters to `x-a127-config` in the `api/swagger/swagger.yaml` file. Be sure to use the name of the RemoteProxy service as the parameter prefix:
 
     ```yaml
-        x-a127-config:
-          myremoteservice.key: &apigeeProxyKey CONFIGURED
-          myremoteservice.uri: &apigeeProxyUri CONFIGURED
+    x-a127-config:
+      myremoteservice.key: &apigeeProxyKey CONFIGURED
+      myremoteservice.uri: &apigeeProxyUri CONFIGURED
     ```
 
 4. Add an API key security definintion to your swagger file. In this configuration, the API key will be expected to be passed in a query parameter called `apiKey` (or whatever is specified in the `name` option. You can put this definition at the end of the swagger file:
 
     ```yaml
-        securityDefinitions:
-          apiKeyQuery:
-            type: apiKey
-            name: apiKey
-            in: query
+    securityDefinitions:
+      apiKeyQuery:
+        type: apiKey
+        name: apiKey
+        in: query
     ```
 
     OR -- if you want to pass the API key in a header instead of a query param, declare the `in: header` option:
 
     ```yaml
-         securityDefinitions:
-           apiKeyHeader:
-             type: apiKey
-             name: X-API-KEY
-             in: header
+    securityDefinitions:
+      apiKeyHeader:
+        type: apiKey
+        name: X-API-KEY
+        in: header
     ```
 
 5. Declare the `apiKeyQuery` service in `x-a127-services`. The `key` and `uri` options are required. The name of the service must match the name in specified in the `securityDefinitions` section (described in the previous step). In this case, it is `apiKeyQuery`:
 
     ```yaml
-       x-a127-services:
-          apiKeyQuery:
-            provider: volos-oauth-apigee
-            options:
-              key: *apigeeProxyKey
-              uri: *apigeeProxyUri
+    x-a127-services:
+      apiKeyQuery:
+        provider: volos-oauth-apigee
+        options:
+          key: *apigeeProxyKey
+          uri: *apigeeProxyUri
     ```
 
     OR -- if you are passing the key in a header, and you defined a service called `apiKeyHeader`:
 
     ```yaml
-        x-a127-services:
-          apiKeyHeader:
-            provider: volos-oauth-apigee
-            options:
-              key: *apigeeProxyKey
-              uri: *apigeeProxyUri
+    x-a127-services:
+      apiKeyHeader:
+        provider: volos-oauth-apigee
+        options:
+          key: *apigeeProxyKey
+          uri: *apigeeProxyUri
     ```
 
 6. Apply the API key security policy to an API path operation:
 
    ```yaml
-      paths:
-          /hello:
-            # binds a127 app logic to a route
-            x-swagger-router-controller: hello_world
-            x-a127-apply: {}
-            get:
-              description: Returns 'Hello' to the caller
-              # used as the method name of the controller
-              operationId: hello
-              security:
-                - apiKeyQuery: []
+   paths:
+     /hello:
+       # binds a127 app logic to a route
+       x-swagger-router-controller: hello_world
+       x-a127-apply: {}
+       get:
+         description: Returns 'Hello' to the caller
+         # used as the method name of the controller
+         operationId: hello
+         security:
+           - apiKeyQuery: []
    ```
 
     OR -- if you delcared an API key header service:
      
     ```yaml
-        paths:
-          /hello:
-            # binds a127 app logic to a route
-            x-swagger-router-controller: hello_world
-            x-a127-apply: {}
-            get:
-              description: Returns 'Hello' to the caller
-              # used as the method name of the controller
-              operationId: hello
-              security:
-                - apiKeyHeader: []
+    paths:
+      /hello:
+        # binds a127 app logic to a route
+        x-swagger-router-controller: hello_world
+        x-a127-apply: {}
+        get:
+          description: Returns 'Hello' to the caller
+          # used as the method name of the controller
+          operationId: hello
+          security:
+            - apiKeyHeader: []
     ```
 
 ## Call the API
